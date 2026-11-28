@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ad_1795907786321_f19099",
+    "adCode": "ads-14day-100$",
+    "packageLabel": "الحد الأدنى",
+    "durationDays": 14,
+    "isRecurring": false,
+    "priceEgp": 100,
+    "title": "Verify Smoke Ad",
+    "imageUrl": "https://example.com/banner.jpg",
+    "targetUrl": "https://feen-fi-masr.vercel.app",
+    "advertiserName": "Test Dev",
+    "advertiserHandle": "octocat",
+    "senderPhone": "01012345678",
+    "transferReference": "VERIFY-123",
+    "status": "pending_payment",
+    "impressions": 0,
+    "clicks": 0,
+    "createdAt": "2026-11-28T23:16:26.321Z",
+    "activatedAt": null,
+    "expiresAt": null
+  }
+]
