@@ -1,18 +1,1 @@
-[
-  {
-    "id": "site_verify-sandbox-1795907698513",
-    "slug": "verify-sandbox-1795907698513",
-    "name": "Verify Sandbox Site",
-    "specialty": "Testing",
-    "region": "Cairo",
-    "description": "Temporary smoke verification",
-    "sourceType": "zip",
-    "liveUrl": "/sites/verify-sandbox-1795907698513/",
-    "ownerHandle": "octocat",
-    "fileCount": 2,
-    "totalBytes": 78,
-    "entryFile": "index.html",
-    "createdAt": "2026-11-28T23:14:58.523Z",
-    "updatedAt": "2026-11-28T23:14:58.523Z"
-  }
-]
+[]
