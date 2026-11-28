@@ -13,12 +13,12 @@
     "advertiserHandle": "octocat",
     "senderPhone": "01012345678",
     "transferReference": "VERIFY-123",
-    "status": "active",
+    "status": "rejected",
     "impressions": 0,
     "clicks": 0,
     "createdAt": "2026-11-28T23:16:26.321Z",
     "activatedAt": "2026-11-28T23:16:27.825Z",
     "expiresAt": "2026-12-12T23:16:27.825Z",
-    "adminNote": "تم تأكيد استلام التحويل وتفعيل الإعلان."
+    "adminNote": "Smoke test cleanup"
   }
 ]
