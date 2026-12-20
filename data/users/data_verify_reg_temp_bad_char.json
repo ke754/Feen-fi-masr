@@ -1,0 +1,10 @@
+{
+  "id": "verify_reg_temp/bad char!",
+  "name": "اختبار تسجيل مؤقت",
+  "phone": "01000000000",
+  "governorate": "القاهرة",
+  "district": "مدينة نصر",
+  "category": "اختبار",
+  "job_title": "فني اختبار",
+  "timestamp": 1797806363729
+}
