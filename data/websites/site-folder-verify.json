@@ -1,0 +1,11 @@
+{
+  "id": "site-folder-verify",
+  "title": "موقع اختبار مجلد",
+  "url": "https://example.com",
+  "description": "اختبار الحفظ كملف مستقل",
+  "category": "اختبار",
+  "status": "active",
+  "icon": "🧪",
+  "createdAt": "2026-12-20T22:44:55.488Z",
+  "updatedAt": "2026-12-20T22:44:55.488Z"
+}
