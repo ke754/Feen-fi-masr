@@ -1,0 +1,26 @@
+{
+  "chatId": "pro_123_user_test",
+  "filePath": "data/chat/chat_دكتور_محمد_أحمد_عمرو_كمال_pro_123_user_test.json",
+  "professionalId": "123",
+  "professionalName": "دكتور محمد أحمد",
+  "professionalJob": "طبيب باطنة",
+  "professionalGov": "القاهرة",
+  "userId": "usr_om",
+  "userName": "عمرو كمال",
+  "userEmail": "om2234164@gmail.com",
+  "lastMessage": "السلام عليكم، هل الكشف متاح اليوم في عيادة القاهرة؟",
+  "lastTimestamp": 1794077929394,
+  "unreadCount": 0,
+  "messages": [
+    {
+      "id": "msg_1794077929394_vfha2",
+      "sender": "user",
+      "senderName": "عمرو كمال",
+      "text": "السلام عليكم، هل الكشف متاح اليوم في عيادة القاهرة؟",
+      "timestamp": 1794077929394,
+      "status": "sent"
+    }
+  ],
+  "createdAt": 1794077929394,
+  "updatedAt": 1794077929394
+}
