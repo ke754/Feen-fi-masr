@@ -1,0 +1,31 @@
+{
+  "id": "local_pro_12",
+  "title": "🛠️ شركة الحمد للتنظيف - تنظيف منازل وشركات (القاهرة)",
+  "url": "https://feen-fi-masr.com/?profile=12",
+  "description": "تنظيف شامل، غسيل سجاد وانتريهات، مكافحة حشرات.",
+  "snippet": "تنظيف شامل، غسيل سجاد وانتريهات، مكافحة حشرات.",
+  "image": "https://www.google.com/s2/favicons?domain=feen-fi-masr.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=feen-fi-masr.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "feen-fi-masr-com-64561991f3e5.json",
+  "source": "local_app",
+  "keywords": [
+    "شركة",
+    "الحمد",
+    "للتنظيف",
+    "تنظيف",
+    "منازل",
+    "وشركات",
+    "القاهرة"
+  ],
+  "crawledAt": "2026-12-20T23:13:31.165Z",
+  "category": "خدمات عامة",
+  "host": "feen-fi-masr.com"
+}
