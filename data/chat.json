@@ -1,38 +1,5 @@
 [
   {
-    "chatId": "verify_chat_temp",
-    "filePath": "data/chat.json",
-    "professionalId": "vpro1",
-    "professionalName": "فني تجريبي",
-    "professionalJob": "سباك",
-    "professionalGov": "القاهرة",
-    "userId": "vusr1",
-    "userName": "مستخدم تجريبي",
-    "lastMessage": "وعليكم السلام ورحمة الله وبركاته يا فندم! أهلاً بك، معاك فني تجريبي (سباك). تحت أمرك ومتاح لمساعدتك في القاهرة بأعلى كفاءة. في أي استفسار تحب أبدأ بيه؟",
-    "lastTimestamp": 1797806357881,
-    "unreadCount": 1,
-    "messages": [
-      {
-        "id": "msg_1797806357880_wvcfk",
-        "sender": "user",
-        "senderName": "مستخدم تجريبي",
-        "text": "السلام عليكم",
-        "timestamp": 1797806357880,
-        "status": "sent"
-      },
-      {
-        "id": "msg_1797806357881_6e10o",
-        "sender": "professional",
-        "senderName": "فني تجريبي",
-        "text": "وعليكم السلام ورحمة الله وبركاته يا فندم! أهلاً بك، معاك فني تجريبي (سباك). تحت أمرك ومتاح لمساعدتك في القاهرة بأعلى كفاءة. في أي استفسار تحب أبدأ بيه؟",
-        "timestamp": 1797806357881,
-        "status": "sent"
-      }
-    ],
-    "createdAt": 1797806357880,
-    "updatedAt": 1797806357881
-  },
-  {
     "chatId": "pro_123_user_test",
     "filePath": "data/chat.json",
     "professionalId": "123",
