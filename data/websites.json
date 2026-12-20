@@ -1,5 +1,21 @@
 [
   {
+    "id": "site-verify-temp",
+    "title": "موقع اختبار",
+    "url": "https://example.com",
+    "description": "اختبار الحفظ السحابي",
+    "category": "اختبار",
+    "status": "active",
+    "statusLabel": "نشط",
+    "icon": "🧪",
+    "isFeatured": false,
+    "tags": [
+      "test"
+    ],
+    "createdAt": "2026-12-20T22:39:20.909Z",
+    "updatedAt": "2026-12-20T22:39:20.909Z"
+  },
+  {
     "id": "site-1791374511902",
     "title": "نظام تشغيل",
     "url": "https://coolkilledos.vercel.app",
