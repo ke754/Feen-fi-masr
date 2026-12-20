@@ -1,0 +1,29 @@
+{
+  "id": "local_pro_10",
+  "title": "🛠️ صيدلية الشفاء - صيدلية 24 ساعة (القاهرة)",
+  "url": "https://feen-fi-masr.com/?profile=10",
+  "description": "صيدلية تعمل على مدار الساعة، توصيل للمنازل مجاناً.",
+  "snippet": "صيدلية تعمل على مدار الساعة، توصيل للمنازل مجاناً.",
+  "image": "https://www.google.com/s2/favicons?domain=feen-fi-masr.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=feen-fi-masr.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "feen-fi-masr-com-e70bcc01783b.json",
+  "source": "local_app",
+  "keywords": [
+    "صيدلية",
+    "الشفاء",
+    "24",
+    "ساعة",
+    "القاهرة"
+  ],
+  "crawledAt": "2026-12-20T23:28:46.489Z",
+  "category": "عيادات طبية",
+  "host": "feen-fi-masr.com"
+}
