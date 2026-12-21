@@ -4,7 +4,7 @@
   "url": "https://legalinvestco.com/ar/articles/dlyl-tasys-alshrkat-fy-msr-2026-alanoaaa-oalkhtoat-oalmstndat-almtlob",
   "description": "دليلك العملي لتأسيس الشركات في مصر لعام 2026: جدول مقارنة الشركات، التأسيس الإلكتروني عبر GAFI، التكاليف، المستندات، واستشارات محامي شركات معتمد.",
   "snippet": "دليلك العملي لتأسيس الشركات في مصر لعام 2026: جدول مقارنة الشركات، التأسيس الإلكتروني عبر GAFI، التكاليف، المستندات، واستشارات محامي شركات معتمد.",
-  "image": "https://www.google.com/s2/favicons?domain=legalinvestco.com&sz=128",
+  "image": "http://localhost:3000/images/services/service-legal.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=legalinvestco.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "لتأسيس",
     "لعام"
   ],
-  "crawledAt": "2026-12-21T16:28:28.773Z",
+  "crawledAt": "2026-12-21T17:23:28.753Z",
   "host": "legalinvestco.com"
 }

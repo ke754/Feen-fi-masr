@@ -1,0 +1,25 @@
+{
+  "id": "crawl_f6116c59e9b1bd7c",
+  "title": "خدماتنا",
+  "url": "https://drhisham.org/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"drhisham.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"drhisham.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=drhisham.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=drhisham.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "drhisham-org-4d463a105c49.json",
+  "source": "crawler",
+  "keywords": [
+    "خدماتنا",
+    "drhisham",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:23:30.121Z",
+  "host": "drhisham.org"
+}

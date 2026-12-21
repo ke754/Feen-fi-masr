@@ -4,7 +4,7 @@
   "url": "https://portal.gafi.gov.eg/services/eServices/departmentService?DSID=4",
   "description": "5- أصل مستخرج رسمي من سجل المحاسبين والمراجعين موجه لهيئة الاستثمار بما يفيد أحقية مراقب حسابات الشركة في مراجعة واعتماد ميزانيات شركات الأموال أول مرة ، أو أصل إقرار قبول تعيين في حال أن ...",
   "snippet": "5- أصل مستخرج رسمي من سجل المحاسبين والمراجعين موجه لهيئة الاستثمار بما يفيد أحقية مراقب حسابات الشركة في مراجعة واعتماد ميزانيات شركات الأموال أول مرة ، أو أصل إقرار قبول تعيين في حال أن ...",
-  "image": "https://www.google.com/s2/favicons?domain=portal.gafi.gov.eg&sz=128",
+  "image": "https://www.gafi.gov.eg/Style%20Library/GAFIStyles/Images/favicon.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=portal.gafi.gov.eg&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -33,6 +33,6 @@
     "بما",
     "يفيد"
   ],
-  "crawledAt": "2026-12-21T14:27:05.403Z",
+  "crawledAt": "2026-12-21T17:23:28.753Z",
   "host": "portal.gafi.gov.eg"
 }
