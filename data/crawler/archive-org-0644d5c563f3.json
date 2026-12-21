@@ -1,0 +1,36 @@
+{
+  "id": "archive_asd_12_asd",
+  "title": "🏛️ [أرشيف الإنترنت] فديو الثار من النصارى الأنجاس",
+  "url": "https://archive.org/details/asd_12_asd",
+  "description": "محتوى مؤرشف وموثق من أرشيف الإنترنت التاريخي.",
+  "snippet": "محتوى مؤرشف وموثق من أرشيف الإنترنت التاريخي.",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-0644d5c563f3.json",
+  "source": "archive",
+  "keywords": [
+    "فديو",
+    "الثار",
+    "من",
+    "النصارى",
+    "الأنجاس",
+    "محتوى",
+    "مؤرشف",
+    "وموثق",
+    "أرشيف",
+    "الإنترنت",
+    "التاريخي",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:40:25.876Z",
+  "host": "archive.org"
+}
