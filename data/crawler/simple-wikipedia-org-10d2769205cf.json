@@ -1,0 +1,38 @@
+{
+  "id": "bing_e2933c8ec1d32fa4",
+  "title": "C++ - Simple English Wikipedia, the free encyclopedia",
+  "url": "https://simple.wikipedia.org/wiki/C%2B%2B",
+  "description": "C++ (pronounced \"c plus plus\") is a computer programming language based on C. It was created for writing computer programs. In the 1990s, C++ became one of the most used programming languages in the world.",
+  "snippet": "C++ (pronounced \"c plus plus\") is a computer programming language based on C. It was created for writing computer programs. In the 1990s, C++ became one of the most used programming languages in the world.",
+  "image": "https://www.google.com/s2/favicons?domain=simple.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=simple.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "simple-wikipedia-org-10d2769205cf.json",
+  "source": "bing",
+  "keywords": [
+    "simple",
+    "english",
+    "wikipedia",
+    "the",
+    "free",
+    "encyclopedia",
+    "pronounced",
+    "plus",
+    "is",
+    "computer",
+    "programming",
+    "language",
+    "based",
+    "on",
+    "it"
+  ],
+  "crawledAt": "2026-12-21T00:47:25.634Z",
+  "host": "simple.wikipedia.org"
+}
