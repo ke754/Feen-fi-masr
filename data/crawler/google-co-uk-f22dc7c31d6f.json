@@ -1,0 +1,28 @@
+{
+  "id": "crawl_ea8322bd94142972",
+  "title": "بحث متقدم",
+  "url": "https://www.google.co.uk/advanced_search?hl=ar-GB&authuser=0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.co.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "google-co-uk-f22dc7c31d6f.json",
+  "source": "crawler",
+  "keywords": [
+    "بحث",
+    "متقدم",
+    "www",
+    "google",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-21T01:45:35.808Z",
+  "host": "www.google.co.uk"
+}

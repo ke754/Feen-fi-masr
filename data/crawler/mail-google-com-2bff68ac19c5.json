@@ -2,8 +2,8 @@
   "id": "crawl_b86d86a3144f73bc",
   "title": "Gmail",
   "url": "https://mail.google.com/mail/",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
   "image": "https://www.google.com/s2/favicons?domain=mail.google.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=mail.google.com&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "google",
     "com"
   ],
-  "crawledAt": "2026-12-21T01:40:25.918Z",
+  "crawledAt": "2026-12-21T01:45:35.781Z",
   "host": "mail.google.com"
 }

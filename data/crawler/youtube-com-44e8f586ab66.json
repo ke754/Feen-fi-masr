@@ -1,0 +1,39 @@
+{
+  "id": "bing_44e8f586ab66392a",
+  "title": "Google - YouTube",
+  "url": "https://www.youtube.com/@google",
+  "description": "Welcome to your front-row seat to Google I/O. Watch for the latest groundbreaking updates to Gemini models, developer platforms like Google Antigravity, and exciting new updates to Search and...",
+  "snippet": "Welcome to your front-row seat to Google I/O. Watch for the latest groundbreaking updates to Gemini models, developer platforms like Google Antigravity, and exciting new updates to Search and...",
+  "image": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-44e8f586ab66.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "youtube",
+    "welcome",
+    "to",
+    "your",
+    "front",
+    "row",
+    "seat",
+    "watch",
+    "for",
+    "the",
+    "latest",
+    "groundbreaking",
+    "updates",
+    "gemini"
+  ],
+  "crawledAt": "2026-12-21T01:45:23.754Z",
+  "host": "www.youtube.com"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bing_6ee9aec2276e4c69",
+  "title": "Google Maps",
+  "url": "https://maps.google.co.uk/",
+  "description": "بحث عن الأنشطة والمحلات التجارية المحلية وعرض الخرائط والحصول على اتجاهات القيادة في خرائط Google.",
+  "snippet": "Google Maps Find local businesses, view maps and get driving directions in Google Maps.",
+  "image": "https://maps.google.com/maps/api/staticmap?center=51.4893323%2C-0.0881553&zoom=8&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=bUMmEohlsa685tSRh0-DIH-2Wxc",
+  "favicon": "https://www.google.com/s2/favicons?domain=maps.google.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "maps-google-co-uk-9c777b430665.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "maps",
+    "find",
+    "local",
+    "businesses",
+    "view",
+    "and",
+    "get",
+    "driving",
+    "directions",
+    "in",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-21T01:45:23.754Z",
+  "host": "maps.google.co.uk"
+}

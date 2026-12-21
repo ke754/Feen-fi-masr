@@ -1,0 +1,31 @@
+{
+  "id": "archive_jardi-khotab",
+  "title": "🏛️ [أرشيف الإنترنت] خطب للشيخ محمد الجردي",
+  "url": "https://archive.org/details/jardi-khotab",
+  "description": "167 خطبة للشيخ محمد الجردي",
+  "snippet": "167 خطبة للشيخ محمد الجردي",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-c3db4e706007.json",
+  "source": "archive",
+  "keywords": [
+    "خطب",
+    "للشيخ",
+    "محمد",
+    "الجردي",
+    "167",
+    "خطبة",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:45:25.672Z",
+  "host": "archive.org"
+}

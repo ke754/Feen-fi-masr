@@ -1,0 +1,37 @@
+{
+  "id": "bing_09c1def957f1573f",
+  "title": "Sign in - Google Accounts",
+  "url": "https://accounts.google.com/?authuser=1",
+  "description": "Sign in to your Google Account to access and manage all Google services securely.",
+  "snippet": "Sign in to your Google Account to access and manage all Google services securely.",
+  "image": "https://www.google.com/s2/favicons?domain=accounts.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=accounts.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "accounts-google-com-09c1def957f1.json",
+  "source": "bing",
+  "keywords": [
+    "sign",
+    "in",
+    "google",
+    "accounts",
+    "to",
+    "your",
+    "account",
+    "access",
+    "and",
+    "manage",
+    "all",
+    "services",
+    "securely",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:45:23.754Z",
+  "host": "accounts.google.com"
+}

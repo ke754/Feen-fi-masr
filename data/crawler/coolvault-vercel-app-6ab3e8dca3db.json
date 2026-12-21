@@ -1,0 +1,38 @@
+{
+  "id": "local_site_site-1791374245864",
+  "title": "تخزين سحابي",
+  "url": "https://coolvault.vercel.app",
+  "description": "منصة تخزين سحابي احترافية مشفرة بتقنية AES-256-GCM مع ربط مباشر بمستودع GitHub للنسخ الاحتياطي الآمن وخزن الملفات.",
+  "snippet": "تخزين ساحابي يعمل بشكل مشفر ومصمم بتقنيات عاليه ومساحه غير محدوده ومجاني في الاسسيات وبدون اعلانات",
+  "image": "https://www.google.com/s2/favicons?domain=coolvault.vercel.app&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=coolvault.vercel.app&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "coolvault-vercel-app-6ab3e8dca3db.json",
+  "source": "local_app",
+  "keywords": [
+    "تخزين",
+    "سحابي",
+    "ساحابي",
+    "يعمل",
+    "بشكل",
+    "مشفر",
+    "ومصمم",
+    "بتقنيات",
+    "عاليه",
+    "ومساحه",
+    "غير",
+    "محدوده",
+    "ومجاني",
+    "في",
+    "الاسسيات"
+  ],
+  "crawledAt": "2026-12-21T01:45:24.064Z",
+  "category": "منصات رقمية",
+  "host": "coolvault.vercel.app"
+}

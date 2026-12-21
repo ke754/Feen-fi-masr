@@ -1,0 +1,30 @@
+{
+  "id": "gnews_02c670ae70637603",
+  "title": "ما هو PyTorch؟ - IBM",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43bWZSamZLTXlWR09MTmtPUS1za3RmZXMwb0RObHVfQ2F3WEZURFNodjFlakgxS2dqZGI3ZjhLbWwxNEtpRlY5dHNoa19SWHh2UUZFVGkzWHhEZw?oc=5",
+  "description": "منشور عبر IBM — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر IBM — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-1ad2a0cec151.json",
+  "source": "google",
+  "keywords": [
+    "ما",
+    "هو",
+    "pytorch",
+    "ibm",
+    "news",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:45:24.254Z",
+  "host": "news.google.com"
+}

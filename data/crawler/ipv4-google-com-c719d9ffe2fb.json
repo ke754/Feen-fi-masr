@@ -1,0 +1,38 @@
+{
+  "id": "bing_c719d9ffe2fb34bc",
+  "title": "Google",
+  "url": "https://ipv4.google.com/?hl=ar",
+  "description": "الإعلانات كل ما تحب معرفته عن Google‏ هنا Google.com in English © 2026 - الخصوصية - البنود",
+  "snippet": "الإعلانات كل ما تحب معرفته عن Google‏ هنا Google.com in English © 2026 - الخصوصية - البنود",
+  "image": "https://www.google.com/s2/favicons?domain=ipv4.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ipv4.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ipv4-google-com-c719d9ffe2fb.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "الإعلانات",
+    "كل",
+    "ما",
+    "تحب",
+    "معرفته",
+    "عن",
+    "هنا",
+    "com",
+    "in",
+    "english",
+    "2026",
+    "الخصوصية",
+    "البنود",
+    "ipv4"
+  ],
+  "crawledAt": "2026-12-21T01:45:23.754Z",
+  "host": "ipv4.google.com"
+}

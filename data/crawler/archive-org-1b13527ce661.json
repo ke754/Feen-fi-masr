@@ -1,0 +1,29 @@
+{
+  "id": "archive_20210222_20210222_0956",
+  "title": "🏛️ [أرشيف الإنترنت] مجموعة كتب علم اجتماع",
+  "url": "https://archive.org/details/20210222_20210222_0956",
+  "description": "مجموعة كتب علم اجتماع",
+  "snippet": "مجموعة كتب علم اجتماع",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-1b13527ce661.json",
+  "source": "archive",
+  "keywords": [
+    "مجموعة",
+    "كتب",
+    "علم",
+    "اجتماع",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:45:25.753Z",
+  "host": "archive.org"
+}

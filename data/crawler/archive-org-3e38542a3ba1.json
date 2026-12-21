@@ -1,0 +1,38 @@
+{
+  "id": "archive_V-T-C",
+  "title": "🏛️ [أرشيف الإنترنت] VTC_ubuntu_ThToh",
+  "url": "https://archive.org/details/V-T-C",
+  "description": "بسم الله الرحمن الرحيم اخواني في الله اود ان اطرح اليكم اليوم شرحا وافيا باذن الله للينكس ubuntu بدايا من تاريخه وطريقه تنصيبه الي المحاكيات الخاصه بطبيقات الوندوز",
+  "snippet": "بسم الله الرحمن الرحيم اخواني في الله اود ان اطرح اليكم اليوم شرحا وافيا باذن الله للينكس ubuntu بدايا من تاريخه وطريقه تنصيبه الي المحاكيات الخاصه بطبيقات الوندوز",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-3e38542a3ba1.json",
+  "source": "archive",
+  "keywords": [
+    "vtc",
+    "ubuntu",
+    "thtoh",
+    "بسم",
+    "الله",
+    "الرحمن",
+    "الرحيم",
+    "اخواني",
+    "في",
+    "اود",
+    "ان",
+    "اطرح",
+    "اليكم",
+    "اليوم",
+    "شرحا"
+  ],
+  "crawledAt": "2026-12-21T01:45:26.783Z",
+  "host": "archive.org"
+}
