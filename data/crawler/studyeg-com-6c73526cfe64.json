@@ -1,0 +1,26 @@
+{
+  "id": "crawl_560098afe7811863",
+  "title": "الجامعات الحكومية",
+  "url": "https://studyeg.com/university-category/%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"studyeg.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"studyeg.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=studyeg.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=studyeg.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "studyeg-com-6c73526cfe64.json",
+  "source": "crawler",
+  "keywords": [
+    "الجامعات",
+    "الحكومية",
+    "studyeg",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:32:07.353Z",
+  "host": "studyeg.com"
+}

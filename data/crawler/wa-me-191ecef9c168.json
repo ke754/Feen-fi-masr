@@ -1,0 +1,26 @@
+{
+  "id": "crawl_e8572cdefd09f9cd",
+  "title": "سجل الآن",
+  "url": "https://wa.me/201044033335?text=%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"study-in-egy.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"study-in-egy.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wa-me-191ecef9c168.json",
+  "source": "crawler",
+  "keywords": [
+    "سجل",
+    "الآن",
+    "wa",
+    "me"
+  ],
+  "crawledAt": "2026-12-21T15:32:07.599Z",
+  "host": "wa.me"
+}
