@@ -1,0 +1,37 @@
+{
+  "id": "bing_29e816d64567b849",
+  "title": "Online C++ Compiler - online editor",
+  "url": "https://www.onlinegdb.com/online_c++_compiler",
+  "description": "Online C++ Compiler. Code, Compile, Run and Debug C++ program online. Write your code in this editor and press \"Run\" button to compile and execute it.",
+  "snippet": "Online C++ Compiler. Code, Compile, Run and Debug C++ program online. Write your code in this editor and press \"Run\" button to compile and execute it.",
+  "image": "https://www.google.com/s2/favicons?domain=www.onlinegdb.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.onlinegdb.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "onlinegdb-com-29e816d64567.json",
+  "source": "bing",
+  "keywords": [
+    "online",
+    "compiler",
+    "editor",
+    "code",
+    "compile",
+    "run",
+    "and",
+    "debug",
+    "program",
+    "write",
+    "your",
+    "in",
+    "this",
+    "press",
+    "button"
+  ],
+  "crawledAt": "2026-12-21T00:47:25.634Z",
+  "host": "www.onlinegdb.com"
+}
