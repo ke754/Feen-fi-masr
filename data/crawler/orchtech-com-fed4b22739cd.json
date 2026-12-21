@@ -1,0 +1,25 @@
+{
+  "id": "crawl_6315b3a56da93ff0",
+  "title": "أوركتك",
+  "url": "https://orchtech.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mubarakdigital.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mubarakdigital.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=orchtech.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=orchtech.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "orchtech-com-fed4b22739cd.json",
+  "source": "crawler",
+  "keywords": [
+    "أوركتك",
+    "orchtech",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:42.242Z",
+  "host": "orchtech.com"
+}

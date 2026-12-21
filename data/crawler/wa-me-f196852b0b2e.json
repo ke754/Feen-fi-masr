@@ -1,0 +1,26 @@
+{
+  "id": "crawl_f196852b0b2e2156",
+  "title": "تواصل واتساب",
+  "url": "https://wa.me/201157129983",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"engmahmoudeltorgy.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"engmahmoudeltorgy.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wa-me-f196852b0b2e.json",
+  "source": "crawler",
+  "keywords": [
+    "تواصل",
+    "واتساب",
+    "wa",
+    "me"
+  ],
+  "crawledAt": "2026-12-21T18:31:42.161Z",
+  "host": "wa.me"
+}

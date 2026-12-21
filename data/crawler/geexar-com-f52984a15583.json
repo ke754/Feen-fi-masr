@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ed0c08b31247d24f",
+  "title": "استشارة مجانية",
+  "url": "https://geexar.com/ar/%d8%a7%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d8%a9-%d9%85%d8%ac%d8%a7%d9%86%d9%8a%d8%a9/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=geexar.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=geexar.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "geexar-com-f52984a15583.json",
+  "source": "crawler",
+  "keywords": [
+    "استشارة",
+    "مجانية",
+    "geexar",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:43.366Z",
+  "host": "geexar.com"
+}

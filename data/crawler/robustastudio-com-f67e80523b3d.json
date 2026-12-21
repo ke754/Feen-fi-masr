@@ -1,0 +1,24 @@
+{
+  "id": "crawl_38069b9b9c7f6530",
+  "title": "robustastudio.com",
+  "url": "https://robustastudio.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mubarakdigital.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mubarakdigital.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=robustastudio.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=robustastudio.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "robustastudio-com-f67e80523b3d.json",
+  "source": "crawler",
+  "keywords": [
+    "robustastudio",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:42.242Z",
+  "host": "robustastudio.com"
+}

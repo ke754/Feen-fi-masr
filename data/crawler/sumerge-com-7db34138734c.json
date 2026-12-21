@@ -1,0 +1,26 @@
+{
+  "id": "crawl_5f1c88adaf22de92",
+  "title": "سوميرج",
+  "url": "https://www.sumerge.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mubarakdigital.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mubarakdigital.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.sumerge.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.sumerge.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "sumerge-com-7db34138734c.json",
+  "source": "crawler",
+  "keywords": [
+    "سوميرج",
+    "www",
+    "sumerge",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:42.241Z",
+  "host": "www.sumerge.com"
+}

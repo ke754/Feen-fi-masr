@@ -1,0 +1,26 @@
+{
+  "id": "crawl_7fc220d924da9527",
+  "title": "من نحن",
+  "url": "https://geexar.com/ar/about-us/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=geexar.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=geexar.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "geexar-com-e502cbbd137e.json",
+  "source": "crawler",
+  "keywords": [
+    "من",
+    "نحن",
+    "geexar",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:43.366Z",
+  "host": "geexar.com"
+}

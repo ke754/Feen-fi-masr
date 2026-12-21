@@ -1,0 +1,25 @@
+{
+  "id": "crawl_0a2cb45f51b2aa50",
+  "title": "الرئيسية",
+  "url": "https://geexar.com/ar/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=geexar.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=geexar.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "geexar-com-29fa42eda552.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "geexar",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:43.366Z",
+  "host": "geexar.com"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "crawl_7e2919d96b00f974",
+  "title": "4171 شارع المشتل حي الحزم الرياض المملكة العربية السعودية",
+  "url": "https://google.com/maps/place/geexar/@24.4699124,45.1828798,9.5z/data=!4m6!3m5!1s0x3e2f1148e35c0f11:0x4abec1d9e8222524!8m2!3d24.5438333!4d46.6547883!16s%2Fg%2F11z22md80q?entry=tts&g_ep=EgoyMDI2MDMyOS4wIPu8ASoASAFQAw%3D%3D&skid=0fa086ec-0f57-40ee-b8a0-7b1d1a21f386",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"geexar.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-7e20c732a0bb.json",
+  "source": "crawler",
+  "keywords": [
+    "4171",
+    "شارع",
+    "المشتل",
+    "حي",
+    "الحزم",
+    "الرياض",
+    "المملكة",
+    "العربية",
+    "السعودية",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:43.368Z",
+  "host": "google.com"
+}

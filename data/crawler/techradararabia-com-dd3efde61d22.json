@@ -1,0 +1,26 @@
+{
+  "id": "crawl_8d2ab184dc3aa2c3",
+  "title": "العربية",
+  "url": "https://www.techradararabia.com/ar/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.techradararabia.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.techradararabia.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.techradararabia.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.techradararabia.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "techradararabia-com-dd3efde61d22.json",
+  "source": "crawler",
+  "keywords": [
+    "العربية",
+    "www",
+    "techradararabia",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:31:44.402Z",
+  "host": "www.techradararabia.com"
+}
