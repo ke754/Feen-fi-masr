@@ -1,0 +1,34 @@
+{
+  "id": "bing_ba652c70679170ac",
+  "title": "صور Google",
+  "url": "https://images.google.com/?hl=ar",
+  "description": "صور Google. البحث الأكثر شمولاً عن الصور في الويب.",
+  "snippet": "صور Google. البحث الأكثر شمولاً عن الصور في الويب.",
+  "image": "https://www.google.com/s2/favicons?domain=images.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=images.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "images-google-com-ba652c706791.json",
+  "source": "bing",
+  "keywords": [
+    "صور",
+    "google",
+    "البحث",
+    "الأكثر",
+    "شمولا",
+    "عن",
+    "الصور",
+    "في",
+    "الويب",
+    "images",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:40:23.833Z",
+  "host": "images.google.com"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_20106a25ccfb38fd",
+  "title": "بحث متقدم",
+  "url": "https://www.google.com.sa/advanced_search?hl=ar-GB&authuser=0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.sa\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.sa\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com.sa&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com.sa&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-sa-6e53bccb1367.json",
+  "source": "crawler",
+  "keywords": [
+    "بحث",
+    "متقدم",
+    "www",
+    "google",
+    "com",
+    "sa"
+  ],
+  "crawledAt": "2026-12-21T01:40:26.032Z",
+  "host": "www.google.com.sa"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_9e7f44e0a845e9bd",
+  "title": "رمضان",
+  "url": "https://www.webteb.com/ramadan",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"baby.webteb.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"baby.webteb.com\".",
+  "image": "https://static.webteb.net/images/content/evaluationtest_evaluation_39_59456dcd6ae-13d9-4e56-85f5-58695fcb1514.jpg",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.webteb.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "webteb-com-9e7f44e0a845.json",
+  "source": "crawler",
+  "keywords": [
+    "رمضان",
+    "www",
+    "webteb",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:40:26.351Z",
+  "host": "www.webteb.com"
+}

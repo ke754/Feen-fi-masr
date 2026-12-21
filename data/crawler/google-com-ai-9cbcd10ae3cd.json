@@ -1,0 +1,28 @@
+{
+  "id": "crawl_293560864aff50fe",
+  "title": "بحث متقدم",
+  "url": "https://www.google.com.ai/advanced_search?hl=ar-GB&authuser=0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com.ai&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com.ai&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-ai-9cbcd10ae3cd.json",
+  "source": "crawler",
+  "keywords": [
+    "بحث",
+    "متقدم",
+    "www",
+    "google",
+    "com",
+    "ai"
+  ],
+  "crawledAt": "2026-12-21T01:40:25.922Z",
+  "host": "www.google.com.ai"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bing_d3d5fe4b94b2816d",
+  "title": "Google - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=ar",
+  "description": "يوفّر تطبيق Google طُرقًا إضافية للبحث عن المواضيع التي تهمّك. جرِّب وضع AI والنبذات باستخدام الذكاء الاصطناعي وعدسة Google وغير ذلك للعثور على إجابات سريعة واستكشاف اهتماماتك …قراءة المزيد",
+  "snippet": "يوفّر تطبيق Google طُرقًا إضافية للبحث عن المواضيع التي تهمّك. جرِّب وضع AI والنبذات باستخدام الذكاء الاصطناعي وعدسة Google وغير ذلك للعثور على إجابات سريعة واستكشاف اهتماماتك …قراءة المزيد",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-d3d5fe4b94b2.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "التطبيقات",
+    "على",
+    "play",
+    "يوفر",
+    "تطبيق",
+    "طرقا",
+    "إضافية",
+    "للبحث",
+    "عن",
+    "المواضيع",
+    "التي",
+    "تهمك",
+    "جرب",
+    "وضع"
+  ],
+  "crawledAt": "2026-12-21T01:40:23.832Z",
+  "host": "play.google.com"
+}

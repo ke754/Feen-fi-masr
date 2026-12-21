@@ -1,0 +1,30 @@
+{
+  "id": "archive_howaini-shart-buk-muslim",
+  "title": "🏛️ [أرشيف الإنترنت] شرط البخاري ومسلم",
+  "url": "https://archive.org/details/howaini-shart-buk-muslim",
+  "description": "musacentral.com",
+  "snippet": "musacentral.com",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-a19c137d7490.json",
+  "source": "archive",
+  "keywords": [
+    "شرط",
+    "البخاري",
+    "ومسلم",
+    "musacentral",
+    "com",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:40:25.801Z",
+  "host": "archive.org"
+}

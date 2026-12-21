@@ -1,0 +1,27 @@
+{
+  "id": "crawl_e2f5468daac62fa8",
+  "title": "English",
+  "url": "https://www.google.com.ai/setprefs?sig=0_rmo0cIszAN8f3lXussvrN7B2_EU%3D&hl=en&source=homepage&sa=X&ved=2ahUKEwi46PeIr-OYAxUaY0EAHXUsO4MQ2ZgBegQIARAE",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com.ai&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com.ai&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-ai-ea936997b06a.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "www",
+    "google",
+    "com",
+    "ai"
+  ],
+  "crawledAt": "2026-12-21T01:40:25.922Z",
+  "host": "www.google.com.ai"
+}

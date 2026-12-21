@@ -3,7 +3,7 @@
   "title": "متصفّح الويب Google Chrome",
   "url": "https://www.google.com/intl/ar/chrome/",
   "description": "أصبح متصفّح Chrome أكثر بساطة وأمانًا وأسرع من ذي قبل بفضل ميزات Google الذكية.",
-  "snippet": "Chrome مصمّم ليضمن أداءً مميّزًا، مع ميزات مخصّصة لتحسين تجربة الاستخدام، مثل \"توفير البطارية\" و\"توفير الذاكرة\". يتضمّن Chrome أدوات تساعدك في إدارة علامات التبويب التي لا تريد …",
+  "snippet": "Chrome مصمّم ليضمن أداءً مميّزًا، مع ميزات مخصّصة لتحسين تجربة الاستخدام، مثل \"توفير البطارية\" و\"توفير الذاكرة\". يتضمّن Chrome أدوات تساعدك في إدارة علامات التبويب التي لا تريد …قراءة المزيد",
   "image": "https://www.google.com/chrome/static/images/homepage/homepage-v2.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "الاستخدام",
     "مثل"
   ],
-  "crawledAt": "2026-12-21T01:25:14.322Z",
+  "crawledAt": "2026-12-21T01:40:23.832Z",
   "host": "www.google.com"
 }

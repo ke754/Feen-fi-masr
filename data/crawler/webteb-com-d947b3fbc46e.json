@@ -4,7 +4,7 @@
   "url": "https://www.webteb.com/diseases",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"baby.webteb.com\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"baby.webteb.com\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.webteb.com&sz=128",
+  "image": "https://static.webteb.net/new-webteb/favicon/apple-touch-icon.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.webteb.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "webteb",
     "com"
   ],
-  "crawledAt": "2026-12-21T01:35:57.739Z",
+  "crawledAt": "2026-12-21T01:40:26.351Z",
   "host": "www.webteb.com"
 }

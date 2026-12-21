@@ -1,0 +1,27 @@
+{
+  "id": "crawl_cb6a5110d0b32bbd",
+  "title": "الإعلانات",
+  "url": "https://www.google.com.ai/intl/ar/ads/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.ai\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com.ai&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com.ai&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-ai-001b91f73dfd.json",
+  "source": "crawler",
+  "keywords": [
+    "الإعلانات",
+    "www",
+    "google",
+    "com",
+    "ai"
+  ],
+  "crawledAt": "2026-12-21T01:40:25.922Z",
+  "host": "www.google.com.ai"
+}
