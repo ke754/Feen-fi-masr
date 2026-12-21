@@ -2,7 +2,7 @@
   "id": "google_0d5f0ad9aeb6bb94",
   "title": "الخدمات الرقمية",
   "url": "https://digital.tra.gov.eg/",
-  "description": "Egypt, NTRA",
+  "description": "Egypt, NTRA مرحبا بكم، منصة الخدمات الرقمية الجهاز القومي لتنظيم الاتصالات",
   "snippet": "Egypt, NTRA مرحبا بكم، منصة الخدمات الرقمية الجهاز القومي لتنظيم الاتصالات",
   "image": "https://digital.tra.gov.eg/favicon.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=digital.tra.gov.eg&sz=128",
@@ -33,6 +33,6 @@
     "gov",
     "eg"
   ],
-  "crawledAt": "2026-12-21T15:47:05.348Z",
+  "crawledAt": "2026-12-21T16:53:28.756Z",
   "host": "digital.tra.gov.eg"
 }

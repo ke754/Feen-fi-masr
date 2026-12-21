@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a94cea9398a1ff3f",
+  "title": "Башҡортса",
+  "url": "https://ba.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9C%D1%8B%D1%81%D1%8B%D1%80%D2%99%D1%8B%D2%A3_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB_%D0%BA%D0%BB%D1%83%D0%B1%D1%82%D0%B0%D1%80%D1%8B",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ba.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ba.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ba-wikipedia-org-a54e91331929.json",
+  "source": "crawler",
+  "keywords": [
+    "башҡортса",
+    "ba",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:53:29.989Z",
+  "host": "ba.wikipedia.org"
+}

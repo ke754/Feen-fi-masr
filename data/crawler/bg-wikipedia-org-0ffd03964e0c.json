@@ -1,0 +1,27 @@
+{
+  "id": "crawl_7de19847aa03074c",
+  "title": "Български",
+  "url": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%B8_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BD%D0%B8_%D0%BE%D1%82%D0%B1%D0%BE%D1%80%D0%B8",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=bg.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bg.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "bg-wikipedia-org-0ffd03964e0c.json",
+  "source": "crawler",
+  "keywords": [
+    "български",
+    "bg",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:53:29.989Z",
+  "host": "bg.wikipedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_fe9b837563ad0241",
+  "title": "الجريدة الورقية",
+  "url": "https://www.vetogate.com/category/19",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vetogate.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vetogate.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.vetogate.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.vetogate.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "vetogate-com-fe9b837563ad.json",
+  "source": "crawler",
+  "keywords": [
+    "الجريدة",
+    "الورقية",
+    "www",
+    "vetogate",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:53:30.087Z",
+  "host": "www.vetogate.com"
+}

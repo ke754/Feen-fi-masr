@@ -1,0 +1,27 @@
+{
+  "id": "crawl_d8a68f82ce107fa3",
+  "title": "Čeština",
+  "url": "https://cs.wikipedia.org/wiki/Kategorie:Egyptsk%C3%A9_fotbalov%C3%A9_kluby",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cs-wikipedia-org-2e0e7cd264f1.json",
+  "source": "crawler",
+  "keywords": [
+    "čeština",
+    "cs",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:53:29.989Z",
+  "host": "cs.wikipedia.org"
+}

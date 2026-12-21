@@ -2,9 +2,9 @@
   "id": "crawl_25220aeedaf1763d",
   "title": "برنامج تدريب وتغذية مخصص | صحة ولياقة",
   "url": "https://www.sihawlyaqa.com/coaching/",
-  "description": "برنامج مخصص حسب جسمك وهدفك مش كل جسم ينفع له نفس النظام البرنامج بيتبني بناءً على بياناتك الحقيقية: هدفك، نمط حياتك، ومستواك الحالي عشان نوصل لنتيجة قابلة للاستمرار مش مجرد بداية قوية وتنتهي بسرعة.",
+  "description": "مقالات ونصائح حول الصحة واللياقة البدنية باللغة العربية.",
   "snippet": "برنامج مخصص حسب جسمك وهدفك مش كل جسم ينفع له نفس النظام البرنامج بيتبني بناءً على بياناتك الحقيقية: هدفك، نمط حياتك، ومستواك الحالي عشان نوصل لنتيجة قابلة للاستمرار مش مجرد بداية قوية وتنتهي بسرعة.",
-  "image": "https://www.google.com/s2/favicons?domain=www.sihawlyaqa.com&sz=128",
+  "image": "https://www.sihawlyaqa.com/favicon-96x96.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.sihawlyaqa.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "وهدفك",
     "مش"
   ],
-  "crawledAt": "2026-12-21T15:42:05.322Z",
+  "crawledAt": "2026-12-21T16:53:28.753Z",
   "host": "www.sihawlyaqa.com"
 }
