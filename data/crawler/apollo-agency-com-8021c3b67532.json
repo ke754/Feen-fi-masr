@@ -1,0 +1,26 @@
+{
+  "id": "crawl_81ff134fb806fc4d",
+  "title": "الرئيسية",
+  "url": "https://apollo-agency.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"apollo-agency.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"apollo-agency.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=apollo-agency.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=apollo-agency.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apollo-agency-com-8021c3b67532.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "apollo",
+    "agency",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:37:07.954Z",
+  "host": "apollo-agency.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_cb1e30cc5a24536d",
+  "title": "تصميم الجرافيك",
+  "url": "https://egyplans.com/%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%a7%d9%84%d8%ac%d8%b1%d8%a7%d9%81%d9%8a%d9%83/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egyplans.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egyplans.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=egyplans.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=egyplans.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "egyplans-com-5d0793508681.json",
+  "source": "crawler",
+  "keywords": [
+    "تصميم",
+    "الجرافيك",
+    "egyplans",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:37:09.244Z",
+  "host": "egyplans.com"
+}
