@@ -1,0 +1,26 @@
+{
+  "id": "crawl_b06cb5c9f7a86d9d",
+  "title": "المقالات",
+  "url": "https://www.sihawlyaqa.com/articles/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.sihawlyaqa.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.sihawlyaqa.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.sihawlyaqa.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.sihawlyaqa.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "sihawlyaqa-com-038e1cc6bac1.json",
+  "source": "crawler",
+  "keywords": [
+    "المقالات",
+    "www",
+    "sihawlyaqa",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:52:10.783Z",
+  "host": "www.sihawlyaqa.com"
+}

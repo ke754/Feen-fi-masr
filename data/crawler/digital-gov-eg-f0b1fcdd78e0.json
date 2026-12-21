@@ -1,0 +1,38 @@
+{
+  "id": "google_b3b79020a5364b01",
+  "title": "مصر الرقمية",
+  "url": "https://digital.gov.eg/",
+  "description": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
+  "snippet": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
+  "image": "https://www.google.com/s2/favicons?domain=digital.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=digital.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "digital-gov-eg-f0b1fcdd78e0.json",
+  "source": "google",
+  "keywords": [
+    "مصر",
+    "الرقمية",
+    "بوابة",
+    "الخدمات",
+    "الحكومية",
+    "منصة",
+    "تقدم",
+    "لكم",
+    "بشكل",
+    "ميسر",
+    "وشخصى",
+    "وحديث",
+    "digital",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T14:52:05.310Z",
+  "host": "digital.gov.eg"
+}

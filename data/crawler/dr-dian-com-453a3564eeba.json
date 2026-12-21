@@ -1,0 +1,27 @@
+{
+  "id": "crawl_453a3564eeba6a32",
+  "title": "متجر العافية",
+  "url": "https://dr-dian.com/ar/shop",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dr-dian.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dr-dian.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=dr-dian.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=dr-dian.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dr-dian-com-453a3564eeba.json",
+  "source": "crawler",
+  "keywords": [
+    "متجر",
+    "العافية",
+    "dr",
+    "dian",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:52:11.181Z",
+  "host": "dr-dian.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ee2a52b9acb8b781",
+  "title": "فيسبوك",
+  "url": "https://www.facebook.com/sharer.php?u=https://nabdalbalad.com/?p=44799",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nabdalbalad.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nabdalbalad.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-ee2a52b9acb8.json",
+  "source": "crawler",
+  "keywords": [
+    "فيسبوك",
+    "www",
+    "facebook",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:52:13.849Z",
+  "host": "www.facebook.com"
+}
