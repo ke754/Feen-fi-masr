@@ -1,0 +1,38 @@
+{
+  "id": "archive_NKRWT",
+  "title": "🏛️ [أرشيف الإنترنت] روايات الدكتور نجيب الكيلاني",
+  "url": "https://archive.org/details/NKRWT",
+  "description": "روايات الدكتور نجيب الكيلاني NK001 Al-Kelani - Omar Appears in Jerusalem نجيب الكيلاني - روايات اسلامية - عمر يظهر في القدس - انجليزي - دار بن حزم https://archive.org/download/NKRWT/NK001.pdf NK002 نجيب الكيلاني - اعداء",
+  "snippet": "روايات الدكتور نجيب الكيلاني NK001 Al-Kelani - Omar Appears in Jerusalem نجيب الكيلاني - روايات اسلامية - عمر يظهر في القدس - انجليزي - دار بن حزم https://archive.org/download/NKRWT/NK001.pdf NK002 نجيب الكيلاني - اعداء",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-b54612f92ca0.json",
+  "source": "archive",
+  "keywords": [
+    "روايات",
+    "الدكتور",
+    "نجيب",
+    "الكيلاني",
+    "nk001",
+    "al",
+    "kelani",
+    "omar",
+    "appears",
+    "in",
+    "jerusalem",
+    "اسلامية",
+    "عمر",
+    "يظهر",
+    "في"
+  ],
+  "crawledAt": "2026-12-21T02:10:25.685Z",
+  "host": "archive.org"
+}

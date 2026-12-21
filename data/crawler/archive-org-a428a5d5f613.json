@@ -1,0 +1,26 @@
+{
+  "id": "archive_bonok",
+  "title": "🏛️ [أرشيف الإنترنت] بنوك",
+  "url": "https://archive.org/details/bonok",
+  "description": "بنوك",
+  "snippet": "بنوك",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-a428a5d5f613.json",
+  "source": "archive",
+  "keywords": [
+    "بنوك",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:10:26.573Z",
+  "host": "archive.org"
+}

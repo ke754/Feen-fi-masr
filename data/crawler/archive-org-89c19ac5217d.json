@@ -1,0 +1,30 @@
+{
+  "id": "archive_somamat_naj2_hotmail_20160201",
+  "title": "🏛️ [أرشيف الإنترنت] محاسبة بنوك وتامين وآى اكيو",
+  "url": "https://archive.org/details/somamat_naj2_hotmail_20160201",
+  "description": "بنوك وتامين",
+  "snippet": "بنوك وتامين",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-89c19ac5217d.json",
+  "source": "archive",
+  "keywords": [
+    "محاسبة",
+    "بنوك",
+    "وتامين",
+    "وآى",
+    "اكيو",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:10:26.573Z",
+  "host": "archive.org"
+}
