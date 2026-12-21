@@ -1,0 +1,28 @@
+{
+  "id": "crawl_9348714860aa16f0",
+  "title": "المكتبة الرقمية السعودية",
+  "url": "https://sdl.edu.sa/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.refseek.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.refseek.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=sdl.edu.sa&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=sdl.edu.sa&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "sdl-edu-sa-e4ef72ba3218.json",
+  "source": "crawler",
+  "keywords": [
+    "المكتبة",
+    "الرقمية",
+    "السعودية",
+    "sdl",
+    "edu",
+    "sa"
+  ],
+  "crawledAt": "2026-12-21T16:43:30.462Z",
+  "host": "sdl.edu.sa"
+}

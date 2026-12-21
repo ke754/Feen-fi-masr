@@ -1,0 +1,27 @@
+{
+  "id": "crawl_95bd3179616fa79e",
+  "title": "المكتبة الوطنية الجزائرية",
+  "url": "https://biblionat.dz/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.refseek.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.refseek.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=biblionat.dz&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=biblionat.dz&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "biblionat-dz-de2927e65382.json",
+  "source": "crawler",
+  "keywords": [
+    "المكتبة",
+    "الوطنية",
+    "الجزائرية",
+    "biblionat",
+    "dz"
+  ],
+  "crawledAt": "2026-12-21T16:43:30.462Z",
+  "host": "biblionat.dz"
+}

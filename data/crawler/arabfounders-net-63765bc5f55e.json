@@ -4,7 +4,7 @@
   "url": "https://arabfounders.net/",
   "description": "عرب فاوندرز ArabFounders منصة اعلامية تسلّط الضوء على عالم الشركات الناشئة والاستثمار الجريء والموضوعات التي تهم رواد الأعمال العرب.",
   "snippet": "عرب فاوندرز ArabFounders منصة اعلامية تسلّط الضوء على عالم الشركات الناشئة والاستثمار الجريء والموضوعات التي تهم رواد الأعمال العرب.",
-  "image": "https://www.google.com/s2/favicons?domain=arabfounders.net&sz=128",
+  "image": "https://arabfounders.net/wp-content/uploads/2020/03/FB.png",
   "favicon": "https://www.google.com/s2/favicons?domain=arabfounders.net&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "الضوء",
     "على"
   ],
-  "crawledAt": "2026-12-21T15:32:05.366Z",
+  "crawledAt": "2026-12-21T16:43:28.740Z",
   "host": "arabfounders.net"
 }
