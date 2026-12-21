@@ -1,0 +1,38 @@
+{
+  "id": "bing_1fe60dffb59bb169",
+  "title": "ChatGPT - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt&hl=ar",
+  "description": "قم بتنزيل تطبيق ChatGPT اليوم. يبدأ الحفاظ على أمان بياناتك بفهم الطريقة التي يتّبعها مطوِّرو التطبيقات لجمع بياناتك ومشاركتها. قد تختلف خصوصية البيانات وممارسات الأمان حسب كيفية استخدامك للتطبيق...",
+  "snippet": "قم بتنزيل تطبيق ChatGPT اليوم. يبدأ الحفاظ على أمان بياناتك بفهم الطريقة التي يتّبعها مطوِّرو التطبيقات لجمع بياناتك ومشاركتها. قد تختلف خصوصية البيانات وممارسات الأمان حسب كيفية استخدامك للتطبيق...",
+  "image": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-1fe60dffb59b.json",
+  "source": "bing",
+  "keywords": [
+    "chatgpt",
+    "التطبيقات",
+    "على",
+    "google",
+    "play",
+    "قم",
+    "بتنزيل",
+    "تطبيق",
+    "اليوم",
+    "يبدأ",
+    "الحفاظ",
+    "أمان",
+    "بياناتك",
+    "بفهم",
+    "الطريقة"
+  ],
+  "crawledAt": "2026-12-21T16:18:40.307Z",
+  "host": "play.google.com"
+}
