@@ -1,0 +1,26 @@
+{
+  "id": "crawl_f774bd1fb9d2e843",
+  "title": "Abstract Wikipedia",
+  "url": "https://abstract.wikipedia.org/wiki/Abstract_Wikipedia:Main_page",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=abstract.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=abstract.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "abstract-wikipedia-org-2435b4a6243a.json",
+  "source": "crawler",
+  "keywords": [
+    "abstract",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:25:25.714Z",
+  "host": "abstract.wikipedia.org"
+}

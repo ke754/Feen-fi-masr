@@ -1,9 +1,9 @@
 {
   "id": "crawl_977d5dc93495d24a",
-  "title": "الأحداث الجارية",
+  "title": "العربية",
   "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9:%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB_%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
@@ -21,8 +21,9 @@
     "الجارية",
     "ar",
     "wikipedia",
-    "org"
+    "org",
+    "العربية"
   ],
-  "crawledAt": "2026-12-21T01:25:31.262Z",
+  "crawledAt": "2026-12-21T02:25:25.721Z",
   "host": "ar.wikipedia.org"
 }

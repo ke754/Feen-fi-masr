@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a191bd1efc403490",
+  "title": "Чӑвашла",
+  "url": "https://cv.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8:%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8_%C4%83%D1%88%D0%BB%C4%83%D1%85%C4%95",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=cv.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cv.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cv-wikipedia-org-f9e3aba9322d.json",
+  "source": "crawler",
+  "keywords": [
+    "чӑвашла",
+    "cv",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:25:26.049Z",
+  "host": "cv.wikipedia.org"
+}

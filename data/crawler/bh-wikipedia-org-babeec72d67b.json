@@ -1,0 +1,27 @@
+{
+  "id": "crawl_611294bc5a934bee",
+  "title": "भोजपुरी",
+  "url": "https://bh.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BF%E0%A4%AA%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE:%E0%A4%AC%E0%A4%BF%E0%A4%B8%E0%A4%AF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=bh.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bh.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "bh-wikipedia-org-babeec72d67b.json",
+  "source": "crawler",
+  "keywords": [
+    "जप",
+    "bh",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:25:26.048Z",
+  "host": "bh.wikipedia.org"
+}
