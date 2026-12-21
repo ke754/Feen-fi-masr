@@ -4,7 +4,7 @@
   "url": "https://agwabarda.com/service-maintenance.php",
   "description": "احجز خدمة صيانة تكييفات لجميع ماركات التكييف مع شركة أجواء باردة. فحص أعطال، شحن فريون أصلي، تنظيف بالبخار، تركيب ونقل المكيفات بأفضل سعر. اتصل 01031000077",
   "snippet": "احجز خدمة صيانة تكييفات لجميع ماركات التكييف مع شركة أجواء باردة. فحص أعطال، شحن فريون أصلي، تنظيف بالبخار، تركيب ونقل المكيفات بأفضل سعر. اتصل 01031000077",
-  "image": "https://www.google.com/s2/favicons?domain=agwabarda.com&sz=128",
+  "image": "https://agwabarda.com/assets/images/ac-maintenance-hero.webp",
   "favicon": "https://www.google.com/s2/favicons?domain=agwabarda.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "التكييف",
     "مع"
   ],
-  "crawledAt": "2026-12-21T16:18:40.807Z",
+  "crawledAt": "2026-12-21T17:13:28.786Z",
   "host": "agwabarda.com"
 }

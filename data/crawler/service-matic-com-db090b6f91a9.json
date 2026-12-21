@@ -4,7 +4,7 @@
   "url": "https://service-matic.com/",
   "description": "سيرفيس ماتيك | متخصصون في صيانة الثلاجات والديب فريزر والغسالات وغرف التبريد المركزية. فنيون محترفون، قطع غيار أصلية، وخدمة سريعة في القاهرة والجيزة على مدار الساعة. اتصل الآن 01150831621.",
   "snippet": "سيرفيس ماتيك | متخصصون في صيانة الثلاجات والديب فريزر والغسالات وغرف التبريد المركزية. فنيون محترفون، قطع غيار أصلية، وخدمة سريعة في القاهرة والجيزة على مدار الساعة. اتصل الآن 01150831621.",
-  "image": "https://www.google.com/s2/favicons?domain=service-matic.com&sz=128",
+  "image": "https://service-matic.com/img/logo.webp",
   "favicon": "https://www.google.com/s2/favicons?domain=service-matic.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "محترفون",
     "قطع"
   ],
-  "crawledAt": "2026-12-21T16:18:40.807Z",
+  "crawledAt": "2026-12-21T17:13:28.786Z",
   "host": "service-matic.com"
 }

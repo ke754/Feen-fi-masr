@@ -1,0 +1,26 @@
+{
+  "id": "crawl_c8169b3f78bde136",
+  "title": "من نحن",
+  "url": "https://cairotech.eg/about/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cairotech.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cairotech.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=cairotech.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cairotech.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cairotech-eg-f1026678f4a3.json",
+  "source": "crawler",
+  "keywords": [
+    "من",
+    "نحن",
+    "cairotech",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T17:13:30.140Z",
+  "host": "cairotech.eg"
+}
