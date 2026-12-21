@@ -1,0 +1,28 @@
+{
+  "id": "crawl_2aabaace87827bc8",
+  "title": "اغاني عراقية",
+  "url": "https://www.albumaty.com/a/cat/3.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.albumaty.com\" (zzzzqqqq9999nonexistent).",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.albumaty.com\" (zzzzqqqq9999nonexistent).",
+  "image": "https://www.google.com/s2/favicons?domain=www.albumaty.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.albumaty.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "albumaty-com-2aabaace8782.json",
+  "source": "crawler",
+  "keywords": [
+    "اغاني",
+    "عراقية",
+    "www",
+    "albumaty",
+    "com",
+    "zzzzqqqq9999nonexistent"
+  ],
+  "crawledAt": "2026-12-21T01:23:47.694Z",
+  "host": "www.albumaty.com"
+}
