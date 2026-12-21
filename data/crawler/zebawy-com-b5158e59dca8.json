@@ -1,0 +1,25 @@
+{
+  "id": "crawl_21750e15d445a1c4",
+  "title": "الرئيسية",
+  "url": "https://zebawy.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zebawy.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zebawy.com\".",
+  "image": "https://zebawy.com/wp-content/uploads/2019/04/cropped-zebawy-180x180.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=zebawy.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zebawy-com-b5158e59dca8.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "zebawy",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:45:25.498Z",
+  "host": "zebawy.com"
+}

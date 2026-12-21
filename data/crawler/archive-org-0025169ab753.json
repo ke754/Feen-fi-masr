@@ -1,0 +1,29 @@
+{
+  "id": "archive_hassriyat_hakim3",
+  "title": "🏛️ [أرشيف الإنترنت] hakim maghribi",
+  "url": "https://archive.org/details/hassriyat_hakim3",
+  "description": "كتب حصرية",
+  "snippet": "كتب حصرية",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-0025169ab753.json",
+  "source": "archive",
+  "keywords": [
+    "hakim",
+    "maghribi",
+    "كتب",
+    "حصرية",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:45:25.023Z",
+  "host": "archive.org"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "archive_AbdelHalimMahmoudBooks",
+  "title": "🏛️ [أرشيف الإنترنت] Abdel Halim Mahmoud books",
+  "url": "https://archive.org/details/AbdelHalimMahmoudBooks",
+  "description": "Collection of books, the Grand Imam Dr. Abdel Halim Mahmoud Al-Azhar Sheikh الأعمال الكاملة للدكتور عبد الحليم محمود إمام الجامع الأزهر الشريف رحمه الله مقدمة من مكتبات المودة http://almuada.mam9.com/ ذو النون المصري عبد",
+  "snippet": "Collection of books, the Grand Imam Dr. Abdel Halim Mahmoud Al-Azhar Sheikh الأعمال الكاملة للدكتور عبد الحليم محمود إمام الجامع الأزهر الشريف رحمه الله مقدمة من مكتبات المودة http://almuada.mam9.com/ ذو النون المصري عبد",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-5d1bdfb83e4e.json",
+  "source": "archive",
+  "keywords": [
+    "abdel",
+    "halim",
+    "mahmoud",
+    "books",
+    "collection",
+    "of",
+    "the",
+    "grand",
+    "imam",
+    "dr",
+    "al",
+    "azhar",
+    "sheikh",
+    "الأعمال",
+    "الكاملة"
+  ],
+  "crawledAt": "2026-12-21T02:45:25.023Z",
+  "host": "archive.org"
+}

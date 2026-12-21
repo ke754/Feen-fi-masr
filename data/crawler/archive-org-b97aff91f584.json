@@ -1,0 +1,31 @@
+{
+  "id": "archive_Tourism-01",
+  "title": "🏛️ [أرشيف الإنترنت] السفر والسياحة - اسطوانة الرسائل العلمية الأولى",
+  "url": "https://archive.org/details/Tourism-01",
+  "description": "السفر والسياحة - اسطوانة الرسائل العلمية الأولى",
+  "snippet": "السفر والسياحة - اسطوانة الرسائل العلمية الأولى",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-b97aff91f584.json",
+  "source": "archive",
+  "keywords": [
+    "السفر",
+    "والسياحة",
+    "اسطوانة",
+    "الرسائل",
+    "العلمية",
+    "الأولى",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:45:24.858Z",
+  "host": "archive.org"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "archive_SheikhMohamedOmran",
+  "title": "🏛️ [أرشيف الإنترنت] Sheikh Mohamed Omran",
+  "url": "https://archive.org/details/SheikhMohamedOmran",
+  "description": "Sheikh Mohamed Omran inshad madih sufi المنشد العبقري الشيخ محمد عمران منشد من زمن النهاوند والسيكا والعجم مهداه إلى روحه الطيبة من مكتبات المودة http://almuada.mam9.com/",
+  "snippet": "Sheikh Mohamed Omran inshad madih sufi المنشد العبقري الشيخ محمد عمران منشد من زمن النهاوند والسيكا والعجم مهداه إلى روحه الطيبة من مكتبات المودة http://almuada.mam9.com/",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-5116870b4250.json",
+  "source": "archive",
+  "keywords": [
+    "sheikh",
+    "mohamed",
+    "omran",
+    "inshad",
+    "madih",
+    "sufi",
+    "المنشد",
+    "العبقري",
+    "الشيخ",
+    "محمد",
+    "عمران",
+    "منشد",
+    "من",
+    "زمن",
+    "النهاوند"
+  ],
+  "crawledAt": "2026-12-21T02:45:25.024Z",
+  "host": "archive.org"
+}

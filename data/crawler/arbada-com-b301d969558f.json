@@ -4,7 +4,7 @@
   "url": "https://www.arbada.com/categories/%D8%A7%D9%81%D9%84%D8%A7%D9%85-%D8%B3%D9%83%D8%B3-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D8%B9%D8%B1%D8%A8%D9%8A/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.arbada.com\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.arbada.com\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.arbada.com&sz=128",
+  "image": "https://www.arbada.com/ar-icon.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.arbada.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "arbada",
     "com"
   ],
-  "crawledAt": "2026-12-21T02:40:38.231Z",
+  "crawledAt": "2026-12-21T02:45:25.593Z",
   "host": "www.arbada.com"
 }
