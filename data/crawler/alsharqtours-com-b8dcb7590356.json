@@ -1,0 +1,26 @@
+{
+  "id": "crawl_b8dcb7590356ba54",
+  "title": "الرحلات الداخلية",
+  "url": "http://alsharqtours.com/trips",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alsharqtours.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alsharqtours.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "alsharqtours-com-b8dcb7590356.json",
+  "source": "crawler",
+  "keywords": [
+    "الرحلات",
+    "الداخلية",
+    "alsharqtours",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:33:31.709Z",
+  "host": "alsharqtours.com"
+}

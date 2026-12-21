@@ -4,7 +4,7 @@
   "url": "http://alsharqtours.com/",
   "description": "شركة الشرق للسياحة — رحلات شرم الشيخ والغردقة ودهب، برامج عمرة، حجز تذاكر طيران دولية، ومساعدة في تأشيرة تركيا. احجز استفسارك عبر واتساب.",
   "snippet": "شركة الشرق للسياحة — رحلات شرم الشيخ والغردقة ودهب، برامج عمرة، حجز تذاكر طيران دولية، ومساعدة في تأشيرة تركيا. احجز استفسارك عبر واتساب.",
-  "image": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "image": "https://al-sharq-tourism.vercel.app/og-image.png",
   "favicon": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
   "isSafe": false,
   "safetyStatus": "caution",
@@ -32,6 +32,6 @@
     "تذاكر",
     "طيران"
   ],
-  "crawledAt": "2026-12-21T15:27:05.462Z",
+  "crawledAt": "2026-12-21T17:33:28.710Z",
   "host": "alsharqtours.com"
 }

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0ab2b1a9bff444ce",
+  "title": "حجز طيران",
+  "url": "http://alsharqtours.com/international-flights",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alsharqtours.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alsharqtours.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "alsharqtours-com-0ab2b1a9bff4.json",
+  "source": "crawler",
+  "keywords": [
+    "حجز",
+    "طيران",
+    "alsharqtours",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:33:31.709Z",
+  "host": "alsharqtours.com"
+}

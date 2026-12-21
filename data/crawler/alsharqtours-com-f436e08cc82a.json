@@ -1,0 +1,25 @@
+{
+  "id": "crawl_f436e08cc82ad97f",
+  "title": "العمرة",
+  "url": "http://alsharqtours.com/umrah",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alsharqtours.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alsharqtours.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=alsharqtours.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "alsharqtours-com-f436e08cc82a.json",
+  "source": "crawler",
+  "keywords": [
+    "العمرة",
+    "alsharqtours",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:33:31.709Z",
+  "host": "alsharqtours.com"
+}
