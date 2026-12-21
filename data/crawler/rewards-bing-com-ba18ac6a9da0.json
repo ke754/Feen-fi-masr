@@ -1,0 +1,38 @@
+{
+  "id": "bing_ba18ac6a9da05849",
+  "title": "About – Microsoft Rewards",
+  "url": "https://rewards.bing.com/welcome",
+  "description": "اربح نقاطا باستخدام Microsoft Rewards، وقابلة للاسترداد مقابل بطاقات الهدايا، وإدخالات السحب الإضافية، والمزيد.",
+  "snippet": "Level bonus: Based on the level you held at the end of the previous month: 100 points (Member), 300 points (Silver), or 700 points (Gold). All monthly bonus points are claimable points and you must claim them within 30 days on rewards.bing.com, or they expire.",
+  "image": "https://bing.com/th?id=OMR.RewardsOpenGraphBanner.png&pid=Rewards",
+  "favicon": "https://www.google.com/s2/favicons?domain=rewards.bing.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "rewards-bing-com-ba18ac6a9da0.json",
+  "source": "bing",
+  "keywords": [
+    "about",
+    "microsoft",
+    "rewards",
+    "level",
+    "bonus",
+    "based",
+    "on",
+    "the",
+    "you",
+    "held",
+    "at",
+    "end",
+    "of",
+    "previous",
+    "month"
+  ],
+  "crawledAt": "2026-12-21T20:02:50.116Z",
+  "host": "rewards.bing.com"
+}

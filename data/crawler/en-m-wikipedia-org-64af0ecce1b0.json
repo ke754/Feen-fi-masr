@@ -1,0 +1,38 @@
+{
+  "id": "bing_64af0ecce1b0835a",
+  "title": "100 points - Wikipedia",
+  "url": "https://en.m.wikipedia.org/wiki/100_points",
+  "description": "This disambiguation page lists articles associated with the title 100 points. If an internal link incorrectly led you here, you may wish to change the link to point directly to the intended article.",
+  "snippet": "This disambiguation page lists articles associated with the title 100 points. If an internal link incorrectly led you here, you may wish to change the link to point directly to the intended article.",
+  "image": "https://en.m.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-m-wikipedia-org-64af0ecce1b0.json",
+  "source": "bing",
+  "keywords": [
+    "100",
+    "points",
+    "wikipedia",
+    "this",
+    "disambiguation",
+    "page",
+    "lists",
+    "articles",
+    "associated",
+    "with",
+    "the",
+    "title",
+    "if",
+    "an",
+    "internal"
+  ],
+  "crawledAt": "2026-12-21T20:02:50.116Z",
+  "host": "en.m.wikipedia.org"
+}

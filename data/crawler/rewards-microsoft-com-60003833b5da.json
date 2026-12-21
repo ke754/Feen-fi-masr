@@ -1,0 +1,38 @@
+{
+  "id": "bing_60003833b5dabdf4",
+  "title": "Redeem – Microsoft Rewards",
+  "url": "https://rewards.microsoft.com/redeem",
+  "description": "مكافآت الاستعراض، بما في ذلك بطاقات الهدايا وإدخالات السحب والمزيد، التي يمكن استرداد قيمتها باستخدام نقاطك Microsoft Rewards.",
+  "snippet": "Browse rewards, including gift cards, sweepstakes entries, and more, redeemable with your Microsoft Rewards points.",
+  "image": "https://bing.com/th?id=OMR.RewardsOpenGraphBanner.png&pid=Rewards",
+  "favicon": "https://www.google.com/s2/favicons?domain=rewards.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "rewards-microsoft-com-60003833b5da.json",
+  "source": "bing",
+  "keywords": [
+    "redeem",
+    "microsoft",
+    "rewards",
+    "browse",
+    "including",
+    "gift",
+    "cards",
+    "sweepstakes",
+    "entries",
+    "and",
+    "more",
+    "redeemable",
+    "with",
+    "your",
+    "points"
+  ],
+  "crawledAt": "2026-12-21T20:02:50.115Z",
+  "host": "rewards.microsoft.com"
+}
