@@ -2,9 +2,9 @@
   "id": "crawl_b35d3ee0bf07c0ad",
   "title": "Ænglisc",
   "url": "https://ang.wikipedia.org/wiki/Letseburg",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ang.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ab.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ab.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1280px-Flag_of_Luxembourg.svg.png?utm_source=ang.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ang.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T19:28:49.867Z",
+  "crawledAt": "2026-12-21T19:29:13.436Z",
   "host": "ang.wikipedia.org"
 }

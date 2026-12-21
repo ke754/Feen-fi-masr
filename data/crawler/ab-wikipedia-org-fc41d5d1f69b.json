@@ -2,9 +2,9 @@
   "id": "crawl_11b8f50e9047895d",
   "title": "Аԥсшәа",
   "url": "https://ab.wikipedia.org/wiki/%D0%9B%D0%B8%D1%83%D0%BA%D1%81%D0%B5%D0%BC%D0%B1%D1%83%D1%80%D0%B3",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ang.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ang.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1280px-Flag_of_Luxembourg.svg.png?utm_source=ab.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T19:28:49.867Z",
+  "crawledAt": "2026-12-21T19:29:13.521Z",
   "host": "ab.wikipedia.org"
 }

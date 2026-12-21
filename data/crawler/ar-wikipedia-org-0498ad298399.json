@@ -1,9 +1,9 @@
 {
   "id": "bing_wiki_c22120da44f905b7",
-  "title": "لوكسمبورغ — ويكيبيديا",
+  "title": "العربية",
   "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%83%D8%B3%D9%85%D8%A8%D9%88%D8%B1%D8%BA",
-  "description": "مقالة ومعلومات موثوقة حول لوكسمبورغ.",
-  "snippet": "مقالة ومعلومات موثوقة حول لوكسمبورغ.",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ang.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ang.wikipedia.org\".",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/1280px-Flag_of_Luxembourg.svg.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
@@ -18,8 +18,12 @@
   "source": "bing",
   "keywords": [
     "لوكسمبورغ",
-    "ويكيبيديا"
+    "ويكيبيديا",
+    "العربية",
+    "ar",
+    "wikipedia",
+    "org"
   ],
-  "crawledAt": "2026-12-21T19:28:45.328Z",
+  "crawledAt": "2026-12-21T19:29:13.522Z",
   "host": "ar.wikipedia.org"
 }
