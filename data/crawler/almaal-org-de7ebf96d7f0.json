@@ -1,0 +1,26 @@
+{
+  "id": "crawl_de7ebf96d7f07ada",
+  "title": "أفكار مشاريع",
+  "url": "https://almaal.org/category/projects-ideas",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "almaal-org-de7ebf96d7f0.json",
+  "source": "crawler",
+  "keywords": [
+    "أفكار",
+    "مشاريع",
+    "almaal",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.851Z",
+  "host": "almaal.org"
+}

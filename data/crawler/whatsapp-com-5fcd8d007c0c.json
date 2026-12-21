@@ -1,0 +1,28 @@
+{
+  "id": "crawl_7cd82e9c0d6b7fa0",
+  "title": "تابع القناة على واتساب",
+  "url": "https://whatsapp.com/channel/0029VbEv7HBElagpdNBrf51H",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-5fcd8d007c0c.json",
+  "source": "crawler",
+  "keywords": [
+    "تابع",
+    "القناة",
+    "على",
+    "واتساب",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.818Z",
+  "host": "whatsapp.com"
+}

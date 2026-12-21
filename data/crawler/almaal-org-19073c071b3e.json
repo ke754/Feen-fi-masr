@@ -1,0 +1,27 @@
+{
+  "id": "crawl_19073c071b3e0f65",
+  "title": "الدولار 54.15ج.م",
+  "url": "https://almaal.org/tools/currency-rates",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "almaal-org-19073c071b3e.json",
+  "source": "crawler",
+  "keywords": [
+    "الدولار",
+    "54",
+    "15ج",
+    "almaal",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.850Z",
+  "host": "almaal.org"
+}

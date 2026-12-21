@@ -1,0 +1,26 @@
+{
+  "id": "crawl_41f8e1e9efc794c5",
+  "title": "الاستثمار العقاري",
+  "url": "https://almaal.org/category/real-estate-investment",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "almaal-org-41f8e1e9efc7.json",
+  "source": "crawler",
+  "keywords": [
+    "الاستثمار",
+    "العقاري",
+    "almaal",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.851Z",
+  "host": "almaal.org"
+}

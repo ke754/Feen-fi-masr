@@ -1,0 +1,29 @@
+{
+  "id": "crawl_946f7fd6b902f421",
+  "title": "اسأل مجتمع صناع المال",
+  "url": "https://community.almaal.org/ask-question",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=community.almaal.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=community.almaal.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "community-almaal-org-946f7fd6b902.json",
+  "source": "crawler",
+  "keywords": [
+    "اسأل",
+    "مجتمع",
+    "صناع",
+    "المال",
+    "community",
+    "almaal",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.817Z",
+  "host": "community.almaal.org"
+}

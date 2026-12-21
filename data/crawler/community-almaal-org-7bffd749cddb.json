@@ -1,0 +1,28 @@
+{
+  "id": "crawl_8c1ccd5960c6a56a",
+  "title": "مجتمع صناع المال",
+  "url": "https://community.almaal.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=community.almaal.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=community.almaal.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "community-almaal-org-7bffd749cddb.json",
+  "source": "crawler",
+  "keywords": [
+    "مجتمع",
+    "صناع",
+    "المال",
+    "community",
+    "almaal",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.818Z",
+  "host": "community.almaal.org"
+}

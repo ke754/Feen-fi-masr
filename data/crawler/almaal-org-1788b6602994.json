@@ -1,0 +1,28 @@
+{
+  "id": "crawl_1788b66029946726",
+  "title": "ذهب عيار 21 5,590ج.م",
+  "url": "https://almaal.org/tools/gold-price",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"almaal.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=almaal.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "almaal-org-1788b6602994.json",
+  "source": "crawler",
+  "keywords": [
+    "ذهب",
+    "عيار",
+    "21",
+    "590ج",
+    "almaal",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:58:30.817Z",
+  "host": "almaal.org"
+}
