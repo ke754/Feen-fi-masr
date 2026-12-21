@@ -1,0 +1,37 @@
+{
+  "id": "bing_3e135dd21df39cb5",
+  "title": "‫Gemini Notebook | أداة بحث وشريك تفكير بالذكاء الاصطناعي",
+  "url": "https://notebook.google/?hl=ar",
+  "description": "تعرَّف على Gemini Notebook، أداة البحث بالذكاء الاصطناعي وشريكك في التفكير الذي يُحلل مصادرك، ويُبسط المواضيع المعقَّدة، ويُحسّن المحتوى الذي تقدّمه.",
+  "snippet": "يمكنك إنشاء تقارير مكتوبة مخصّصة لتلبية احتياجاتك المحدّدة، بدءًا من استراتيجية المبيعات وصولاً إلى تحليل الأعمال الفنية. نشجعك على البدء بتجربة أحد دفاتر الملاحظات المتاحة للجميع هذه. يمكنك طرح الأسئلة وإنشاء الملخّصات واستلهام الأفكار لإنشاء دفتر الملاحظات ا",
+  "image": "https://notebook.google/assets/static/notebook_lm_share.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=notebook.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "notebook-google-3e135dd21df3.json",
+  "source": "bing",
+  "keywords": [
+    "gemini",
+    "notebook",
+    "أداة",
+    "بحث",
+    "وشريك",
+    "تفكير",
+    "بالذكاء",
+    "الاصطناعي",
+    "يمكنك",
+    "إنشاء",
+    "تقارير",
+    "مكتوبة",
+    "مخصصة",
+    "لتلبية",
+    "احتياجاتك"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.109Z",
+  "host": "notebook.google"
+}

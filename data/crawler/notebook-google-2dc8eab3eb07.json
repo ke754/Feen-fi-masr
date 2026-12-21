@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0a9dfd379f3beb44",
+  "title": "نظرة عامة",
+  "url": "https://notebook.google/intl/ar-EG",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"notebook.google\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"notebook.google\".",
+  "image": "https://www.google.com/s2/favicons?domain=notebook.google&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=notebook.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "notebook-google-2dc8eab3eb07.json",
+  "source": "crawler",
+  "keywords": [
+    "نظرة",
+    "عامة",
+    "notebook",
+    "google"
+  ],
+  "crawledAt": "2026-12-21T19:30:10.149Z",
+  "host": "notebook.google"
+}

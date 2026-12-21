@@ -1,0 +1,37 @@
+{
+  "id": "bing_7a89d3ba2a72b6c4",
+  "title": "Gemini — Google DeepMind",
+  "url": "https://deepmind.google/models/gemini/",
+  "description": "1/5 “Gemini 4 Neon helps turn scattered information into clear, grounded answers. It delivers a compelling balance of quality, cost, and speed to day-to-day workplace tasks. In our early evaluations, it matched or exceeded Gemini 4 Carbon on overall quality at 3x the speed and 60% of the cost. We’re excited to bring th",
+  "snippet": "1/5 “Gemini 4 Neon helps turn scattered information into clear, grounded answers. It delivers a compelling balance of quality, cost, and speed to day-to-day workplace tasks. In our early evaluations, it matched or exceeded Gemini 4 Carbon on overall quality at",
+  "image": "https://www.google.com/s2/favicons?domain=deepmind.google&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=deepmind.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "deepmind-google-1b45a4f87bd4.json",
+  "source": "bing",
+  "keywords": [
+    "gemini",
+    "google",
+    "deepmind",
+    "neon",
+    "helps",
+    "turn",
+    "scattered",
+    "information",
+    "into",
+    "clear",
+    "grounded",
+    "answers",
+    "it",
+    "delivers",
+    "compelling"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.109Z",
+  "host": "deepmind.google"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bing_ebb66f5f63117e82",
+  "title": "Sign in | Gemini Enterprise – Business edition",
+  "url": "https://business.gemini.google/",
+  "description": "Sign in to your Gemini Enterprise – Business edition account. Use AI agents all in one secure platform.",
+  "snippet": "Sign in to your Gemini Enterprise – Business edition account. Use AI agents all in one secure platform.",
+  "image": "https://www.google.com/s2/favicons?domain=business.gemini.google&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=business.gemini.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "business-gemini-google-8ce019c9c2e9.json",
+  "source": "bing",
+  "keywords": [
+    "sign",
+    "in",
+    "gemini",
+    "enterprise",
+    "business",
+    "edition",
+    "to",
+    "your",
+    "account",
+    "use",
+    "ai",
+    "agents",
+    "all",
+    "one",
+    "secure"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.109Z",
+  "host": "business.gemini.google"
+}

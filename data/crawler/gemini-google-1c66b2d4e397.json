@@ -1,0 +1,37 @@
+{
+  "id": "bing_1c66b2d4e3975c78",
+  "title": "‫Gemini: مساعدك المستند إلى الذكاء الاصطناعي من Google",
+  "url": "https://gemini.google/sa/about/?hl=ar",
+  "description": "تعمَّق في تفكيرك مع Gemini 4 Neon، النموذج الرائد من Google. استكشِف ميزة Gemini Live التي تتيح لك التحدّث مباشرةً مع Gemini، وأنجِز مهامك اليومية، وحوِّل أفكارك إلى إنجازات.",
+  "snippet": "‫Neural Expressive هي لغة التصميم الوظيفية الجديدة في Gemini المبتكَرة لتناسب عصر الذكاء الاصطناعي، وتشمل جوانب مختلفة مثل خط الكتابة والتجاوب الحسي والردود الصورية والألوان الزاهية. يندمج Gemini Live الآن في محادثاتك، ويتيح الانتقال بسلاسة بين التحدّث والكتاب",
+  "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+  "favicon": "https://www.google.com/s2/favicons?domain=gemini.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gemini-google-1c66b2d4e397.json",
+  "source": "bing",
+  "keywords": [
+    "gemini",
+    "مساعدك",
+    "المستند",
+    "إلى",
+    "الذكاء",
+    "الاصطناعي",
+    "من",
+    "google",
+    "neural",
+    "expressive",
+    "هي",
+    "لغة",
+    "التصميم",
+    "الوظيفية",
+    "الجديدة"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.108Z",
+  "host": "gemini.google"
+}

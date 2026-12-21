@@ -1,0 +1,26 @@
+{
+  "id": "crawl_850874f3d4ff6255",
+  "title": "إنشاء الصور",
+  "url": "https://gemini.google/sa/overview/image-generation/?hl=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"gemini.google\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"gemini.google\".",
+  "image": "https://www.google.com/s2/favicons?domain=gemini.google&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=gemini.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gemini-google-850874f3d4ff.json",
+  "source": "crawler",
+  "keywords": [
+    "إنشاء",
+    "الصور",
+    "gemini",
+    "google"
+  ],
+  "crawledAt": "2026-12-21T19:30:10.059Z",
+  "host": "gemini.google"
+}

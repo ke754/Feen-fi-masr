@@ -1,0 +1,27 @@
+{
+  "id": "crawl_993a76c35d3eb125",
+  "title": "جرِّب Gemini",
+  "url": "https://gemini.google.com/?promo=argon&utm_medium=web&utm_source=gemini&utm_campaign=G4_argon_CTA_microsite&campaign_id=G4_argon_CTA_microsite",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"gemini.google\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"gemini.google\".",
+  "image": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "gemini-google-com-bbe440dea86a.json",
+  "source": "crawler",
+  "keywords": [
+    "جرب",
+    "gemini",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:30:10.060Z",
+  "host": "gemini.google.com"
+}

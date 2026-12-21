@@ -1,0 +1,38 @@
+{
+  "id": "bing_2dbf79e2d04dab6c",
+  "title": "Google Gemini - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=ar",
+  "description": "سواء كنت في طريقك إلى العمل أو تبحث عن معلومات مفصّلة في آخر الليل، Google Gemini هنا ليكون مساعدك الشخصي الفعّال والاستباقي بالذكاء الاصطناعي. • استكشف آفاقًا جديدة من الإنتاجية والإبداع بفضل...",
+  "snippet": "سواء كنت في طريقك إلى العمل أو تبحث عن معلومات مفصّلة في آخر الليل، Google Gemini هنا ليكون مساعدك الشخصي الفعّال والاستباقي بالذكاء الاصطناعي. • استكشف آفاقًا جديدة من الإنتاجية والإبداع بفضل...",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-2dbf79e2d04d.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "gemini",
+    "التطبيقات",
+    "على",
+    "play",
+    "سواء",
+    "كنت",
+    "في",
+    "طريقك",
+    "إلى",
+    "العمل",
+    "أو",
+    "تبحث",
+    "عن",
+    "معلومات"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.109Z",
+  "host": "play.google.com"
+}

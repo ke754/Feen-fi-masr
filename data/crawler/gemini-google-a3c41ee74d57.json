@@ -1,0 +1,37 @@
+{
+  "id": "bing_c4962adcf6db9d1a",
+  "title": "Gemini – Your AI assistant from Google",
+  "url": "https://gemini.google/tj/about/?hl=en-GB",
+  "description": "Think deeper with Gemini 4 Neon, Google",
+  "snippet": "Gemini Omni is like Nano Banana for videos. Blend text, images and video to bring your ideas to life. From typography to haptic feedback, visual responses and vibrant colours, Neural Expressive is Gemini's new functional design language built for the AI era.",
+  "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+  "favicon": "https://www.google.com/s2/favicons?domain=gemini.google&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gemini-google-a3c41ee74d57.json",
+  "source": "bing",
+  "keywords": [
+    "gemini",
+    "your",
+    "ai",
+    "assistant",
+    "from",
+    "google",
+    "omni",
+    "is",
+    "like",
+    "nano",
+    "banana",
+    "for",
+    "videos",
+    "blend",
+    "text"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.109Z",
+  "host": "gemini.google"
+}

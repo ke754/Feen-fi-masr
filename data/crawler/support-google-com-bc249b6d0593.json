@@ -1,0 +1,38 @@
+{
+  "id": "bing_bc249b6d0593c0b0",
+  "title": "مساعدة تطبيقات Gemini - Google Help",
+  "url": "https://support.google.com/gemini/?hl=ar",
+  "description": "مركز مساعدة تطبيقات Gemini الرسمي حيث يمكنك العثور على نصائح وبرامج تعليمية حول استخدام المنتج وأجوبة أخرى للأسئلة الشائعة.",
+  "snippet": "مركز مساعدة تطبيقات Gemini الرسمي حيث يمكنك العثور على نصائح وبرامج تعليمية حول استخدام المنتج وأجوبة أخرى للأسئلة الشائعة.",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-bc249b6d0593.json",
+  "source": "bing",
+  "keywords": [
+    "مساعدة",
+    "تطبيقات",
+    "gemini",
+    "google",
+    "help",
+    "مركز",
+    "الرسمي",
+    "حيث",
+    "يمكنك",
+    "العثور",
+    "على",
+    "نصائح",
+    "وبرامج",
+    "تعليمية",
+    "حول"
+  ],
+  "crawledAt": "2026-12-21T19:30:09.109Z",
+  "host": "support.google.com"
+}
