@@ -1,0 +1,38 @@
+{
+  "id": "archive_MAME2003_Reference_Set_MAME0.78_ROMs_CHDs_Samples",
+  "title": "🏛️ [أرشيف الإنترنت] MAME 2003 Reference: MAME 0.78 ROMs, CHDs, and Samples",
+  "url": "https://archive.org/details/MAME2003_Reference_Set_MAME0.78_ROMs_CHDs_Samples",
+  "description": "See also: MAME 2003-Plus Reference Collection (2018-12) . NOTE 1: Please use the BitTorrent protocol to download this collection whenever possible, and try to upload/seed an equal amount as you download. NOTE 2: This col",
+  "snippet": "See also: MAME 2003-Plus Reference Collection (2018-12) . NOTE 1: Please use the BitTorrent protocol to download this collection whenever possible, and try to upload/seed an equal amount as you download. NOTE 2: This col",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-6d3e8aaa6857.json",
+  "source": "archive",
+  "keywords": [
+    "mame",
+    "2003",
+    "reference",
+    "78",
+    "roms",
+    "chds",
+    "and",
+    "samples",
+    "see",
+    "also",
+    "plus",
+    "collection",
+    "2018",
+    "12",
+    "note"
+  ],
+  "crawledAt": "2026-12-21T17:03:29.174Z",
+  "host": "archive.org"
+}

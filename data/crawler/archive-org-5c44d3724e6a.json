@@ -1,0 +1,38 @@
+{
+  "id": "archive_tiny-11-NTDEV",
+  "title": "🏛️ [أرشيف الإنترنت] Tiny11",
+  "url": "https://archive.org/details/tiny-11-NTDEV",
+  "description": "tiny11 is finally here! Based off of Windows 11 Pro 22H2, tiny11 has everything you need for a comfortable computing experience without the bloat and clutter of a standard Windows installation. It just uses around 8GB of",
+  "snippet": "tiny11 is finally here! Based off of Windows 11 Pro 22H2, tiny11 has everything you need for a comfortable computing experience without the bloat and clutter of a standard Windows installation. It just uses around 8GB of",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-5c44d3724e6a.json",
+  "source": "archive",
+  "keywords": [
+    "tiny11",
+    "is",
+    "finally",
+    "here",
+    "based",
+    "off",
+    "of",
+    "windows",
+    "11",
+    "pro",
+    "22h2",
+    "has",
+    "everything",
+    "you",
+    "need"
+  ],
+  "crawledAt": "2026-12-21T17:03:29.174Z",
+  "host": "archive.org"
+}

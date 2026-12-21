@@ -1,0 +1,27 @@
+{
+  "id": "crawl_c31165ecdcf072d3",
+  "title": "Аԥсшәа",
+  "url": "https://ab.wikipedia.org/wiki/%D0%90%D0%B6%D3%99%D1%8B%D1%82%D3%99%D3%A1%D0%B0%D1%82%D3%99%D0%B8_%D0%9C%D1%8B%D1%81%D1%80%D0%B0_%D0%B0%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ab-wikipedia-org-798a12286790.json",
+  "source": "crawler",
+  "keywords": [
+    "аԥсшәа",
+    "ab",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:03:33.913Z",
+  "host": "ab.wikipedia.org"
+}

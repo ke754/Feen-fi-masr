@@ -1,0 +1,26 @@
+{
+  "id": "crawl_cc497b60df9b8f2e",
+  "title": "وظائف",
+  "url": "https://www.mourjan.com/eg/jobs/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mourjan.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mourjan.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.mourjan.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.mourjan.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mourjan-com-91d6fb05c01c.json",
+  "source": "crawler",
+  "keywords": [
+    "وظائف",
+    "www",
+    "mourjan",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:03:30.057Z",
+  "host": "www.mourjan.com"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "google_3bb28c79ab4cca54",
+  "title": "What is GitHub? - GitHub Docs",
+  "url": "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+  "description": "GitHub is a platform that supports your entire software development process, from planning work to deploying and operating software.",
+  "snippet": "GitHub is a platform that supports your entire software development process, from planning work to deploying and operating software.",
+  "image": "https://www.google.com/s2/favicons?domain=docs.github.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=docs.github.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "docs-github-com-3bb28c79ab4c.json",
+  "source": "google",
+  "keywords": [
+    "what",
+    "is",
+    "github",
+    "docs",
+    "platform",
+    "that",
+    "supports",
+    "your",
+    "entire",
+    "software",
+    "development",
+    "process",
+    "from",
+    "planning",
+    "work"
+  ],
+  "crawledAt": "2026-12-21T17:03:28.765Z",
+  "host": "docs.github.com"
+}

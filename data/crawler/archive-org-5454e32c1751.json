@@ -1,0 +1,32 @@
+{
+  "id": "archive_filepursuitv1.2.04",
+  "title": "🏛️ [أرشيف الإنترنت] Filepursuitv1.2.04",
+  "url": "https://archive.org/details/filepursuitv1.2.04",
+  "description": "Search and download almost any",
+  "snippet": "Search and download almost any",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-5454e32c1751.json",
+  "source": "archive",
+  "keywords": [
+    "filepursuitv1",
+    "04",
+    "search",
+    "and",
+    "download",
+    "almost",
+    "any",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:03:29.174Z",
+  "host": "archive.org"
+}

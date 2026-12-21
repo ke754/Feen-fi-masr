@@ -1,0 +1,26 @@
+{
+  "id": "crawl_8ce28f8f363d053a",
+  "title": "تسجيل الدخول",
+  "url": "https://fantoosh.net/eg/ar/account",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fantoosh.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fantoosh.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=fantoosh.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fantoosh.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "fantoosh-net-8ce28f8f363d.json",
+  "source": "crawler",
+  "keywords": [
+    "تسجيل",
+    "الدخول",
+    "fantoosh",
+    "net"
+  ],
+  "crawledAt": "2026-12-21T17:03:30.270Z",
+  "host": "fantoosh.net"
+}

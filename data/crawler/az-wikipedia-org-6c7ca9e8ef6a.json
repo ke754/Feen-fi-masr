@@ -1,0 +1,27 @@
+{
+  "id": "crawl_7f838378190f9fba",
+  "title": "Azərbaycanca",
+  "url": "https://az.wikipedia.org/wiki/Q%C9%99dim_Misir_m%C9%99d%C9%99niyy%C9%99ti",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=az.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=az.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "az-wikipedia-org-6c7ca9e8ef6a.json",
+  "source": "crawler",
+  "keywords": [
+    "azərbaycanca",
+    "az",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:03:33.913Z",
+  "host": "az.wikipedia.org"
+}

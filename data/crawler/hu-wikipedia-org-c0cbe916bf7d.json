@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a10216c6a5ba606f",
+  "title": "Magyar",
+  "url": "https://hu.wikipedia.org/wiki/%C3%8Dr%C3%A1sbelis%C3%A9g_az_%C3%B3kori_Egyiptomban",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=hu.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=hu.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "hu-wikipedia-org-c0cbe916bf7d.json",
+  "source": "crawler",
+  "keywords": [
+    "magyar",
+    "hu",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:03:33.913Z",
+  "host": "hu.wikipedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_6540ac59d61a7855",
+  "title": "Català",
+  "url": "https://ca.wikipedia.org/wiki/Cultura_de_l%27antic_Egipte",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ca.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ca.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ca-wikipedia-org-f3096a567da4.json",
+  "source": "crawler",
+  "keywords": [
+    "català",
+    "ca",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:03:33.913Z",
+  "host": "ca.wikipedia.org"
+}

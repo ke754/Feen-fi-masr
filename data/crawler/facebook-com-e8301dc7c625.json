@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0eadda7a96a54950",
+  "title": "تابعنا",
+  "url": "https://www.facebook.com/Buy.com.eg",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"buy.com.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"buy.com.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-e8301dc7c625.json",
+  "source": "crawler",
+  "keywords": [
+    "تابعنا",
+    "www",
+    "facebook",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:03:30.180Z",
+  "host": "www.facebook.com"
+}

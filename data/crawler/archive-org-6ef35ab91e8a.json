@@ -1,0 +1,38 @@
+{
+  "id": "archive_inlibrary",
+  "title": "🏛️ [أرشيف الإنترنت] Texts to Borrow",
+  "url": "https://archive.org/details/inlibrary",
+  "description": "Texts in this collection may be borrowed by logged in patrons. You may read online in your browser or, in some cases, download them into Adobe Digital Editions , a free piece of software used for managing loans. Please n",
+  "snippet": "Texts in this collection may be borrowed by logged in patrons. You may read online in your browser or, in some cases, download them into Adobe Digital Editions , a free piece of software used for managing loans. Please n",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-6ef35ab91e8a.json",
+  "source": "archive",
+  "keywords": [
+    "texts",
+    "to",
+    "borrow",
+    "in",
+    "this",
+    "collection",
+    "may",
+    "be",
+    "borrowed",
+    "by",
+    "logged",
+    "patrons",
+    "you",
+    "read",
+    "online"
+  ],
+  "crawledAt": "2026-12-21T17:03:29.174Z",
+  "host": "archive.org"
+}
