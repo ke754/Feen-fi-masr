@@ -1,0 +1,26 @@
+{
+  "id": "crawl_1340d30409a98202",
+  "title": "Arcade",
+  "url": "https://www.crazygames.com/c/arcade",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.crazygames.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.crazygames.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.crazygames.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.crazygames.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "crazygames-com-1340d30409a9.json",
+  "source": "crawler",
+  "keywords": [
+    "arcade",
+    "www",
+    "crazygames",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.145Z",
+  "host": "www.crazygames.com"
+}

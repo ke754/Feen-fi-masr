@@ -1,0 +1,25 @@
+{
+  "id": "crawl_2c565b379326414d",
+  "title": "ninjamuffin99",
+  "url": "https://twitter.com/ninja_muffin99",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=twitter.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "twitter-com-2c565b379326.json",
+  "source": "crawler",
+  "keywords": [
+    "ninjamuffin99",
+    "twitter",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.185Z",
+  "host": "twitter.com"
+}

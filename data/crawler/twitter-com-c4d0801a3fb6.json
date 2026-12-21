@@ -1,0 +1,25 @@
+{
+  "id": "crawl_c4d0801a3fb6d2a0",
+  "title": "Evilsk8r",
+  "url": "https://twitter.com/evilsk8r",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=twitter.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "twitter-com-c4d0801a3fb6.json",
+  "source": "crawler",
+  "keywords": [
+    "evilsk8r",
+    "twitter",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.186Z",
+  "host": "twitter.com"
+}

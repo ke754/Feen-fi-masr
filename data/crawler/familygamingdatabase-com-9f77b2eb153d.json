@@ -1,0 +1,25 @@
+{
+  "id": "crawl_943b5e0386f000db",
+  "title": "FamilyGamingDatabase",
+  "url": "https://www.familygamingdatabase.com/game/Friday+Night+Funkin",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.crazygames.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.crazygames.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.familygamingdatabase.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.familygamingdatabase.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "familygamingdatabase-com-9f77b2eb153d.json",
+  "source": "crawler",
+  "keywords": [
+    "familygamingdatabase",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.146Z",
+  "host": "www.familygamingdatabase.com"
+}

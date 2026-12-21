@@ -1,0 +1,38 @@
+{
+  "id": "bing_de043c75b1345311",
+  "title": "FRIDAY NIGHT FUNKIN Full Game - YouTube",
+  "url": "https://m.youtube.com/watch?v=sgtMIvDWAJo",
+  "description": "Become a Member TODAY to unlock AWESOME STUFF / @videogamenews We love getting letters and fan art.",
+  "snippet": "Become a Member TODAY to unlock AWESOME STUFF / @videogamenews We love getting letters and fan art.",
+  "image": "https://www.google.com/s2/favicons?domain=m.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=m.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "m-youtube-com-cf587e30a5de.json",
+  "source": "bing",
+  "keywords": [
+    "friday",
+    "night",
+    "funkin",
+    "full",
+    "game",
+    "youtube",
+    "become",
+    "member",
+    "today",
+    "to",
+    "unlock",
+    "awesome",
+    "stuff",
+    "videogamenews",
+    "we"
+  ],
+  "crawledAt": "2026-12-21T19:15:35.662Z",
+  "host": "m.youtube.com"
+}

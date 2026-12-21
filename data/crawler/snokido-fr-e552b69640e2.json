@@ -1,0 +1,26 @@
+{
+  "id": "crawl_e552b69640e22f8c",
+  "title": "Français",
+  "url": "https://www.snokido.fr/jeux/fnf",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.snokido.fr&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.snokido.fr&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "snokido-fr-e552b69640e2.json",
+  "source": "crawler",
+  "keywords": [
+    "français",
+    "www",
+    "snokido",
+    "fr"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.164Z",
+  "host": "www.snokido.fr"
+}

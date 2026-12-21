@@ -1,0 +1,37 @@
+{
+  "id": "bing_b0964c013dd2565c",
+  "title": "FNF Mods - Play Online on Snokido",
+  "url": "https://www.snokido.com/games/fnf",
+  "description": "Play FNF online as well as dozens of mods for Friday Night Funkin",
+  "snippet": "Play FNF online as well as dozens of mods for Friday Night Funkin' directly in browser and without download. In the famous rap battle game created by Ninjamuffin99, the objective will be to press the keys in rhythm to compose notes according to the arrows that",
+  "image": "https://www.snokido.com/apple-touch-icon.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.snokido.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "snokido-com-b0964c013dd2.json",
+  "source": "bing",
+  "keywords": [
+    "fnf",
+    "mods",
+    "play",
+    "online",
+    "on",
+    "snokido",
+    "as",
+    "well",
+    "dozens",
+    "of",
+    "for",
+    "friday",
+    "night",
+    "funkin",
+    "directly"
+  ],
+  "crawledAt": "2026-12-21T19:15:35.662Z",
+  "host": "www.snokido.com"
+}

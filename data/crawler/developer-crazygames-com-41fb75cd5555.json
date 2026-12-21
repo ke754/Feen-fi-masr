@@ -1,0 +1,26 @@
+{
+  "id": "crawl_06701ba818e4482d",
+  "title": "Developers",
+  "url": "https://developer.crazygames.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.crazygames.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.crazygames.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=developer.crazygames.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=developer.crazygames.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "developer-crazygames-com-41fb75cd5555.json",
+  "source": "crawler",
+  "keywords": [
+    "developers",
+    "developer",
+    "crazygames",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.146Z",
+  "host": "developer.crazygames.com"
+}

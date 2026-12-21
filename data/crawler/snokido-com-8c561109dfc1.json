@@ -1,0 +1,37 @@
+{
+  "id": "bing_8c561109dfc12747",
+  "title": "Friday Night Funkin' - Play Online on Snokido",
+  "url": "https://www.snokido.com/game/friday-night-funkin",
+  "description": "Friday Night Funkin",
+  "snippet": "Friday Night Funkin' features a story mode in which you will have to win rap battles against many different opponents over the course of 8 weeks. Sing against Daddy Dearest, Skid and Pump, Pico and many more and try to beat them all without losing the beat!",
+  "image": "https://w8.snokido.com/img/large/friday-night-funkin-sserafim.jpg?290126",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.snokido.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "snokido-com-8c561109dfc1.json",
+  "source": "bing",
+  "keywords": [
+    "friday",
+    "night",
+    "funkin",
+    "play",
+    "online",
+    "on",
+    "snokido",
+    "features",
+    "story",
+    "mode",
+    "in",
+    "which",
+    "you",
+    "will",
+    "have"
+  ],
+  "crawledAt": "2026-12-21T19:15:35.661Z",
+  "host": "www.snokido.com"
+}

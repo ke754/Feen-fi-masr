@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0e7ddda076a3fba5",
+  "title": "Action",
+  "url": "https://www.snokido.com/games/action",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.snokido.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.snokido.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.snokido.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "snokido-com-0e7ddda076a3.json",
+  "source": "crawler",
+  "keywords": [
+    "action",
+    "www",
+    "snokido",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:15:42.162Z",
+  "host": "www.snokido.com"
+}
