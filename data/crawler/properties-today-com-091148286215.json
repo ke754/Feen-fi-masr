@@ -4,7 +4,7 @@
   "url": "https://properties-today.com/ar/areas/new-cairo",
   "description": "81 عقارًا للبيع والإيجار في القاهرة الجديدة، وأسعار البيع تبدأ من ‏5,500,000 ج.م.‏، مع الصور والمخططات والوحدات المتاحة الآن.",
   "snippet": "81 عقارًا للبيع والإيجار في القاهرة الجديدة، وأسعار البيع تبدأ من ‏5,500,000 ج.م.‏، مع الصور والمخططات والوحدات المتاحة الآن.",
-  "image": "https://www.google.com/s2/favicons?domain=properties-today.com&sz=128",
+  "image": "https://properties-today.com/areas/new-cairo.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=properties-today.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "من",
     "500"
   ],
-  "crawledAt": "2026-12-21T14:22:05.342Z",
+  "crawledAt": "2026-12-21T15:17:05.318Z",
   "host": "properties-today.com"
 }
