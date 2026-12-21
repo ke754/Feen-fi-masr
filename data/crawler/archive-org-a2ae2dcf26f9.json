@@ -1,0 +1,38 @@
+{
+  "id": "archive_electricsheep-flock-248-17500-0",
+  "title": "🏛️ [أرشيف الإنترنت] electricsheep-flock-248-17500-0",
+  "url": "https://archive.org/details/electricsheep-flock-248-17500-0",
+  "description": "Archive of flock 244 of the Electric Sheep, see http://electricsheep.org and http://scottdraves.com",
+  "snippet": "Archive of flock 244 of the Electric Sheep, see http://electricsheep.org and http://scottdraves.com",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-a2ae2dcf26f9.json",
+  "source": "archive",
+  "keywords": [
+    "electricsheep",
+    "flock",
+    "248",
+    "17500",
+    "archive",
+    "of",
+    "244",
+    "the",
+    "electric",
+    "sheep",
+    "see",
+    "http",
+    "org",
+    "and",
+    "scottdraves"
+  ],
+  "crawledAt": "2026-12-21T01:23:36.702Z",
+  "host": "archive.org"
+}

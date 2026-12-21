@@ -1,0 +1,38 @@
+{
+  "id": "bing_dc87877b4e46c5ce",
+  "title": "Microsoft Edge is blocking me from downloading Google Chrome.",
+  "url": "https://support.google.com/chrome/thread/260680108/microsoft-edge-is-blocking-me-from-downloading-google-chrome?hl=en",
+  "description": "15 شعبان 1445 بعد الهجرة · Microsoft Edge is blocking me from downloading Google Chrome. I've tried to download Chrome multiple …",
+  "snippet": "15 شعبان 1445 بعد الهجرة · Microsoft Edge is blocking me from downloading Google Chrome. I've tried to download Chrome multiple …",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-dc87877b4e46.json",
+  "source": "bing",
+  "keywords": [
+    "microsoft",
+    "edge",
+    "is",
+    "blocking",
+    "me",
+    "from",
+    "downloading",
+    "google",
+    "chrome",
+    "15",
+    "شعبان",
+    "1445",
+    "بعد",
+    "الهجرة",
+    "ve"
+  ],
+  "crawledAt": "2026-12-21T01:23:35.549Z",
+  "host": "support.google.com"
+}

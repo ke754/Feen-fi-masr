@@ -1,0 +1,38 @@
+{
+  "id": "bing_ec914b7b7066e50e",
+  "title": "Google Chrome is my default browser, but Microsoft Bing keeps …",
+  "url": "https://support.google.com/chrome/thread/331513223/google-chrome-is-my-default-browser-but-microsoft-bing-keeps-coming-up?hl=en",
+  "description": "16 رمضان 1446 بعد الهجرة · If Google Chrome is set as your default browser but Microsoft Bing keeps opening, it could be due to a few …",
+  "snippet": "16 رمضان 1446 بعد الهجرة · If Google Chrome is set as your default browser but Microsoft Bing keeps opening, it could be due to a few …",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-ec914b7b7066.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "chrome",
+    "is",
+    "my",
+    "default",
+    "browser",
+    "but",
+    "microsoft",
+    "bing",
+    "keeps",
+    "16",
+    "رمضان",
+    "1446",
+    "بعد",
+    "الهجرة"
+  ],
+  "crawledAt": "2026-12-21T01:23:35.548Z",
+  "host": "support.google.com"
+}

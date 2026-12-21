@@ -1,0 +1,31 @@
+{
+  "id": "crawl_c2c2ec0aa618a613",
+  "title": "运营人与工具控",
+  "url": "http://zhuanlan.zhihu.com/provence",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zhihu.com\" (سباكة وكهرباء وتشطيبات منازل مصر).",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zhihu.com\" (سباكة وكهرباء وتشطيبات منازل مصر).",
+  "image": "https://www.google.com/s2/favicons?domain=zhuanlan.zhihu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=zhuanlan.zhihu.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "zhuanlan-zhihu-com-c2c2ec0aa618.json",
+  "source": "crawler",
+  "keywords": [
+    "运营人与工具控",
+    "zhuanlan",
+    "zhihu",
+    "com",
+    "سباكة",
+    "وكهرباء",
+    "وتشطيبات",
+    "منازل",
+    "مصر"
+  ],
+  "crawledAt": "2026-12-21T01:23:48.476Z",
+  "host": "zhuanlan.zhihu.com"
+}
