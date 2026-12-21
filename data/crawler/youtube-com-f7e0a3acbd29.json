@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a72d25cd7fb95506",
+  "title": "YouTube Premium",
+  "url": "https://www.youtube.com/premium?ybp=Sg0IBhIJdW5saW1pdGVk4AEB",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"about.youtube\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"about.youtube\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-f7e0a3acbd29.json",
+  "source": "crawler",
+  "keywords": [
+    "youtube",
+    "premium",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:42:59.032Z",
+  "host": "www.youtube.com"
+}

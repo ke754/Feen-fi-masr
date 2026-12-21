@@ -1,0 +1,27 @@
+{
+  "id": "crawl_6870e1770f4087d3",
+  "title": "Español",
+  "url": "https://es.wikipedia.org/wiki/YouTube_(canal)",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=es.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=es.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "es-wikipedia-org-8411b5516ab9.json",
+  "source": "crawler",
+  "keywords": [
+    "español",
+    "es",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:42:59.013Z",
+  "host": "es.wikipedia.org"
+}
