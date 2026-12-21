@@ -1,0 +1,29 @@
+{
+  "id": "crawl_1c45c3ff9e23e50c",
+  "title": "مقالات متعلقة بها",
+  "url": "https://en.wikipedia.org/w/index.php?title=Special%3ASearch&redirs=1&search=%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1+%D8%B9%D8%A8%D8%B1+%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A7%D8%AA&fulltext=Search&ns0=1&title=Special%3ASearch&advanced=1&fulltext=%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1+%D8%B9%D8%A8%D8%B1+%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A7%D8%AA",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-9dfe3b1a9785.json",
+  "source": "crawler",
+  "keywords": [
+    "مقالات",
+    "متعلقة",
+    "بها",
+    "en",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.280Z",
+  "host": "en.wikipedia.org"
+}

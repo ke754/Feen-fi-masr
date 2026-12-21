@@ -1,0 +1,28 @@
+{
+  "id": "crawl_92163ea6afb0cb13",
+  "title": "أحدث التغييرات",
+  "url": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D8%B5:%D8%A3%D8%AD%D8%AF%D8%AB_%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D8%A7%D8%AA",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-cad3d8a64af9.json",
+  "source": "crawler",
+  "keywords": [
+    "أحدث",
+    "التغييرات",
+    "ar",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.262Z",
+  "host": "ar.wikipedia.org"
+}

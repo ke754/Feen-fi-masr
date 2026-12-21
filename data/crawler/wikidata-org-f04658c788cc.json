@@ -1,0 +1,28 @@
+{
+  "id": "crawl_889aa02a970d6f22",
+  "title": "عنصر ويكي بيانات",
+  "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q21015938",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.wikidata.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.wikidata.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wikidata-org-f04658c788cc.json",
+  "source": "crawler",
+  "keywords": [
+    "عنصر",
+    "ويكي",
+    "بيانات",
+    "www",
+    "wikidata",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.279Z",
+  "host": "www.wikidata.org"
+}

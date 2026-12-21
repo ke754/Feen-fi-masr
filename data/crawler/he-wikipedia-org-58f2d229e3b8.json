@@ -1,0 +1,27 @@
+{
+  "id": "crawl_c6d26be220effc5a",
+  "title": "עברית",
+  "url": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D_%D7%9C%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%93%D7%9D",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=he.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=he.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "he-wikipedia-org-58f2d229e3b8.json",
+  "source": "crawler",
+  "keywords": [
+    "עברית",
+    "he",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.275Z",
+  "host": "he.wikipedia.org"
+}

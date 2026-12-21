@@ -1,0 +1,27 @@
+{
+  "id": "crawl_c43900f56f2c1a9d",
+  "title": "Afrikaans",
+  "url": "https://af.wikipedia.org/wiki/Dokter",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "af-wikipedia-org-da08a27750e4.json",
+  "source": "crawler",
+  "keywords": [
+    "afrikaans",
+    "af",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.263Z",
+  "host": "af.wikipedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_8b058674b1f1deed",
+  "title": "Ελληνικά",
+  "url": "https://el.wikipedia.org/wiki/%CE%93%CE%B9%CE%B1%CF%84%CF%81%CE%BF%CE%AF_%CF%84%CE%BF%CF%85_%CE%9A%CF%8C%CF%83%CE%BC%CE%BF%CF%85",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=el.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=el.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "el-wikipedia-org-f991fabd376f.json",
+  "source": "crawler",
+  "keywords": [
+    "ελληνικά",
+    "el",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.284Z",
+  "host": "el.wikipedia.org"
+}

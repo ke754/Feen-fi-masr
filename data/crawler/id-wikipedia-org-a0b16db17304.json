@@ -1,0 +1,28 @@
+{
+  "id": "crawl_1fa970bff61574d5",
+  "title": "Bahasa Indonesia",
+  "url": "https://id.wikipedia.org/wiki/Physicians_for_Human_Rights",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=id.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=id.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "id-wikipedia-org-a0b16db17304.json",
+  "source": "crawler",
+  "keywords": [
+    "bahasa",
+    "indonesia",
+    "id",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.287Z",
+  "host": "id.wikipedia.org"
+}

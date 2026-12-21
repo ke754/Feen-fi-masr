@@ -1,0 +1,27 @@
+{
+  "id": "crawl_9097c917a0b4e7df",
+  "title": "English",
+  "url": "https://en.wikipedia.org/wiki/Physicians_Across_Continents",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-1f25d83405fc.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "en",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:25:31.279Z",
+  "host": "en.wikipedia.org"
+}
