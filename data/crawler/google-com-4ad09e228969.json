@@ -1,0 +1,28 @@
+{
+  "id": "crawl_bd28f0aeedd80682",
+  "title": "alternative browser",
+  "url": "https://www.google.com/chrome/browser/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.xnxx.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.xnxx.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-4ad09e228969.json",
+  "source": "crawler",
+  "keywords": [
+    "alternative",
+    "browser",
+    "www",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:20:26.745Z",
+  "host": "www.google.com"
+}
