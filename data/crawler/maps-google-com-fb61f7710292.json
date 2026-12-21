@@ -1,0 +1,38 @@
+{
+  "id": "bing_cc76d54415c82e67",
+  "title": "Google Maps",
+  "url": "https://maps.google.com/",
+  "description": "بحث عن الأنشطة والمحلات التجارية المحلية وعرض الخرائط والحصول على اتجاهات القيادة في خرائط Google.",
+  "snippet": "Find local businesses, view maps and get driving directions in Google Maps.",
+  "image": "https://maps.google.com/maps/api/staticmap?center=39.02679945%2C-77.844326&zoom=7&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=uRO_k_S0PTXm_wbFs3Gp9ahDsmI",
+  "favicon": "https://www.google.com/s2/favicons?domain=maps.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "maps-google-com-fb61f7710292.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "maps",
+    "find",
+    "local",
+    "businesses",
+    "view",
+    "and",
+    "get",
+    "driving",
+    "directions",
+    "in",
+    "أطباء",
+    "ومستشفيات",
+    "ومراكز",
+    "طبية"
+  ],
+  "crawledAt": "2026-12-21T00:37:50.330Z",
+  "host": "maps.google.com"
+}
