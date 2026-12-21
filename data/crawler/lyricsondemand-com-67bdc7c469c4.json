@@ -1,0 +1,26 @@
+{
+  "id": "crawl_67bdc7c469c4fb8c",
+  "title": "Top Songs",
+  "url": "https://lyricsondemand.com/topsongs",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.lyricsondemand.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.lyricsondemand.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=lyricsondemand.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=lyricsondemand.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "lyricsondemand-com-67bdc7c469c4.json",
+  "source": "crawler",
+  "keywords": [
+    "top",
+    "songs",
+    "lyricsondemand",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:43.538Z",
+  "host": "lyricsondemand.com"
+}

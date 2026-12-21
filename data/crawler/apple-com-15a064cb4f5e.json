@@ -1,0 +1,26 @@
+{
+  "id": "crawl_15a064cb4f5e06eb",
+  "title": "Apple Inc.",
+  "url": "https://www.apple.com/uk",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apple-com-15a064cb4f5e.json",
+  "source": "crawler",
+  "keywords": [
+    "apple",
+    "inc",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.936Z",
+  "host": "www.apple.com"
+}

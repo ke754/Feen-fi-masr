@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0a8c013753d6711d",
+  "title": "Feedback",
+  "url": "https://www.apple.com/feedback/apple-music.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apple-com-0a8c013753d6.json",
+  "source": "crawler",
+  "keywords": [
+    "feedback",
+    "www",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.936Z",
+  "host": "www.apple.com"
+}

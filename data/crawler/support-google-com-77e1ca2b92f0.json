@@ -1,0 +1,38 @@
+{
+  "id": "bing_748c6aadbb5d31c8",
+  "title": "Create an account on YouTube - Computer - YouTube Help",
+  "url": "https://support.google.com/youtube/answer/161805?hl=en&co=GENIE.Platform%3DDesktop",
+  "description": "Once you've signed in to YouTube with your Google Account, you can create a YouTube channel on your account. YouTube channels let you upload videos, leave comments, and create playlists.",
+  "snippet": "Once you've signed in to YouTube with your Google Account, you can create a YouTube channel on your account. YouTube channels let you upload videos, leave comments, and create playlists.",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-77e1ca2b92f0.json",
+  "source": "bing",
+  "keywords": [
+    "create",
+    "an",
+    "account",
+    "on",
+    "youtube",
+    "computer",
+    "help",
+    "once",
+    "you",
+    "ve",
+    "signed",
+    "in",
+    "to",
+    "with",
+    "your"
+  ],
+  "crawledAt": "2026-12-21T02:05:23.750Z",
+  "host": "support.google.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_e632be8af6988be0",
+  "title": "Cookie Warning",
+  "url": "https://www.apple.com/legal/privacy/en-ww/cookies/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apple-com-877f2f414ce4.json",
+  "source": "crawler",
+  "keywords": [
+    "cookie",
+    "warning",
+    "www",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.936Z",
+  "host": "www.apple.com"
+}

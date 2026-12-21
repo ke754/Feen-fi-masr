@@ -1,0 +1,38 @@
+{
+  "id": "bing_6bb20f04b9d99f06",
+  "title": "Turn Restricted Mode on or off on YouTube",
+  "url": "https://support.google.com/youtube/answer/174084?hl=en&co=GENIE.Platform%3Ddesktop",
+  "description": "Restricted Mode is an optional setting that you can use on YouTube. This feature can help screen out potentially mature content that you or others using your devices may prefer not to view. Com",
+  "snippet": "Check the YouTube content restrictions page to see if you have any network or account level restrictions. A check mark will display beside the relevant restriction, and the text below will indicate the restriction level. If your DNS restrictions are on, and th",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-a759538d8aa8.json",
+  "source": "bing",
+  "keywords": [
+    "turn",
+    "restricted",
+    "mode",
+    "on",
+    "or",
+    "off",
+    "youtube",
+    "check",
+    "the",
+    "content",
+    "restrictions",
+    "page",
+    "to",
+    "see",
+    "if"
+  ],
+  "crawledAt": "2026-12-21T02:05:23.749Z",
+  "host": "support.google.com"
+}

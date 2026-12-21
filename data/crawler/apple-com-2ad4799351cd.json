@@ -1,0 +1,28 @@
+{
+  "id": "crawl_683df78ecf9be001",
+  "title": "Internet Service Terms",
+  "url": "https://www.apple.com/uk/legal/internet-services/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apple-com-2ad4799351cd.json",
+  "source": "crawler",
+  "keywords": [
+    "internet",
+    "service",
+    "terms",
+    "www",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.936Z",
+  "host": "www.apple.com"
+}

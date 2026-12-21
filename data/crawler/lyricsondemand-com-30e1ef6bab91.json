@@ -1,0 +1,26 @@
+{
+  "id": "crawl_30e1ef6bab91a484",
+  "title": "Top Albums",
+  "url": "https://lyricsondemand.com/topalbums",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.lyricsondemand.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.lyricsondemand.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=lyricsondemand.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=lyricsondemand.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "lyricsondemand-com-30e1ef6bab91.json",
+  "source": "crawler",
+  "keywords": [
+    "top",
+    "albums",
+    "lyricsondemand",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:43.538Z",
+  "host": "lyricsondemand.com"
+}

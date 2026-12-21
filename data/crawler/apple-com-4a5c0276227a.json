@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b51ce2caf1530733",
+  "title": "Supplier Responsibility",
+  "url": "https://www.apple.com/supplier-responsibility/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.shazam.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.shazam.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apple-com-4a5c0276227a.json",
+  "source": "crawler",
+  "keywords": [
+    "supplier",
+    "responsibility",
+    "www",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.141Z",
+  "host": "www.apple.com"
+}

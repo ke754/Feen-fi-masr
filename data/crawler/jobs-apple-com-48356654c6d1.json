@@ -1,0 +1,26 @@
+{
+  "id": "crawl_48356654c6d1011f",
+  "title": "Careers",
+  "url": "https://jobs.apple.com/en-us/search?sort=relevance&search=shazam",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.shazam.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.shazam.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=jobs.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=jobs.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "jobs-apple-com-48356654c6d1.json",
+  "source": "crawler",
+  "keywords": [
+    "careers",
+    "jobs",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.141Z",
+  "host": "jobs.apple.com"
+}

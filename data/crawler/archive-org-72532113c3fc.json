@@ -1,0 +1,38 @@
+{
+  "id": "archive_BetcomCatalog",
+  "title": "🏛️ [أرشيف الإنترنت] Betcom Catalog",
+  "url": "https://archive.org/details/BetcomCatalog",
+  "description": "ديكورات ديكورات جبس Decoration home decoration decor ديكور كرانيش جبس Cornices http://betcomegypt.com/home.php http://betcomegypt.com/virtual_tour.php",
+  "snippet": "ديكورات ديكورات جبس Decoration home decoration decor ديكور كرانيش جبس Cornices http://betcomegypt.com/home.php http://betcomegypt.com/virtual_tour.php",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-72532113c3fc.json",
+  "source": "archive",
+  "keywords": [
+    "betcom",
+    "catalog",
+    "ديكورات",
+    "جبس",
+    "decoration",
+    "home",
+    "decor",
+    "ديكور",
+    "كرانيش",
+    "cornices",
+    "http",
+    "betcomegypt",
+    "com",
+    "php",
+    "virtual"
+  ],
+  "crawledAt": "2026-12-21T02:05:32.741Z",
+  "host": "archive.org"
+}

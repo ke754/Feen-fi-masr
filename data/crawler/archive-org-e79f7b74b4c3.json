@@ -1,0 +1,28 @@
+{
+  "id": "archive_ELshandawily0115",
+  "title": "🏛️ [أرشيف الإنترنت] فنون العصور الوسطى",
+  "url": "https://archive.org/details/ELshandawily0115",
+  "description": "فنون العصور الوسطى",
+  "snippet": "فنون العصور الوسطى",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-e79f7b74b4c3.json",
+  "source": "archive",
+  "keywords": [
+    "فنون",
+    "العصور",
+    "الوسطى",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:05:32.741Z",
+  "host": "archive.org"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_2e1a75068fd267ff",
+  "title": "Search",
+  "url": "https://music.apple.com/in/search",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=music.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=music.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "music-apple-com-2e1a75068fd2.json",
+  "source": "crawler",
+  "keywords": [
+    "search",
+    "music",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.934Z",
+  "host": "music.apple.com"
+}

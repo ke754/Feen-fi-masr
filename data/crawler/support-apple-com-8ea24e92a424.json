@@ -1,0 +1,25 @@
+{
+  "id": "crawl_8ea24e92a4249ed9",
+  "title": "Support",
+  "url": "https://support.apple.com/en-gb/music",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"music.apple.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-apple-com-8ea24e92a424.json",
+  "source": "crawler",
+  "keywords": [
+    "support",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:05:42.936Z",
+  "host": "support.apple.com"
+}
