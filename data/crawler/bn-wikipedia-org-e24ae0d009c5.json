@@ -1,0 +1,26 @@
+{
+  "id": "crawl_e6efbfeeb94c949d",
+  "title": "বাংলা",
+  "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%88%E0%A6%B6%E0%A6%BE%E0%A6%96%E0%A7%80",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=bn.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bn.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "bn-wikipedia-org-e24ae0d009c5.json",
+  "source": "crawler",
+  "keywords": [
+    "bn",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:08.735Z",
+  "host": "bn.wikipedia.org"
+}

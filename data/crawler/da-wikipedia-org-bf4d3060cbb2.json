@@ -1,0 +1,27 @@
+{
+  "id": "crawl_eb7eef7f05cb87b7",
+  "title": "Dansk",
+  "url": "https://da.wikipedia.org/wiki/Den_Islamiske_Frelserfront",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=da.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=da.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "da-wikipedia-org-bf4d3060cbb2.json",
+  "source": "crawler",
+  "keywords": [
+    "dansk",
+    "da",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:08.746Z",
+  "host": "da.wikipedia.org"
+}

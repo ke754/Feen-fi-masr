@@ -1,0 +1,27 @@
+{
+  "id": "crawl_9a3262390b9f5945",
+  "title": "کوردی",
+  "url": "https://ckb.wikipedia.org/wiki/%D8%A8%DB%95%D8%B1%DB%95%DB%8C_%DA%95%D8%B2%DA%AF%D8%A7%D8%B1%DB%8C%DB%8C_%D8%A6%DB%8C%D8%B3%D9%84%D8%A7%D9%85%DB%8C",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ckb.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ckb.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ckb-wikipedia-org-b541cbf0e7ad.json",
+  "source": "crawler",
+  "keywords": [
+    "کوردی",
+    "ckb",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:08.746Z",
+  "host": "ckb.wikipedia.org"
+}

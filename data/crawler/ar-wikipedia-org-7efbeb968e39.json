@@ -4,7 +4,7 @@
   "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83",
   "description": "مقالة ومعلومات موثوقة حول فيسبوك.",
   "snippet": "مقالة ومعلومات موثوقة حول فيسبوك.",
-  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2023_Facebook_icon.svg/1280px-2023_Facebook_icon.svg.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -20,6 +20,6 @@
     "فيسبوك",
     "ويكيبيديا"
   ],
-  "crawledAt": "2026-12-21T19:23:54.485Z",
+  "crawledAt": "2026-12-21T19:28:02.980Z",
   "host": "ar.wikipedia.org"
 }

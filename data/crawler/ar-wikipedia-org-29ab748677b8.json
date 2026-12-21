@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_4f47f6e54c1f201a",
+  "title": "فيساكي — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D8%A7%D9%83%D9%8A",
+  "description": "مقالة ومعلومات موثوقة حول فيساكي.",
+  "snippet": "مقالة ومعلومات موثوقة حول فيساكي.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Handsworth_Vaisakhi.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-29ab748677b8.json",
+  "source": "bing",
+  "keywords": [
+    "فيساكي",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:02.980Z",
+  "host": "ar.wikipedia.org"
+}

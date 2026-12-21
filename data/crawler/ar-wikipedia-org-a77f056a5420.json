@@ -1,0 +1,27 @@
+{
+  "id": "bing_wiki_614f2155f32669fa",
+  "title": "فيس آي دي — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3_%D8%A2%D9%8A_%D8%AF%D9%8A",
+  "description": "مقالة ومعلومات موثوقة حول فيس آي دي.",
+  "snippet": "مقالة ومعلومات موثوقة حول فيس آي دي.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-a77f056a5420.json",
+  "source": "bing",
+  "keywords": [
+    "فيس",
+    "آي",
+    "دي",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:02.980Z",
+  "host": "ar.wikipedia.org"
+}

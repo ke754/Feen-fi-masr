@@ -1,0 +1,27 @@
+{
+  "id": "crawl_48385b53b2985398",
+  "title": "Afrikaans",
+  "url": "https://af.wikipedia.org/wiki/Wis%C5%82a_Krak%C3%B3w",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "af-wikipedia-org-f59db8918446.json",
+  "source": "crawler",
+  "keywords": [
+    "afrikaans",
+    "af",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:09.184Z",
+  "host": "af.wikipedia.org"
+}
