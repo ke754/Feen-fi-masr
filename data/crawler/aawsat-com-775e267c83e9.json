@@ -1,0 +1,25 @@
+{
+  "id": "crawl_82c1ef62b21e2812",
+  "title": "العالم",
+  "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aawsat.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aawsat.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=aawsat.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aawsat.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aawsat-com-775e267c83e9.json",
+  "source": "crawler",
+  "keywords": [
+    "العالم",
+    "aawsat",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:32:15.424Z",
+  "host": "aawsat.com"
+}

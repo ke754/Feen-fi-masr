@@ -1,0 +1,27 @@
+{
+  "id": "crawl_236cf892f6f9740c",
+  "title": "برنامج التدريب",
+  "url": "https://internships.asharq.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asharqbusiness.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asharqbusiness.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=internships.asharq.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=internships.asharq.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "internships-asharq-com-0b37997a0e70.json",
+  "source": "crawler",
+  "keywords": [
+    "برنامج",
+    "التدريب",
+    "internships",
+    "asharq",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:32:15.210Z",
+  "host": "internships.asharq.com"
+}

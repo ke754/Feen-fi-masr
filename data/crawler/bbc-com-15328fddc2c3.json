@@ -1,0 +1,26 @@
+{
+  "id": "crawl_15328fddc2c311e2",
+  "title": "استمع",
+  "url": "https://www.bbc.com/arabic/topics/cljddp5lw0dt",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-15328fddc2c3.json",
+  "source": "crawler",
+  "keywords": [
+    "استمع",
+    "www",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:32:15.560Z",
+  "host": "www.bbc.com"
+}

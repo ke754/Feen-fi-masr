@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ec805fac480beeeb",
+  "title": "اقتصاد",
+  "url": "https://www.aljazeera.net/ebusiness",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.aljazeera.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.aljazeera.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aljazeera-net-ec805fac480b.json",
+  "source": "crawler",
+  "keywords": [
+    "اقتصاد",
+    "www",
+    "aljazeera",
+    "net"
+  ],
+  "crawledAt": "2026-12-21T14:32:15.611Z",
+  "host": "www.aljazeera.net"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_df38cd3135d86efe",
+  "title": "السعودية",
+  "url": "https://www.asharqbusiness.com/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asharqbusiness.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asharqbusiness.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.asharqbusiness.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.asharqbusiness.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "asharqbusiness-com-75a03256b242.json",
+  "source": "crawler",
+  "keywords": [
+    "السعودية",
+    "www",
+    "asharqbusiness",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:32:15.210Z",
+  "host": "www.asharqbusiness.com"
+}
