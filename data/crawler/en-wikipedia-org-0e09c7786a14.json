@@ -1,0 +1,38 @@
+{
+  "id": "bing_b066dcd70b4d0832",
+  "title": "Egypt - Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Egypt",
+  "description": "With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world. Egypt has one of the longest histories of any country, tracing its heritage along the Nile Delta back to the 6th–4th millennia BCE.",
+  "snippet": "With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world. Egypt has one of the longest histories of any country, tracing its heritage along the Nile Del",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1280px-Flag_of_Egypt.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-0e09c7786a14.json",
+  "source": "bing",
+  "keywords": [
+    "egypt",
+    "wikipedia",
+    "with",
+    "over",
+    "107",
+    "million",
+    "inhabitants",
+    "is",
+    "the",
+    "most",
+    "populous",
+    "country",
+    "in",
+    "arab",
+    "world"
+  ],
+  "crawledAt": "2026-12-21T01:23:50.353Z",
+  "host": "en.wikipedia.org"
+}

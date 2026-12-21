@@ -1,0 +1,31 @@
+{
+  "id": "crawl_e1b402c3eab320d9",
+  "title": "Travel Aware on Instagram",
+  "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftravelaware%2F&is_from_rle",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\" (egypt tech startups).",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\" (egypt tech startups).",
+  "image": "https://www.google.com/s2/favicons?domain=www.instagram.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.instagram.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "instagram-com-e0b14a466d65.json",
+  "source": "crawler",
+  "keywords": [
+    "travel",
+    "aware",
+    "on",
+    "instagram",
+    "www",
+    "com",
+    "egypt",
+    "tech",
+    "startups"
+  ],
+  "crawledAt": "2026-12-21T01:23:52.473Z",
+  "host": "www.instagram.com"
+}

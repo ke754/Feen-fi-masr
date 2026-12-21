@@ -1,0 +1,37 @@
+{
+  "id": "bing_cda361f9eee12c88",
+  "title": "Egypt travel advice - GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/egypt",
+  "description": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.",
+  "snippet": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.",
+  "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.gov.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gov-uk-cda361f9eee1.json",
+  "source": "bing",
+  "keywords": [
+    "egypt",
+    "travel",
+    "advice",
+    "gov",
+    "uk",
+    "fcdo",
+    "for",
+    "includes",
+    "safety",
+    "and",
+    "security",
+    "insurance",
+    "entry",
+    "requirements",
+    "legal"
+  ],
+  "crawledAt": "2026-12-21T01:23:50.353Z",
+  "host": "www.gov.uk"
+}

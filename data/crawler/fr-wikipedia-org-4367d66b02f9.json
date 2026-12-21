@@ -1,0 +1,38 @@
+{
+  "id": "bing_08908ac2fbaa1be1",
+  "title": "Égypte — Wikipédia",
+  "url": "https://fr.wikipedia.org/wiki/%C3%89gypte",
+  "description": "Située sur la côte sud de la Méditerranée orientale, le bassin Levantin, le pays a des frontières terrestres avec la Libye à l'ouest, le Soudan au sud, la mer Rouge à l'est, et Israël et la bande de Gaza de la Palestine au nord-est. La capitale, ville la plus peuplée du pays, est Le Caire.",
+  "snippet": "Située sur la côte sud de la Méditerranée orientale, le bassin Levantin, le pays a des frontières terrestres avec la Libye à l'ouest, le Soudan au sud, la mer Rouge à l'est, et Israël et la bande de Gaza de la Palestine au nord-est. La capitale, ville la plus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/EGY_orthographic.svg/1280px-EGY_orthographic.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "fr-wikipedia-org-4367d66b02f9.json",
+  "source": "bing",
+  "keywords": [
+    "égypte",
+    "wikipédia",
+    "située",
+    "sur",
+    "la",
+    "côte",
+    "sud",
+    "de",
+    "méditerranée",
+    "orientale",
+    "le",
+    "bassin",
+    "levantin",
+    "pays",
+    "des"
+  ],
+  "crawledAt": "2026-12-21T01:23:50.353Z",
+  "host": "fr.wikipedia.org"
+}

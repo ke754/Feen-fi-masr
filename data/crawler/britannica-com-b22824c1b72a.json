@@ -1,0 +1,37 @@
+{
+  "id": "bing_fd468b25f502f7ba",
+  "title": "Ancient Egypt | History, Government, Culture, Map, Gods, Religion ...",
+  "url": "https://www.britannica.com/place/ancient-Egypt",
+  "description": "Ancient Egypt was a civilization in northeastern Africa that dates from the 4th millennium BCE. Its many achievements, preserved in its art and monuments, hold a fascination that continues to grow as archaeological finds expose its secrets.",
+  "snippet": "Ancient Egypt was a civilization in northeastern Africa that dates from the 4th millennium BCE. Its many achievements, preserved in its art and monuments, hold a fascination that continues to grow as archaeological finds expose its secrets.",
+  "image": "https://www.google.com/s2/favicons?domain=www.britannica.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.britannica.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "britannica-com-b22824c1b72a.json",
+  "source": "bing",
+  "keywords": [
+    "ancient",
+    "egypt",
+    "history",
+    "government",
+    "culture",
+    "map",
+    "gods",
+    "religion",
+    "was",
+    "civilization",
+    "in",
+    "northeastern",
+    "africa",
+    "that",
+    "dates"
+  ],
+  "crawledAt": "2026-12-21T01:23:50.354Z",
+  "host": "www.britannica.com"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bing_3b00bd1945bca688",
+  "title": "History of Egypt - Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/History_of_Egypt",
+  "description": "Egypt, one of the world's oldest civilizations, was unified around 3150 BC by King Narmer. It later came under Persian, Greek, Roman, and Arab rule before being joined to the Ottoman Empire in 1517. Controlled by Britain in the late 19th century, it became a republic in 1953.",
+  "snippet": "Egypt, one of the world's oldest civilizations, was unified around 3150 BC by King Narmer. It later came under Persian, Greek, Roman, and Arab rule before being joined to the Ottoman Empire in 1517. Controlled by Britain in the late 19th century, it became a r",
+  "image": "https://en.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-8574f00f09db.json",
+  "source": "bing",
+  "keywords": [
+    "history",
+    "of",
+    "egypt",
+    "wikipedia",
+    "one",
+    "the",
+    "world",
+    "oldest",
+    "civilizations",
+    "was",
+    "unified",
+    "around",
+    "3150",
+    "bc",
+    "by"
+  ],
+  "crawledAt": "2026-12-21T01:23:50.353Z",
+  "host": "en.wikipedia.org"
+}

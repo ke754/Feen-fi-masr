@@ -1,0 +1,32 @@
+{
+  "id": "crawl_32e33fa2dfd68207",
+  "title": "Article au hasard",
+  "url": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Page_au_hasard",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
+  "image": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "fr-wikipedia-org-7e4f32017188.json",
+  "source": "crawler",
+  "keywords": [
+    "article",
+    "au",
+    "hasard",
+    "fr",
+    "wikipedia",
+    "org",
+    "egypt",
+    "tech",
+    "startups"
+  ],
+  "crawledAt": "2026-12-21T01:23:52.409Z",
+  "host": "fr.wikipedia.org"
+}

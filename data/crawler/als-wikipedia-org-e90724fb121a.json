@@ -1,0 +1,30 @@
+{
+  "id": "crawl_95da4e2a589c51c0",
+  "title": "Alemannisch",
+  "url": "https://als.wikipedia.org/wiki/%C3%84gypten",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
+  "image": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "als-wikipedia-org-e90724fb121a.json",
+  "source": "crawler",
+  "keywords": [
+    "alemannisch",
+    "als",
+    "wikipedia",
+    "org",
+    "egypt",
+    "tech",
+    "startups"
+  ],
+  "crawledAt": "2026-12-21T01:23:52.430Z",
+  "host": "als.wikipedia.org"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "archive_github.com-kagisearch-bangs_-_2026-01-06_21-57-56",
+  "title": "🏛️ [أرشيف الإنترنت] github.com-kagisearch-bangs_-_2026-01-06_21-57-56",
+  "url": "https://archive.org/details/github.com-kagisearch-bangs_-_2026-01-06_21-57-56",
+  "description": "Repository of bangs used by Kagi Search Kagi Bangs This is an open-source, community maintained repository of bangs used by Kagi Search . You can submit changes to improve accuracy of existing bangs as well as create new",
+  "snippet": "Repository of bangs used by Kagi Search Kagi Bangs This is an open-source, community maintained repository of bangs used by Kagi Search . You can submit changes to improve accuracy of existing bangs as well as create new",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-0fd64059d0cb.json",
+  "source": "archive",
+  "keywords": [
+    "github",
+    "com",
+    "kagisearch",
+    "bangs",
+    "2026",
+    "01",
+    "06",
+    "21",
+    "57",
+    "56",
+    "repository",
+    "of",
+    "used",
+    "by",
+    "kagi"
+  ],
+  "crawledAt": "2026-12-21T01:23:52.313Z",
+  "host": "archive.org"
+}

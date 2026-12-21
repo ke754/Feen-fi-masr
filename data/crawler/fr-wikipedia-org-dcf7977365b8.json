@@ -1,0 +1,31 @@
+{
+  "id": "crawl_5fa2425b0b229b50",
+  "title": "Page d’accueil",
+  "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
+  "image": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "fr-wikipedia-org-dcf7977365b8.json",
+  "source": "crawler",
+  "keywords": [
+    "page",
+    "accueil",
+    "fr",
+    "wikipedia",
+    "org",
+    "egypt",
+    "tech",
+    "startups"
+  ],
+  "crawledAt": "2026-12-21T01:23:52.408Z",
+  "host": "fr.wikipedia.org"
+}
