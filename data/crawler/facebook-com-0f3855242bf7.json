@@ -1,0 +1,37 @@
+{
+  "id": "bing_09b34a62f9e96ddc",
+  "title": "YouTube - Facebook",
+  "url": "https://www.facebook.com/youtube/",
+  "description": "YouTube. 108,736,837 followers · 124,147 talking about this. The latest and greatest music videos, trends and channels from YouTube.",
+  "snippet": "YouTube. 108,736,837 followers · 124,147 talking about this. The latest and greatest music videos, trends and channels from YouTube.",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-0f3855242bf7.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "facebook",
+    "108",
+    "736",
+    "837",
+    "followers",
+    "124",
+    "147",
+    "talking",
+    "about",
+    "this",
+    "the",
+    "latest",
+    "and",
+    "greatest"
+  ],
+  "crawledAt": "2026-12-21T01:21:53.761Z",
+  "host": "www.facebook.com"
+}

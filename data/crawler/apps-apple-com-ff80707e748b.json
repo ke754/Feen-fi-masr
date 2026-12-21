@@ -1,0 +1,37 @@
+{
+  "id": "google_ff80707e748b2ebd",
+  "title": "‎YouTube App - App Store",
+  "url": "https://apps.apple.com/gb/app/youtube/id544007664",
+  "description": "Download YouTube by Google on the App Store. See screenshots, ratings and reviews, user tips and more games like YouTube.",
+  "snippet": "Download YouTube by Google on the App Store. See screenshots, ratings and reviews, user tips and more games like YouTube.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/92/e3/bc92e3a6-f0e1-2854-1e6e-e5970df40031/Placeholder.mill/1200x630wa.jpg",
+  "favicon": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apps-apple-com-ff80707e748b.json",
+  "source": "google",
+  "keywords": [
+    "youtube",
+    "app",
+    "store",
+    "download",
+    "by",
+    "google",
+    "on",
+    "the",
+    "see",
+    "screenshots",
+    "ratings",
+    "and",
+    "reviews",
+    "user",
+    "tips"
+  ],
+  "crawledAt": "2026-12-21T01:21:54.348Z",
+  "host": "apps.apple.com"
+}

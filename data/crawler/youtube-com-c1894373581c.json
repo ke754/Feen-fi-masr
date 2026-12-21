@@ -1,0 +1,38 @@
+{
+  "id": "google_a2a612c1205eb8e4",
+  "title": "YouTube",
+  "url": "https://www.youtube.com/?gl=GB&hl=en-GB",
+  "description": "Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
+  "snippet": "Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
+  "image": "https://www.youtube.com/img/desktop/yt_1200.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-c1894373581c.json",
+  "source": "google",
+  "keywords": [
+    "youtube",
+    "enjoy",
+    "the",
+    "videos",
+    "and",
+    "music",
+    "you",
+    "love",
+    "upload",
+    "original",
+    "content",
+    "share",
+    "it",
+    "all",
+    "with"
+  ],
+  "crawledAt": "2026-12-21T01:21:53.760Z",
+  "host": "www.youtube.com"
+}

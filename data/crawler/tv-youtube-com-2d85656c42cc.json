@@ -1,0 +1,36 @@
+{
+  "id": "bing_2d85656c42cc99cd",
+  "title": "Sign in - Google Accounts - YouTube TV",
+  "url": "https://tv.youtube.com/start",
+  "description": "Enter the code displayed on your device Enter code",
+  "snippet": "Enter the code displayed on your device Enter code",
+  "image": "https://www.google.com/s2/favicons?domain=tv.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=tv.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "tv-youtube-com-2d85656c42cc.json",
+  "source": "bing",
+  "keywords": [
+    "sign",
+    "in",
+    "google",
+    "accounts",
+    "youtube",
+    "tv",
+    "enter",
+    "the",
+    "code",
+    "displayed",
+    "on",
+    "your",
+    "device"
+  ],
+  "crawledAt": "2026-12-21T01:21:53.762Z",
+  "host": "tv.youtube.com"
+}

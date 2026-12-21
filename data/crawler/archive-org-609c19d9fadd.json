@@ -1,0 +1,28 @@
+{
+  "id": "archive_AbdulAzizSurahFateha",
+  "title": "🏛️ [أرشيف الإنترنت] abdul aziz surah fateha",
+  "url": "https://archive.org/details/AbdulAzizSurahFateha",
+  "description": "abdul aziz",
+  "snippet": "abdul aziz",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-609c19d9fadd.json",
+  "source": "archive",
+  "keywords": [
+    "abdul",
+    "aziz",
+    "surah",
+    "fateha",
+    "youtube"
+  ],
+  "crawledAt": "2026-12-21T01:21:54.825Z",
+  "host": "archive.org"
+}

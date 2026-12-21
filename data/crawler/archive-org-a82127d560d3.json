@@ -1,0 +1,38 @@
+{
+  "id": "archive_mirrortube",
+  "title": "🏛️ [أرشيف الإنترنت] Mirrortube: Mirrored YouTube Videos",
+  "url": "https://archive.org/details/mirrortube",
+  "description": "The mirroring of Youtube involves collections of high-contention or representative videos and providing a more permanent home for these videos. They are meant for historical records and research.",
+  "snippet": "The mirroring of Youtube involves collections of high-contention or representative videos and providing a more permanent home for these videos. They are meant for historical records and research.",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-a82127d560d3.json",
+  "source": "archive",
+  "keywords": [
+    "mirrortube",
+    "mirrored",
+    "youtube",
+    "videos",
+    "the",
+    "mirroring",
+    "of",
+    "involves",
+    "collections",
+    "high",
+    "contention",
+    "or",
+    "representative",
+    "and",
+    "providing"
+  ],
+  "crawledAt": "2026-12-21T01:21:54.825Z",
+  "host": "archive.org"
+}

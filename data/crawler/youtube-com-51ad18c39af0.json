@@ -1,0 +1,38 @@
+{
+  "id": "google_51ad18c39af0d45a",
+  "title": "YouTube - YouTube",
+  "url": "https://www.youtube.com/youtube",
+  "description": "YouTube Recap 2026 is here Missed YouTube's 24-hour GTAVI Launch Day livestream? Watch the best moments, full creator gameplay replays, Miami finale highlights, and real-life Vice City exclusives ...",
+  "snippet": "YouTube Recap 2026 is here Missed YouTube's 24-hour GTAVI Launch Day livestream? Watch the best moments, full creator gameplay replays, Miami finale highlights, and real-life Vice City exclusives ...",
+  "image": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-51ad18c39af0.json",
+  "source": "google",
+  "keywords": [
+    "youtube",
+    "recap",
+    "2026",
+    "is",
+    "here",
+    "missed",
+    "24",
+    "hour",
+    "gtavi",
+    "launch",
+    "day",
+    "livestream",
+    "watch",
+    "the",
+    "best"
+  ],
+  "crawledAt": "2026-12-21T01:21:54.349Z",
+  "host": "www.youtube.com"
+}

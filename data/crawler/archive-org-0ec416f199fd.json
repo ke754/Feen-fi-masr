@@ -1,0 +1,32 @@
+{
+  "id": "archive_archiveteam_youtubelikes",
+  "title": "🏛️ [أرشيف الإنترنت] Archive Team: Youtube Liked Lists",
+  "url": "https://archive.org/details/archiveteam_youtubelikes",
+  "description": "Collections of Youtube Like Lists, by Archive Team.",
+  "snippet": "Collections of Youtube Like Lists, by Archive Team.",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-0ec416f199fd.json",
+  "source": "archive",
+  "keywords": [
+    "archive",
+    "team",
+    "youtube",
+    "liked",
+    "lists",
+    "collections",
+    "of",
+    "like",
+    "by"
+  ],
+  "crawledAt": "2026-12-21T01:21:54.825Z",
+  "host": "archive.org"
+}

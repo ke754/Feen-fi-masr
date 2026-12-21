@@ -1,0 +1,38 @@
+{
+  "id": "archive_archiveteam_youtube",
+  "title": "🏛️ [أرشيف الإنترنت] Archive Team: YouTube",
+  "url": "https://archive.org/details/archiveteam_youtube",
+  "description": "The mirroring of Youtube involves collections of high-contention or representative videos and providing a more permanent home for these videos. They are meant for historical records and research. Mirrored videos in this",
+  "snippet": "The mirroring of Youtube involves collections of high-contention or representative videos and providing a more permanent home for these videos. They are meant for historical records and research. Mirrored videos in this",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-6a27b7da5af6.json",
+  "source": "archive",
+  "keywords": [
+    "archive",
+    "team",
+    "youtube",
+    "the",
+    "mirroring",
+    "of",
+    "involves",
+    "collections",
+    "high",
+    "contention",
+    "or",
+    "representative",
+    "videos",
+    "and",
+    "providing"
+  ],
+  "crawledAt": "2026-12-21T01:21:54.825Z",
+  "host": "archive.org"
+}

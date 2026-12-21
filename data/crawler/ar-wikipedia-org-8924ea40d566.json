@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_8cb4d9b53fb8c35f",
+  "title": "YouTube Vanced — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/YouTube_Vanced",
+  "description": "مقالة ومعلومات موثوقة حول YouTube Vanced.",
+  "snippet": "مقالة ومعلومات موثوقة حول YouTube Vanced.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-8924ea40d566.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "vanced"
+  ],
+  "crawledAt": "2026-12-21T01:21:53.995Z",
+  "host": "ar.wikipedia.org"
+}
