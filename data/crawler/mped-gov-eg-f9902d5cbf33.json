@@ -1,0 +1,32 @@
+{
+  "id": "crawl_686ddd0c157baf4d",
+  "title": "وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي",
+  "url": "https://mped.gov.eg/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.khadamatmisr.gov.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.khadamatmisr.gov.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=mped.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=mped.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "mped-gov-eg-f9902d5cbf33.json",
+  "source": "crawler",
+  "keywords": [
+    "وزارة",
+    "التخطيط",
+    "والتنمية",
+    "الاقتصادية",
+    "والتعاون",
+    "الدولي",
+    "mped",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T15:47:08.367Z",
+  "host": "mped.gov.eg"
+}

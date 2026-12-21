@@ -4,7 +4,7 @@
   "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9",
   "description": "مصر الرقمية هي منصة حكومية مصرية لتقديم الخدمات الحكومية رقمياً عبر الويب وتطبيق الهاتف المحمول، ضمن إستراتيجية « وزارة الاتصالات وتكنولوجيا المعلومات » للتحول الرقمي وبناء « مصر الرقمية ». توفر المنصة حزم خدمات ...",
   "snippet": "مصر الرقمية هي منصة حكومية مصرية لتقديم الخدمات الحكومية رقمياً عبر الويب وتطبيق الهاتف المحمول، ضمن إستراتيجية « وزارة الاتصالات وتكنولوجيا المعلومات » للتحول الرقمي وبناء « مصر الرقمية ». توفر المنصة حزم خدمات ...",
-  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "image": "https://ar.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -33,6 +33,6 @@
     "وتطبيق",
     "الهاتف"
   ],
-  "crawledAt": "2026-12-21T14:52:05.310Z",
+  "crawledAt": "2026-12-21T15:47:05.348Z",
   "host": "ar.wikipedia.org"
 }

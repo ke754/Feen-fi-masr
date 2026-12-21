@@ -1,0 +1,28 @@
+{
+  "id": "crawl_a4fab3bd123a1f1f",
+  "title": "تعديل ويكي بيانات",
+  "url": "https://www.wikidata.org/wiki/Q136502361",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.wikidata.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.wikidata.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wikidata-org-6989f71982cd.json",
+  "source": "crawler",
+  "keywords": [
+    "تعديل",
+    "ويكي",
+    "بيانات",
+    "www",
+    "wikidata",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:47:07.984Z",
+  "host": "www.wikidata.org"
+}

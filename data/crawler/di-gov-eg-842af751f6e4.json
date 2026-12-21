@@ -4,7 +4,7 @@
   "url": "https://di.gov.eg/",
   "description": "منصة تسمح لك من خلال حساب واحد فتح جميع الخدمات الرقمية. Egypt Pass that lets you access all digital services with a single account.",
   "snippet": "منصة تسمح لك من خلال حساب واحد فتح جميع الخدمات الرقمية. Egypt Pass that lets you access all digital services with a single account.",
-  "image": "https://www.google.com/s2/favicons?domain=di.gov.eg&sz=128",
+  "image": "https://di.gov.eg/banner-1200x630.png",
   "favicon": "https://www.google.com/s2/favicons?domain=di.gov.eg&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -33,6 +33,6 @@
     "الخدمات",
     "that"
   ],
-  "crawledAt": "2026-12-21T14:52:05.310Z",
+  "crawledAt": "2026-12-21T15:47:05.348Z",
   "host": "di.gov.eg"
 }

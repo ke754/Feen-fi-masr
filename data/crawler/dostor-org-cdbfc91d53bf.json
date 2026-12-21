@@ -1,0 +1,26 @@
+{
+  "id": "crawl_34bb6787c3300731",
+  "title": "الرئيسية",
+  "url": "https://www.dostor.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.dostor.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.dostor.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.dostor.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.dostor.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dostor-org-cdbfc91d53bf.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "www",
+    "dostor",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:47:08.010Z",
+  "host": "www.dostor.org"
+}

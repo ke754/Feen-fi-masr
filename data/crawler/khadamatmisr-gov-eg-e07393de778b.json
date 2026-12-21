@@ -1,0 +1,30 @@
+{
+  "id": "crawl_e07393de778bbf21",
+  "title": "كلمة السيد الرئيس",
+  "url": "https://www.khadamatmisr.gov.eg/node/23",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.khadamatmisr.gov.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.khadamatmisr.gov.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.khadamatmisr.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.khadamatmisr.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "khadamatmisr-gov-eg-e07393de778b.json",
+  "source": "crawler",
+  "keywords": [
+    "كلمة",
+    "السيد",
+    "الرئيس",
+    "www",
+    "khadamatmisr",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T15:47:08.366Z",
+  "host": "www.khadamatmisr.gov.eg"
+}

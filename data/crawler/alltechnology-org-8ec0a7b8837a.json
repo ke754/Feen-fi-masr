@@ -1,0 +1,26 @@
+{
+  "id": "crawl_f8ee2d79d06204c6",
+  "title": "ATالتقنية الشاملة",
+  "url": "https://alltechnology.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alltechnology.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"alltechnology.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=alltechnology.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=alltechnology.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "alltechnology-org-8ec0a7b8837a.json",
+  "source": "crawler",
+  "keywords": [
+    "atالتقنية",
+    "الشاملة",
+    "alltechnology",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:47:08.220Z",
+  "host": "alltechnology.org"
+}

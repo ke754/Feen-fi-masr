@@ -4,7 +4,7 @@
   "url": "https://digital.gov.eg/",
   "description": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
   "snippet": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
-  "image": "https://www.google.com/s2/favicons?domain=digital.gov.eg&sz=128",
+  "image": "https://digital.gov.eg/logoDark.svg",
   "favicon": "https://www.google.com/s2/favicons?domain=digital.gov.eg&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -33,6 +33,6 @@
     "gov",
     "eg"
   ],
-  "crawledAt": "2026-12-21T14:52:05.310Z",
+  "crawledAt": "2026-12-21T15:47:05.348Z",
   "host": "digital.gov.eg"
 }

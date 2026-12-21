@@ -4,7 +4,7 @@
   "url": "https://www.khadamatmisr.gov.eg/",
   "description": "مراكز \"خدمات مصر\" مراكز \"خدمات مصر\" الدعم و المساعدة الاسئلة الشائعة الشكاوى مواقع ذات صلة رئاسة مجلس الوزراء وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي رؤية مصر 2030 وزارة الداخلية",
   "snippet": "مراكز \"خدمات مصر\" مراكز \"خدمات مصر\" الدعم و المساعدة الاسئلة الشائعة الشكاوى مواقع ذات صلة رئاسة مجلس الوزراء وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي رؤية مصر 2030 وزارة الداخلية",
-  "image": "https://www.google.com/s2/favicons?domain=www.khadamatmisr.gov.eg&sz=128",
+  "image": "https://www.khadamatmisr.gov.eg/themes/assets/img/favicon.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.khadamatmisr.gov.eg&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -33,6 +33,6 @@
     "رئاسة",
     "مجلس"
   ],
-  "crawledAt": "2026-12-21T14:52:05.310Z",
+  "crawledAt": "2026-12-21T15:47:05.348Z",
   "host": "www.khadamatmisr.gov.eg"
 }
