@@ -1,0 +1,30 @@
+{
+  "id": "popular_8830a966362c",
+  "title": "Messenger — ماسنجر الرسمي",
+  "url": "https://www.messenger.com/",
+  "description": "خدمة المراسلة والمكالمات المجانية المرتبطة بفيسبوك عبر المتصفح والهاتف.",
+  "snippet": "خدمة المراسلة والمكالمات المجانية المرتبطة بفيسبوك عبر المتصفح والهاتف.",
+  "image": "https://www.google.com/s2/favicons?domain=messenger.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=messenger.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "messenger-com-4869d736e9a0.json",
+  "source": "google",
+  "keywords": [
+    "messenger",
+    "ماسنجر",
+    "مسنجر",
+    "ماسينجر",
+    "الماسنجر",
+    "messenger.com",
+    "تواصل اجتماعي"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "تواصل اجتماعي",
+  "host": "messenger.com"
+}

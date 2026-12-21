@@ -1,0 +1,29 @@
+{
+  "id": "popular_14830d0f4225",
+  "title": "Reddit — ريديت الرسمي",
+  "url": "https://www.reddit.com/",
+  "description": "مجتمعات ونقاشات عالمية في التكنولوجيا والأخبار والألعاب ومختلف الاهتمامات.",
+  "snippet": "مجتمعات ونقاشات عالمية في التكنولوجيا والأخبار والألعاب ومختلف الاهتمامات.",
+  "image": "https://www.google.com/s2/favicons?domain=reddit.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=reddit.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "reddit-com-1feab94079cd.json",
+  "source": "google",
+  "keywords": [
+    "reddit",
+    "ريديت",
+    "ريدت",
+    "رديت",
+    "reddit.com",
+    "تواصل اجتماعي"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "تواصل اجتماعي",
+  "host": "reddit.com"
+}

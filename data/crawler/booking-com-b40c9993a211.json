@@ -1,0 +1,29 @@
+{
+  "id": "popular_10e1acb075d1",
+  "title": "Booking.com — بوكينج لحجز الفنادق",
+  "url": "https://www.booking.com/",
+  "description": "أكبر منصة عالمية لحجز الفنادق والشقق الفندقية والرحلات داخل مصر وخارجها.",
+  "snippet": "أكبر منصة عالمية لحجز الفنادق والشقق الفندقية والرحلات داخل مصر وخارجها.",
+  "image": "https://www.google.com/s2/favicons?domain=booking.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=booking.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "booking-com-b40c9993a211.json",
+  "source": "google",
+  "keywords": [
+    "booking",
+    "بوكينج",
+    "بوكينق",
+    "حجز فنادق",
+    "booking.com",
+    "سياحة وسفر"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "category": "سياحة وسفر",
+  "host": "booking.com"
+}

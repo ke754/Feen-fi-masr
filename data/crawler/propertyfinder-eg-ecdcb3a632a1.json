@@ -1,16 +1,16 @@
 {
   "id": "crawl_9e40102e8cfe9878",
-  "title": "Logo-Ar",
+  "title": "Property Finder — بروبرتي فايندر مصر",
   "url": "https://www.propertyfinder.eg/",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.propertyfinder.eg\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.propertyfinder.eg\".",
+  "description": "بوابة عقارات مصرية للبحث عن وحدات سكنية وتجارية للبيع والإيجار.",
+  "snippet": "بوابة عقارات مصرية للبحث عن وحدات سكنية وتجارية للبيع والإيجار.",
   "image": "https://www.google.com/s2/favicons?domain=www.propertyfinder.eg&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=www.propertyfinder.eg&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
-  "safetyScore": 90,
+  "safetyScore": 100,
   "safetyReasons": [
-    "اتصال مشفّر وآمن (HTTPS)"
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
   ],
   "usesHttps": true,
   "fileName": "propertyfinder-eg-ecdcb3a632a1.json",
@@ -20,8 +20,13 @@
     "ar",
     "www",
     "propertyfinder",
-    "eg"
+    "eg",
+    "property finder",
+    "بروبرتي فايندر",
+    "بروبرتى فايندر",
+    "propertyfinder.eg",
+    "عقارات"
   ],
-  "crawledAt": "2026-12-21T15:17:08.863Z",
+  "crawledAt": "2026-12-21T19:22:02.579Z",
   "host": "www.propertyfinder.eg"
 }

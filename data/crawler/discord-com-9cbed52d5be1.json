@@ -1,0 +1,29 @@
+{
+  "id": "popular_724af556ca10",
+  "title": "Discord — ديسكورد الرسمي",
+  "url": "https://discord.com/",
+  "description": "منصة المحادثات الصوتية والنصية والمجتمعات لمحبي الألعاب والمطورين وفرق العمل.",
+  "snippet": "منصة المحادثات الصوتية والنصية والمجتمعات لمحبي الألعاب والمطورين وفرق العمل.",
+  "image": "https://www.google.com/s2/favicons?domain=discord.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=discord.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "discord-com-9cbed52d5be1.json",
+  "source": "google",
+  "keywords": [
+    "discord",
+    "ديسكورد",
+    "دسكورد",
+    "ديسكرد",
+    "discord.com",
+    "تواصل اجتماعي"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "تواصل اجتماعي",
+  "host": "discord.com"
+}

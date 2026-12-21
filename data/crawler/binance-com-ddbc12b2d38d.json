@@ -1,0 +1,28 @@
+{
+  "id": "popular_593555431f2c",
+  "title": "Binance — بينانس",
+  "url": "https://www.binance.com/",
+  "description": "أكبر منصة تداول عملات رقمية في العالم مع متابعة الأسعار الحية.",
+  "snippet": "أكبر منصة تداول عملات رقمية في العالم مع متابعة الأسعار الحية.",
+  "image": "https://www.google.com/s2/favicons?domain=binance.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=binance.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "binance-com-ddbc12b2d38d.json",
+  "source": "google",
+  "keywords": [
+    "binance",
+    "بينانس",
+    "باينانس",
+    "binance.com",
+    "مال وأعمال"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "category": "مال وأعمال",
+  "host": "binance.com"
+}

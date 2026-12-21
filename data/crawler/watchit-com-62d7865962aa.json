@@ -1,0 +1,30 @@
+{
+  "id": "popular_2e399c102111",
+  "title": "WATCH IT — واتش إت",
+  "url": "https://www.watchit.com/",
+  "description": "منصة مصرية لمشاهدة المسلسلات والأفلام والبرامج العربية والمصرية الكلاسيكية والجديدة.",
+  "snippet": "منصة مصرية لمشاهدة المسلسلات والأفلام والبرامج العربية والمصرية الكلاسيكية والجديدة.",
+  "image": "https://www.google.com/s2/favicons?domain=watchit.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=watchit.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "watchit-com-62d7865962aa.json",
+  "source": "google",
+  "keywords": [
+    "watch it",
+    "watchit",
+    "واتش ات",
+    "واتش إت",
+    "وتش ات",
+    "watchit.com",
+    "فيديو وترفيه"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "category": "فيديو وترفيه",
+  "host": "watchit.com"
+}

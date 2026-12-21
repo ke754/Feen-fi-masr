@@ -1,0 +1,31 @@
+{
+  "id": "popular_4fc210f5945d",
+  "title": "Al-Ahram — بوابة الأهرام",
+  "url": "https://gate.ahram.org.eg/",
+  "description": "البوابة الإلكترونية الرسمية لمؤسسة الأهرام للأخبار والتحليلات المصرية والعربية.",
+  "snippet": "البوابة الإلكترونية الرسمية لمؤسسة الأهرام للأخبار والتحليلات المصرية والعربية.",
+  "image": "https://www.google.com/s2/favicons?domain=ahram.org.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ahram.org.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "gate-ahram-org-eg-25317340da64.json",
+  "source": "google",
+  "keywords": [
+    "ahram",
+    "al ahram",
+    "الاهرام",
+    "الأهرام",
+    "بوابة الاهرام",
+    "بوابة الأهرام",
+    "ahram.org.eg",
+    "أخبار وإعلام"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "category": "أخبار وإعلام",
+  "host": "ahram.org.eg"
+}

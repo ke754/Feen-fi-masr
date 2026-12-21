@@ -1,0 +1,33 @@
+{
+  "id": "popular_5ebc77772bfc",
+  "title": "Microsoft — مايكروسوفت الرسمي",
+  "url": "https://www.microsoft.com/ar-eg/",
+  "description": "الموقع الرسمي لمايكروسوفت لويندوز ومايكروسوفت 365 وبرامج الأعمال والإنتاجية.",
+  "snippet": "الموقع الرسمي لمايكروسوفت لويندوز ومايكروسوفت 365 وبرامج الأعمال والإنتاجية.",
+  "image": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-33331616d3c1.json",
+  "source": "google",
+  "keywords": [
+    "microsoft",
+    "مايكروسوفت",
+    "ميكروسوفت",
+    "اوفيس",
+    "أوفيس",
+    "office",
+    "windows",
+    "ويندوز",
+    "microsoft.com",
+    "ذكاء اصطناعي وتقنية"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "category": "ذكاء اصطناعي وتقنية",
+  "host": "microsoft.com"
+}

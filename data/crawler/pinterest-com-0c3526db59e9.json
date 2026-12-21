@@ -1,0 +1,30 @@
+{
+  "id": "popular_f09c21614e7f",
+  "title": "Pinterest — بينترست الرسمي",
+  "url": "https://www.pinterest.com/",
+  "description": "منصة لاكتشاف وحفظ الأفكار الإبداعية في التصميم والديكور والوصفات والأزياء.",
+  "snippet": "منصة لاكتشاف وحفظ الأفكار الإبداعية في التصميم والديكور والوصفات والأزياء.",
+  "image": "https://www.google.com/s2/favicons?domain=pinterest.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=pinterest.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "pinterest-com-0c3526db59e9.json",
+  "source": "google",
+  "keywords": [
+    "pinterest",
+    "بينترست",
+    "بنترست",
+    "بينتريست",
+    "بنترس",
+    "pinterest.com",
+    "تصميم وإلهام"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "تصميم وإلهام",
+  "host": "pinterest.com"
+}

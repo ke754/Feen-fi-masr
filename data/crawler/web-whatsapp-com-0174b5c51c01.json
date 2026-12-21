@@ -1,0 +1,35 @@
+{
+  "id": "popular_3310cc9a54e3",
+  "title": "WhatsApp — واتساب الرسمي",
+  "url": "https://web.whatsapp.com/",
+  "description": "تطبيق المراسلة الفورية والمكالمات المشفّرة وواتساب ويب للاستخدام على الكمبيوتر والهاتف.",
+  "snippet": "تطبيق المراسلة الفورية والمكالمات المشفّرة وواتساب ويب للاستخدام على الكمبيوتر والهاتف.",
+  "image": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "web-whatsapp-com-0174b5c51c01.json",
+  "source": "google",
+  "keywords": [
+    "whatsapp",
+    "wa",
+    "whats",
+    "واتساب",
+    "واتس اب",
+    "واتس",
+    "الواتس",
+    "الواتساب",
+    "وتس",
+    "وتساب",
+    "whatsapp.com",
+    "تواصل اجتماعي"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "تواصل اجتماعي",
+  "host": "whatsapp.com"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "popular_180019774646",
+  "title": "Stack Overflow — ستاك أوفرفلو",
+  "url": "https://stackoverflow.com/",
+  "description": "مجتمع المبرمجين الأول للأسئلة والأجوبة البرمجية وحلول الأخطاء التقنية.",
+  "snippet": "مجتمع المبرمجين الأول للأسئلة والأجوبة البرمجية وحلول الأخطاء التقنية.",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-6f60e0febf52.json",
+  "source": "google",
+  "keywords": [
+    "stackoverflow",
+    "stack overflow",
+    "ستاك اوفرفلو",
+    "ستاك أوفرفلو",
+    "ستاك اوفر فلو",
+    "stackoverflow.com",
+    "برمجة وتطوير"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "category": "برمجة وتطوير",
+  "host": "stackoverflow.com"
+}

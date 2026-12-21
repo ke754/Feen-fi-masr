@@ -1,0 +1,30 @@
+{
+  "id": "popular_2a64db98421d",
+  "title": "Google Drive — جوجل درايف",
+  "url": "https://drive.google.com/",
+  "description": "خدمة تخزين سحابي مجانية وآمنة لحفظ الملفات والمستندات والصور ومشاركتها.",
+  "snippet": "خدمة تخزين سحابي مجانية وآمنة لحفظ الملفات والمستندات والصور ومشاركتها.",
+  "image": "https://www.google.com/s2/favicons?domain=drive.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=drive.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "drive-google-com-27d5316a7bd8.json",
+  "source": "google",
+  "keywords": [
+    "google drive",
+    "drive",
+    "جوجل درايف",
+    "درايف",
+    "غوغل درايف",
+    "drive.google.com",
+    "إنتاجية وأدوات"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "إنتاجية وأدوات",
+  "host": "drive.google.com"
+}

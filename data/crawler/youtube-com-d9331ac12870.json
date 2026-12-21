@@ -1,17 +1,16 @@
 {
   "id": "google_dbae2d0204aa489e",
-  "title": "YouTube",
+  "title": "YouTube — يوتيوب الرسمي",
   "url": "https://www.youtube.com/",
-  "description": "يمكنك الاستمتاع بالفيديوهات والموسيقى التي تحبها وتحميل المحتوى الأصلي ومشاركته بكامله مع أصدقائك وأفراد عائلتك والعالم أجمع على YouTube.",
-  "snippet": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+  "description": "منصة مشاهدة ومشاركة الفيديوهات الأولى في العالم للمحتوى التعليمي والترفيهي والبث المباشر.",
+  "snippet": "منصة مشاهدة ومشاركة الفيديوهات الأولى في العالم للمحتوى التعليمي والترفيهي والبث المباشر.",
   "image": "https://www.youtube.com/img/desktop/yt_1200.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
   "safetyScore": 100,
   "safetyReasons": [
-    "اتصال مشفّر وآمن (HTTPS)",
-    "نطاق رسمي أو موثوق"
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
   ],
   "usesHttps": true,
   "fileName": "youtube-com-d9331ac12870.json",
@@ -33,6 +32,6 @@
     "all",
     "with"
   ],
-  "crawledAt": "2026-12-21T19:16:18.912Z",
+  "crawledAt": "2026-12-21T19:22:02.578Z",
   "host": "www.youtube.com"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "popular_1ef49f0afca5",
+  "title": "Google Translate — ترجمة جوجل",
+  "url": "https://translate.google.com/",
+  "description": "ترجمة فورية بين العربية والإنجليزية وأكثر من 130 لغة للنصوص والصفحات.",
+  "snippet": "ترجمة فورية بين العربية والإنجليزية وأكثر من 130 لغة للنصوص والصفحات.",
+  "image": "https://www.google.com/s2/favicons?domain=translate.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=translate.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "translate-google-com-bec2422886b8.json",
+  "source": "google",
+  "keywords": [
+    "google translate",
+    "translate",
+    "ترجمة جوجل",
+    "ترجمه جوجل",
+    "ترجمة",
+    "ترجمه",
+    "مترجم جوجل",
+    "translate.google.com",
+    "إنتاجية وأدوات"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "إنتاجية وأدوات",
+  "host": "translate.google.com"
+}

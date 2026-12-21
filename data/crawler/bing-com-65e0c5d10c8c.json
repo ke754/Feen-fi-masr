@@ -1,0 +1,29 @@
+{
+  "id": "popular_53c485f5b860",
+  "title": "Bing — محرك بحث بينج من مايكروسوفت",
+  "url": "https://www.bing.com/",
+  "description": "محرك بحث مايكروسوفت للوصول إلى الأخبار والصور والمواقع والبحث الذكي.",
+  "snippet": "محرك بحث مايكروسوفت للوصول إلى الأخبار والصور والمواقع والبحث الذكي.",
+  "image": "https://www.google.com/s2/favicons?domain=bing.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bing.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+  ],
+  "usesHttps": true,
+  "fileName": "bing-com-65e0c5d10c8c.json",
+  "source": "google",
+  "keywords": [
+    "bing",
+    "بينج",
+    "بنج",
+    "مايكروسوفت بينج",
+    "bing.com",
+    "بحث ومعرفة"
+  ],
+  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "category": "بحث ومعرفة",
+  "host": "bing.com"
+}

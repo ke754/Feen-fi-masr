@@ -1,17 +1,16 @@
 {
   "id": "google_b3b79020a5364b01",
-  "title": "مصر الرقمية",
+  "title": "منصة مصر الرقمية — Digital Egypt",
   "url": "https://digital.gov.eg/",
-  "description": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
-  "snippet": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
+  "description": "البوابة الرسمية للخدمات الحكومية الإلكترونية في مصر: التموين والمرور والتوثيق والسجل المدني.",
+  "snippet": "البوابة الرسمية للخدمات الحكومية الإلكترونية في مصر: التموين والمرور والتوثيق والسجل المدني.",
   "image": "https://digital.gov.eg/logoDark.svg",
   "favicon": "https://www.google.com/s2/favicons?domain=digital.gov.eg&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
   "safetyScore": 100,
   "safetyReasons": [
-    "اتصال مشفّر وآمن (HTTPS)",
-    "نطاق رسمي أو موثوق"
+    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
   ],
   "usesHttps": true,
   "fileName": "digital-gov-eg-f0b1fcdd78e0.json",
@@ -33,6 +32,6 @@
     "gov",
     "eg"
   ],
-  "crawledAt": "2026-12-21T16:53:28.756Z",
+  "crawledAt": "2026-12-21T19:22:02.579Z",
   "host": "digital.gov.eg"
 }
