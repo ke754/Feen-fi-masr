@@ -1,0 +1,37 @@
+{
+  "id": "bing_7f571caf38c8de99",
+  "title": "Facebook - Meta",
+  "url": "https://www.meta.com/facebook-app/",
+  "description": "Facebook helps you connect with friends, family and communities of people who share your interests.",
+  "snippet": "Facebook helps you connect with friends, family and communities of people who share your interests.",
+  "image": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1019938470114167&version=1791980659",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.meta.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "meta-com-4a651d49c625.json",
+  "source": "bing",
+  "keywords": [
+    "facebook",
+    "meta",
+    "helps",
+    "you",
+    "connect",
+    "with",
+    "friends",
+    "family",
+    "and",
+    "communities",
+    "of",
+    "people",
+    "who",
+    "share",
+    "your"
+  ],
+  "crawledAt": "2026-12-21T19:18:12.738Z",
+  "host": "www.meta.com"
+}

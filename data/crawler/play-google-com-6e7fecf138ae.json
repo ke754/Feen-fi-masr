@@ -1,0 +1,38 @@
+{
+  "id": "bing_6e7fecf138aed280",
+  "title": "Facebook - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.katana&hl=ar",
+  "description": "سواء كنت تشتري أغراض مستعملة، أو تعرض مقطع ريلز للمجموعة التي يظهر لها، أو تُشارك الضحكات على صور ممتعة أُعيد تصورها بواسطة الذكاء الاصطناعي، فإن فيسبوك يساعدك على تحقيق أشياء لا مثيل لها على...",
+  "snippet": "سواء كنت تشتري أغراض مستعملة، أو تعرض مقطع ريلز للمجموعة التي يظهر لها، أو تُشارك الضحكات على صور ممتعة أُعيد تصورها بواسطة الذكاء الاصطناعي، فإن فيسبوك يساعدك على تحقيق أشياء لا مثيل لها على...",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-6e7fecf138ae.json",
+  "source": "bing",
+  "keywords": [
+    "facebook",
+    "التطبيقات",
+    "على",
+    "google",
+    "play",
+    "سواء",
+    "كنت",
+    "تشتري",
+    "أغراض",
+    "مستعملة",
+    "أو",
+    "تعرض",
+    "مقطع",
+    "ريلز",
+    "للمجموعة"
+  ],
+  "crawledAt": "2026-12-21T19:18:12.738Z",
+  "host": "play.google.com"
+}

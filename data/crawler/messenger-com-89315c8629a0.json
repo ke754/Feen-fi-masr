@@ -1,0 +1,36 @@
+{
+  "id": "bing_6f3b1b07242bb93f",
+  "title": "‪Messenger‬",
+  "url": "https://www.messenger.com/?locale=ar_AR",
+  "description": "يساعدك Messenger على التواصل مع أصدقائك وعائلتك على فيسبوك وإنشاء مجتمعك وتعزيز اهتماماتك.",
+  "snippet": "يساعدك Messenger على التواصل مع أصدقائك وعائلتك على فيسبوك وإنشاء مجتمعك وتعزيز اهتماماتك.",
+  "image": "https://www.google.com/s2/favicons?domain=www.messenger.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.messenger.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "messenger-com-89315c8629a0.json",
+  "source": "bing",
+  "keywords": [
+    "messenger",
+    "يساعدك",
+    "على",
+    "التواصل",
+    "مع",
+    "أصدقائك",
+    "وعائلتك",
+    "فيسبوك",
+    "وإنشاء",
+    "مجتمعك",
+    "وتعزيز",
+    "اهتماماتك",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:18:12.738Z",
+  "host": "www.messenger.com"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bing_d4fcb6aa47f4bf25",
+  "title": "Facebook",
+  "url": "https://l.facebook.com/facebook/",
+  "description": "قم بتسجيل الدخول إلى فيسبوك لبدء المشاركة والتواصل مع أصدقائك وعائلتك والأشخاص الذين تعرفهم.",
+  "snippet": "Facebook is a platform to connect, share updates, and discover content with friends, family, and communities.",
+  "image": "https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=l.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "l-facebook-com-2b84d95200bc.json",
+  "source": "bing",
+  "keywords": [
+    "facebook",
+    "is",
+    "platform",
+    "to",
+    "connect",
+    "share",
+    "updates",
+    "and",
+    "discover",
+    "content",
+    "with",
+    "friends",
+    "family",
+    "communities",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:18:12.738Z",
+  "host": "l.facebook.com"
+}

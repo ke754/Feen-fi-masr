@@ -1,0 +1,37 @@
+{
+  "id": "bing_0b2df0f635584f42",
+  "title": "Facebook - log in or sign up",
+  "url": "https://www.facebook.com/",
+  "description": "قم بتسجيل الدخول إلى فيسبوك لبدء المشاركة والتواصل مع أصدقائك وعائلتك والأشخاص الذين تعرفهم.",
+  "snippet": "Create an account or log into Facebook. Connect with friends, family and other people you know. Share photos and videos, send messages and get updates.",
+  "image": "https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-d98cded66140.json",
+  "source": "bing",
+  "keywords": [
+    "facebook",
+    "log",
+    "in",
+    "or",
+    "sign",
+    "up",
+    "create",
+    "an",
+    "account",
+    "into",
+    "connect",
+    "with",
+    "friends",
+    "family",
+    "and"
+  ],
+  "crawledAt": "2026-12-21T19:18:12.737Z",
+  "host": "www.facebook.com"
+}

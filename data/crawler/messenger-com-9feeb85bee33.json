@@ -1,0 +1,24 @@
+{
+  "id": "crawl_ca2026a2858096ed",
+  "title": "Messenger",
+  "url": "https://messenger.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"m.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"m.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=messenger.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=messenger.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "messenger-com-9feeb85bee33.json",
+  "source": "crawler",
+  "keywords": [
+    "messenger",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:18:17.404Z",
+  "host": "messenger.com"
+}

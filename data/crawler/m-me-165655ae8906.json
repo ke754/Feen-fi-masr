@@ -1,0 +1,30 @@
+{
+  "id": "bing_028d72a28d348f0b",
+  "title": "فيسبوك",
+  "url": "https://m.me/r.php?locale=ar_AR",
+  "description": "هل نسيت الحساب؟ هل تريد الانضمام إلى فيسبوك؟",
+  "snippet": "هل نسيت الحساب؟ هل تريد الانضمام إلى فيسبوك؟",
+  "image": "https://static.xx.fbcdn.net/rsrc.php/yB/r/2sFJRNmJ5OP.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=m.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "m-me-165655ae8906.json",
+  "source": "bing",
+  "keywords": [
+    "فيسبوك",
+    "هل",
+    "نسيت",
+    "الحساب",
+    "تريد",
+    "الانضمام",
+    "إلى",
+    "me"
+  ],
+  "crawledAt": "2026-12-21T19:18:12.738Z",
+  "host": "m.me"
+}
