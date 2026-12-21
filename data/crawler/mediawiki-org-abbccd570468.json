@@ -1,10 +1,10 @@
 {
   "id": "crawl_45f332124f7c2771",
-  "title": "Ацхыраара",
+  "title": "Ntap-ubọk",
   "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ab.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ab.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.mediawiki.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ann.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ann.wikipedia.org\".",
+  "image": "https://www.mediawiki.org/static/apple-touch/mediawiki.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.mediawiki.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -20,8 +20,10 @@
     "www",
     "mediawiki",
     "org",
-    "ацхыраара"
+    "ацхыраара",
+    "ntap",
+    "ubọk"
   ],
-  "crawledAt": "2026-12-21T19:29:13.435Z",
+  "crawledAt": "2026-12-21T20:32:59.518Z",
   "host": "www.mediawiki.org"
 }

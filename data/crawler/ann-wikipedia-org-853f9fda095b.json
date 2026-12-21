@@ -2,9 +2,9 @@
   "id": "crawl_ee2dc843199372f8",
   "title": "Obolo",
   "url": "https://ann.wikipedia.org/wiki/Ijipiti_Ukot_Ikaan%CC%84",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ann.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ary.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ary.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Egypt.Giza.Sphinx.02_%28cropped%29.jpg/1280px-Egypt.Giza.Sphinx.02_%28cropped%29.jpg?utm_source=ann.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ann.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T20:28:12.855Z",
+  "crawledAt": "2026-12-21T20:32:59.353Z",
   "host": "ann.wikipedia.org"
 }

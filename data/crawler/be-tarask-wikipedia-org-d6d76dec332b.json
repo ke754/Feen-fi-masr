@@ -1,0 +1,29 @@
+{
+  "id": "crawl_fc01bfd3632649ca",
+  "title": "Беларуская (тарашкевіца)",
+  "url": "https://be-tarask.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D0%B6%D1%8B%D1%82%D0%BD%D1%8B_%D0%AD%D0%B3%D1%96%D0%BF%D0%B5%D1%82",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ann.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ann.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=be-tarask.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=be-tarask.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "be-tarask-wikipedia-org-d6d76dec332b.json",
+  "source": "crawler",
+  "keywords": [
+    "беларуская",
+    "тарашкевіца",
+    "be",
+    "tarask",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:32:59.518Z",
+  "host": "be-tarask.wikipedia.org"
+}

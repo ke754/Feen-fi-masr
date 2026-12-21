@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ccdf67633e653273",
+  "title": "Skenkings",
+  "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=af.wikipedia.org&uselang=af",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-ccdf67633e65.json",
+  "source": "crawler",
+  "keywords": [
+    "skenkings",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:32:59.526Z",
+  "host": "donate.wikimedia.org"
+}

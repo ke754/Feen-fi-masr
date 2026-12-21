@@ -1,0 +1,27 @@
+{
+  "id": "crawl_5be3f37809b0b1eb",
+  "title": "ပအိုဝ်ႏဘာႏသာႏ",
+  "url": "https://blk.wikipedia.org/wiki/%E1%80%A1%E1%80%AE%E1%80%82%E1%80%BB%E1%80%85%E1%80%BA%E1%80%95%E1%80%BD%E1%80%AD%E1%80%AF%E1%80%84%E1%80%BA%E1%80%B8%E1%80%9C%E1%80%B2%E1%80%84%E1%80%BA%E1%82%8F%E1%80%85%E1%80%81%E1%80%AB",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ann.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ann.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=blk.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=blk.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "blk-wikipedia-org-67a037e03a4d.json",
+  "source": "crawler",
+  "keywords": [
+    "ပအ",
+    "blk",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:32:59.519Z",
+  "host": "blk.wikipedia.org"
+}

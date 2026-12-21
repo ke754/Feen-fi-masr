@@ -2,9 +2,9 @@
   "id": "crawl_043d201c19a4e7ba",
   "title": "الدارجة",
   "url": "https://ary.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1_%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ary.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"als.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"als.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg?utm_source=ary.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ary.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T17:03:33.514Z",
+  "crawledAt": "2026-12-21T20:32:59.512Z",
   "host": "ary.wikipedia.org"
 }

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_4ff21ce3e05f38a2",
+  "title": "Geselshoekie",
+  "url": "https://af.wikipedia.org/wiki/Wikipedia:Geselshoekie",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "af-wikipedia-org-77ea8302ba15.json",
+  "source": "crawler",
+  "keywords": [
+    "geselshoekie",
+    "af",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:32:59.526Z",
+  "host": "af.wikipedia.org"
+}

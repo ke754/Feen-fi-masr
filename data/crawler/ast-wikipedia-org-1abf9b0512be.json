@@ -1,0 +1,27 @@
+{
+  "id": "crawl_6d3d5417e0410ef8",
+  "title": "Asturianu",
+  "url": "https://ast.wikipedia.org/wiki/Exiptu_Antiguu",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"als.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"als.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ast-wikipedia-org-1abf9b0512be.json",
+  "source": "crawler",
+  "keywords": [
+    "asturianu",
+    "ast",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:32:59.512Z",
+  "host": "ast.wikipedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_bb3b41e7519215b0",
+  "title": "دعم ويكيميديا",
+  "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=ary.wikipedia.org&uselang=ary",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ary.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ary.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-bb3b41e75192.json",
+  "source": "crawler",
+  "keywords": [
+    "دعم",
+    "ويكيميديا",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:32:59.352Z",
+  "host": "donate.wikimedia.org"
+}
