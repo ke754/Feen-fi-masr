@@ -1,0 +1,39 @@
+{
+  "id": "bing_56134a04959d7f05",
+  "title": "YouTube - YouTube",
+  "url": "https://www.youtube.com/@YouTube/main%2520pageA",
+  "description": "In our latest episode of Unlisted, Lilly tackles 42 questions she’s never answered before, deciding what goes public for the internet to see and what stays between her and the red lockbox.",
+  "snippet": "In our latest episode of Unlisted, Lilly tackles 42 questions she’s never answered before, deciding what goes public for the internet to see and what stays between her and the red lockbox.",
+  "image": "https://www.youtube.com/s/desktop/17af9725/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-3d123ddfcf3b.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "in",
+    "our",
+    "latest",
+    "episode",
+    "of",
+    "unlisted",
+    "lilly",
+    "tackles",
+    "42",
+    "questions",
+    "she",
+    "never",
+    "answered",
+    "before"
+  ],
+  "crawledAt": "2026-12-21T19:27:31.812Z",
+  "host": "www.youtube.com"
+}
