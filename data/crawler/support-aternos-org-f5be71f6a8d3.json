@@ -4,7 +4,7 @@
   "url": "https://support.aternos.org/en/category/troubleshooting",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "image": "https://support.aternos.org/brands/aternos-icon.png",
   "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "aternos",
     "org"
   ],
-  "crawledAt": "2026-12-21T01:35:57.682Z",
+  "crawledAt": "2026-12-21T20:13:09.282Z",
   "host": "support.aternos.org"
 }

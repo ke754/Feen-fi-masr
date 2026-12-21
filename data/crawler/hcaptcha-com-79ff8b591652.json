@@ -1,0 +1,26 @@
+{
+  "id": "crawl_79ff8b5916521340",
+  "title": "Privacy Policy",
+  "url": "https://hcaptcha.com/privacy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aternos.gmbh\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aternos.gmbh\".",
+  "image": "https://www.google.com/s2/favicons?domain=hcaptcha.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=hcaptcha.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "hcaptcha-com-79ff8b591652.json",
+  "source": "crawler",
+  "keywords": [
+    "privacy",
+    "policy",
+    "hcaptcha",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:13:09.306Z",
+  "host": "hcaptcha.com"
+}

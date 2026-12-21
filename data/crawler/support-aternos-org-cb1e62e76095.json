@@ -1,9 +1,9 @@
 {
   "id": "bing_cb1e62e76095ce26",
-  "title": "Connect to your server – Aternos | Help center",
+  "title": "Connect to your server",
   "url": "https://support.aternos.org/en/1052-connect-to-your-server",
-  "description": "Find your server address, learn how to join your own or a friend",
-  "snippet": "Find your server address, learn how to join your own or a friend's Aternos in Minecraft and fix the most common connection problems.",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
   "image": "https://support.aternos.org/media/036b0caba5d307de178d28f567b8eae4b577d3a3f3433283d4cc0551eaa3a87c.png",
   "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "or",
     "friend"
   ],
-  "crawledAt": "2026-12-21T20:07:50.309Z",
+  "crawledAt": "2026-12-21T20:13:09.282Z",
   "host": "support.aternos.org"
 }

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_9f1ebb1a4bc28234",
+  "title": "closing your account",
+  "url": "https://aternos.org/close/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aternos.gmbh\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aternos.gmbh\".",
+  "image": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aternos-org-43a844d3d680.json",
+  "source": "crawler",
+  "keywords": [
+    "closing",
+    "your",
+    "account",
+    "aternos",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:13:09.306Z",
+  "host": "aternos.org"
+}

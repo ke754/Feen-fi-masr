@@ -1,9 +1,9 @@
 {
   "id": "bing_98880d8763f6849d",
-  "title": "Aternos | Minecraft servers. Free. Forever.",
+  "title": "Aternos website",
   "url": "https://aternos.org/",
-  "description": "At Aternos it is just as easy as pressing a button. We offer you servers that you can actually play and have fun on. Lots of fun. No …قراءة المزيد",
-  "snippet": "At Aternos it is just as easy as pressing a button. We offer you servers that you can actually play and have fun on. Lots of fun. No …قراءة المزيد",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
   "image": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "we",
     "offer"
   ],
-  "crawledAt": "2026-12-21T20:07:50.308Z",
+  "crawledAt": "2026-12-21T20:13:09.280Z",
   "host": "aternos.org"
 }

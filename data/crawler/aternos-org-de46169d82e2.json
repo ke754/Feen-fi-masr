@@ -1,0 +1,26 @@
+{
+  "id": "crawl_d2043603306423ea",
+  "title": "https://aternos.org/log/",
+  "url": "https://aternos.org/log/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aternos.gmbh\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aternos.gmbh\".",
+  "image": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aternos-org-de46169d82e2.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "aternos",
+    "org",
+    "log"
+  ],
+  "crawledAt": "2026-12-21T20:13:09.306Z",
+  "host": "aternos.org"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "crawl_1754efce9193b049",
+  "title": "Check the server log",
+  "url": "https://support.aternos.org/en/1068-check-the-server-log",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-aternos-org-1754efce9193.json",
+  "source": "crawler",
+  "keywords": [
+    "check",
+    "the",
+    "server",
+    "log",
+    "support",
+    "aternos",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:13:09.280Z",
+  "host": "support.aternos.org"
+}
