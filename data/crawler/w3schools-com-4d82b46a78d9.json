@@ -1,0 +1,37 @@
+{
+  "id": "bing_39a5379149b0a2f9",
+  "title": "C++ Tutorial - W3Schools",
+  "url": "https://www.w3schools.com/cpp/",
+  "description": "Well organized and easy to understand Web building tutorials with lots of examples of how to use HTML, CSS, JavaScript, SQL, Python, PHP, Bootstrap, Java, XML and more.",
+  "snippet": "C++ is used to create computer programs, and is one of the most used languages in game development. C++ was developed as an extension of C, and both languages have almost the same syntax.",
+  "image": "https://www.w3schools.com/images/og/cpp/default.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.w3schools.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "w3schools-com-4d82b46a78d9.json",
+  "source": "bing",
+  "keywords": [
+    "tutorial",
+    "w3schools",
+    "is",
+    "used",
+    "to",
+    "create",
+    "computer",
+    "programs",
+    "and",
+    "one",
+    "of",
+    "the",
+    "most",
+    "languages",
+    "in"
+  ],
+  "crawledAt": "2026-12-21T00:47:25.634Z",
+  "host": "www.w3schools.com"
+}
