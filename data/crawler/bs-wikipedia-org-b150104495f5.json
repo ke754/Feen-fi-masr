@@ -1,0 +1,27 @@
+{
+  "id": "crawl_15e04b7ee928b37e",
+  "title": "Bosanski",
+  "url": "https://bs.wikipedia.org/wiki/Ljekari_bez_granica",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"be-tarask.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"be-tarask.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=bs.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bs.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "bs-wikipedia-org-b150104495f5.json",
+  "source": "crawler",
+  "keywords": [
+    "bosanski",
+    "bs",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.714Z",
+  "host": "bs.wikipedia.org"
+}

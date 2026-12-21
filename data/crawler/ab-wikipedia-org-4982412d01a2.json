@@ -1,0 +1,28 @@
+{
+  "id": "crawl_56e54b2a2be6e42b",
+  "title": "Ихадоу адаҟьа",
+  "url": "https://ab.wikipedia.org/wiki/%D0%98%D1%85%D0%B0%D0%B4%D0%BE%D1%83_%D0%B0%D0%B4%D0%B0%D2%9F%D1%8C%D0%B0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ab.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ab.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ab-wikipedia-org-4982412d01a2.json",
+  "source": "crawler",
+  "keywords": [
+    "ихадоу",
+    "адаҟьа",
+    "ab",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.813Z",
+  "host": "ab.wikipedia.org"
+}

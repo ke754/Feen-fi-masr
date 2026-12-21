@@ -2,9 +2,9 @@
   "id": "crawl_f1e9e6c3e0ba6636",
   "title": "Asturianu",
   "url": "https://ast.wikipedia.org/wiki/M%C3%A9dicos_Ensin_Fronteres",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/MSF_HQ.jpg/1280px-MSF_HQ.jpg?utm_source=ast.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T01:25:31.298Z",
+  "crawledAt": "2026-12-21T01:26:14.491Z",
   "host": "ast.wikipedia.org"
 }

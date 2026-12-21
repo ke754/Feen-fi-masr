@@ -1,0 +1,29 @@
+{
+  "id": "crawl_061173967d17b7fa",
+  "title": "Выпадковы артыкул",
+  "url": "https://be-tarask.wikipedia.org/wiki/%D0%A1%D0%BF%D1%8D%D1%86%D1%8B%D1%8F%D0%BB%D1%8C%D0%BD%D1%8B%D1%8F:%D0%92%D1%8B%D0%BF%D0%B0%D0%B4%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%BD%D0%BA%D0%B0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"be-tarask.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"be-tarask.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=be-tarask.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=be-tarask.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "be-tarask-wikipedia-org-c69fc0592a93.json",
+  "source": "crawler",
+  "keywords": [
+    "выпадковы",
+    "артыкул",
+    "be",
+    "tarask",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.713Z",
+  "host": "be-tarask.wikipedia.org"
+}

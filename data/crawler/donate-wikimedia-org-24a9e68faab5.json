@@ -1,0 +1,26 @@
+{
+  "id": "crawl_24a9e68faab5e665",
+  "title": "Donativos",
+  "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=ast.wikipedia.org&uselang=ast",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ast.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ast.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-24a9e68faab5.json",
+  "source": "crawler",
+  "keywords": [
+    "donativos",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.655Z",
+  "host": "donate.wikimedia.org"
+}

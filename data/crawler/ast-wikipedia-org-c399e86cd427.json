@@ -1,0 +1,27 @@
+{
+  "id": "crawl_8667f48d440766a6",
+  "title": "Portada",
+  "url": "https://ast.wikipedia.org/wiki/Portada",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ast.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ast.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ast-wikipedia-org-c399e86cd427.json",
+  "source": "crawler",
+  "keywords": [
+    "portada",
+    "ast",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.655Z",
+  "host": "ast.wikipedia.org"
+}

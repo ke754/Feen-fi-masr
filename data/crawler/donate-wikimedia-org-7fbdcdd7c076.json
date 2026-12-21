@@ -1,0 +1,26 @@
+{
+  "id": "crawl_7fbdcdd7c0766270",
+  "title": "Ахвяраваньні",
+  "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=be-tarask.wikipedia.org&uselang=be-tarask",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"be-tarask.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"be-tarask.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-7fbdcdd7c076.json",
+  "source": "crawler",
+  "keywords": [
+    "ахвяраваньні",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.714Z",
+  "host": "donate.wikimedia.org"
+}

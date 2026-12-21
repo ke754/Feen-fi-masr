@@ -1,0 +1,26 @@
+{
+  "id": "crawl_45f332124f7c2771",
+  "title": "ܥܘܕܪܢܐ",
+  "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.mediawiki.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.mediawiki.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mediawiki-org-abbccd570468.json",
+  "source": "crawler",
+  "keywords": [
+    "ܥܘܕܪܢܐ",
+    "www",
+    "mediawiki",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.490Z",
+  "host": "www.mediawiki.org"
+}

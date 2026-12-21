@@ -2,9 +2,9 @@
   "id": "crawl_f314d6204dfbfe69",
   "title": "Alemannisch",
   "url": "https://als.wikipedia.org/wiki/%C3%84rzte_ohne_Grenzen",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/als/thumb/3/3e/%C3%84rzte_ohne_Grenzen_Logo.png/1280px-%C3%84rzte_ohne_Grenzen_Logo.png?utm_source=als.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T01:25:31.298Z",
+  "crawledAt": "2026-12-21T01:26:14.490Z",
   "host": "als.wikipedia.org"
 }

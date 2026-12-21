@@ -1,0 +1,28 @@
+{
+  "id": "crawl_a5e37960fa08598e",
+  "title": "ܬܪܥܐ ܕܟܢܫܐ",
+  "url": "https://arc.wikipedia.org/wiki/%DC%98%DC%9D%DC%A9%DC%9D%DC%A6%DC%95%DC%9D%DC%90:%DC%AC%DC%AA%DC%A5%DC%90_%DC%95%DC%9F%DC%A2%DC%AB%DC%90",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arc.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=arc.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=arc.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "arc-wikipedia-org-7d869c8f8f8e.json",
+  "source": "crawler",
+  "keywords": [
+    "ܬܪܥܐ",
+    "ܕܟܢܫܐ",
+    "arc",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:26:14.490Z",
+  "host": "arc.wikipedia.org"
+}
