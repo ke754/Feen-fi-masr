@@ -1,0 +1,38 @@
+{
+  "id": "seed_google",
+  "title": "Google",
+  "url": "https://www.google.com",
+  "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+  "snippet": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-ac6bb669e40e.json",
+  "source": "google",
+  "keywords": [
+    "google",
+    "جوجل",
+    "بحث",
+    "محرك",
+    "search",
+    "the",
+    "world",
+    "information",
+    "including",
+    "webpages",
+    "images",
+    "videos",
+    "and",
+    "more",
+    "has"
+  ],
+  "crawledAt": "2026-12-21T00:37:50.330Z",
+  "host": "google.com"
+}
