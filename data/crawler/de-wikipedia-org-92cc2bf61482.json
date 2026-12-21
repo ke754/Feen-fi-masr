@@ -1,0 +1,27 @@
+{
+  "id": "crawl_82f3117a52e3ad74",
+  "title": "Deutsch",
+  "url": "https://de.wikipedia.org/wiki/Sex_(Begriffskl%C3%A4rung)",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.m.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.m.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=de.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=de.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "de-wikipedia-org-92cc2bf61482.json",
+  "source": "crawler",
+  "keywords": [
+    "deutsch",
+    "de",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:31:31.199Z",
+  "host": "de.wikipedia.org"
+}
