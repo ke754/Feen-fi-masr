@@ -1,0 +1,37 @@
+{
+  "id": "bing_4743608845115994",
+  "title": "Home | Windows Blog",
+  "url": "https://blogs.windows.com/",
+  "description": "Get to know Windows 11, the Windows that brings you closer to what you love. News and features for people who use and are interested in Windows, including announcements from Microsoft and its partners. Guidance to help developers create products and services based on the Windows platform.",
+  "snippet": "Get to know Windows 11, the Windows that brings you closer to what you love. News and features for people who use and are interested in Windows, including announcements from Microsoft and its partners. Guidance to help developers create products and services b",
+  "image": "https://www.google.com/s2/favicons?domain=blogs.windows.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=blogs.windows.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "blogs-windows-com-90eabb51b564.json",
+  "source": "bing",
+  "keywords": [
+    "home",
+    "windows",
+    "blog",
+    "get",
+    "to",
+    "know",
+    "11",
+    "the",
+    "that",
+    "brings",
+    "you",
+    "closer",
+    "what",
+    "love",
+    "news"
+  ],
+  "crawledAt": "2026-12-21T00:50:59.526Z",
+  "host": "blogs.windows.com"
+}
