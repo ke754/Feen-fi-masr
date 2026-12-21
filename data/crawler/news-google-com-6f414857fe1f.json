@@ -1,0 +1,34 @@
+{
+  "id": "gnews_d5f48fa5f3815e47",
+  "title": "المزيد من الأنباء عن جهاز Google الجديد للألعاب - IGN",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjV4YnhNbEtBNFNsZjdHYlBpXy05TDBhYkMzRmVla2FzdjNJMWpFVHRLS0wxMlJMSm92TGFvSWgzTTkyYjJhR2tkTmVGb0hUNGZCX0pPbGNac1FtdEtvS193LWV0VGhyRk5aaXFwTGtHRVZiMHZneVYyUFphanZ4REh3Zw?oc=5",
+  "description": "منشور عبر IGN — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر IGN — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-6f414857fe1f.json",
+  "source": "google",
+  "keywords": [
+    "المزيد",
+    "من",
+    "الأنباء",
+    "عن",
+    "جهاز",
+    "google",
+    "الجديد",
+    "للألعاب",
+    "ign",
+    "جوجل",
+    "كونسول"
+  ],
+  "crawledAt": "2026-12-21T00:37:51.611Z",
+  "host": "news.google.com"
+}
