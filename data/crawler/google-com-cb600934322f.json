@@ -1,0 +1,27 @@
+{
+  "id": "crawl_1657af6ff674a27a",
+  "title": "English",
+  "url": "https://www.google.com/setprefs?sig=0_25T_WqI2iWeMOvhzq_9quxCqJZw%3D&hl=en&source=homepage&sa=X&ved=2ahUKEwi-8ovbq-OYAxXEhf0HHZU3GOMQ2ZgBegQIARAE",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-cb600934322f.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "www",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:25:24.445Z",
+  "host": "www.google.com"
+}

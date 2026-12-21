@@ -1,0 +1,38 @@
+{
+  "id": "bing_86a10885060dd3ea",
+  "title": "Google Arabia - YouTube",
+  "url": "https://www.youtube.com/googlearabia",
+  "description": "Exam revision just got easier with Google Gemini. Create better-sounding music with Lyria 3.5 in Gemini! Your professional journey …",
+  "snippet": "Exam revision just got easier with Google Gemini. Create better-sounding music with Lyria 3.5 in Gemini! Your professional journey …",
+  "image": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-86a10885060d.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "arabia",
+    "youtube",
+    "exam",
+    "revision",
+    "just",
+    "got",
+    "easier",
+    "with",
+    "gemini",
+    "create",
+    "better",
+    "sounding",
+    "music",
+    "lyria"
+  ],
+  "crawledAt": "2026-12-21T01:25:14.322Z",
+  "host": "www.youtube.com"
+}

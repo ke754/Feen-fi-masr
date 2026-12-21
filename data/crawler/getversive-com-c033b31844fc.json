@@ -1,0 +1,29 @@
+{
+  "id": "crawl_fa8b6aa62c380199",
+  "title": "Complete our short survey",
+  "url": "https://www.getversive.com/s/cb9ae031-e20f-4a84-b984-f01787dd6cdf?origin=https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.nationalarchives.gov.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.nationalarchives.gov.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.getversive.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.getversive.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "getversive-com-c033b31844fc.json",
+  "source": "crawler",
+  "keywords": [
+    "complete",
+    "our",
+    "short",
+    "survey",
+    "www",
+    "getversive",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:25:24.919Z",
+  "host": "www.getversive.com"
+}

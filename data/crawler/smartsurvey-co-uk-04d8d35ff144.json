@@ -2,8 +2,8 @@
   "id": "crawl_04d8d35ff144b4e3",
   "title": "Please fill in this survey (opens in a new tab and requires JavaScript)",
   "url": "https://www.smartsurvey.co.uk/s/gov-uk-banner/?c=no-js",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\" (egypt tech startups).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\" (egypt tech startups).",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\".",
   "image": "https://www.google.com/s2/favicons?domain=www.smartsurvey.co.uk&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=www.smartsurvey.co.uk&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "co",
     "uk"
   ],
-  "crawledAt": "2026-12-21T01:23:52.473Z",
+  "crawledAt": "2026-12-21T01:25:24.931Z",
   "host": "www.smartsurvey.co.uk"
 }

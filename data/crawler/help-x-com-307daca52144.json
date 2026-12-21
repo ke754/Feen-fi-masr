@@ -1,0 +1,28 @@
+{
+  "id": "crawl_307daca52144a724",
+  "title": "Help Center Terms of Service",
+  "url": "https://help.x.com/using-x/x-supported-browsers",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"x.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"x.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=help.x.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=help.x.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "help-x-com-307daca52144.json",
+  "source": "crawler",
+  "keywords": [
+    "help",
+    "center",
+    "terms",
+    "of",
+    "service",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:25:25.006Z",
+  "host": "help.x.com"
+}

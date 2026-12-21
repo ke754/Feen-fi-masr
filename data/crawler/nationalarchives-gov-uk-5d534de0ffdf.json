@@ -1,0 +1,31 @@
+{
+  "id": "crawl_cb32a4064d1b7989",
+  "title": "Back to The National Archives",
+  "url": "https://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.nationalarchives.gov.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.nationalarchives.gov.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.nationalarchives.gov.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.nationalarchives.gov.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "nationalarchives-gov-uk-5d534de0ffdf.json",
+  "source": "crawler",
+  "keywords": [
+    "back",
+    "to",
+    "the",
+    "national",
+    "archives",
+    "www",
+    "nationalarchives",
+    "gov",
+    "uk"
+  ],
+  "crawledAt": "2026-12-21T01:25:24.919Z",
+  "host": "www.nationalarchives.gov.uk"
+}

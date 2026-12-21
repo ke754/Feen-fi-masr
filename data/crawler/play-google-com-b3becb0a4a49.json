@@ -1,0 +1,38 @@
+{
+  "id": "bing_b3becb0a4a494aa1",
+  "title": "متصفح Google Chrome - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=ar",
+  "description": "استخدِم متصفّح Chrome السريع والآمن من Google لإنجاز كل ما تريده على الويب. • محرك بحث Google: يتيح لك البحث بالكتابة، أو باستخدام صوتك بدون لمس الجهاز، لتلقّي إجابات سريعة …",
+  "snippet": "استخدِم متصفّح Chrome السريع والآمن من Google لإنجاز كل ما تريده على الويب. • محرك بحث Google: يتيح لك البحث بالكتابة، أو باستخدام صوتك بدون لمس الجهاز، لتلقّي إجابات سريعة …",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-b3becb0a4a49.json",
+  "source": "bing",
+  "keywords": [
+    "متصفح",
+    "google",
+    "chrome",
+    "التطبيقات",
+    "على",
+    "play",
+    "استخدم",
+    "السريع",
+    "والآمن",
+    "من",
+    "لإنجاز",
+    "كل",
+    "ما",
+    "تريده",
+    "الويب"
+  ],
+  "crawledAt": "2026-12-21T01:25:14.323Z",
+  "host": "play.google.com"
+}

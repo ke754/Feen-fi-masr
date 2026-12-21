@@ -1,0 +1,30 @@
+{
+  "id": "crawl_7e24e40c80d169dd",
+  "title": "Births, death, marriages and care",
+  "url": "https://www.gov.uk/browse/births-deaths-marriages",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gov.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.gov.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.gov.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gov-uk-7e24e40c80d1.json",
+  "source": "crawler",
+  "keywords": [
+    "births",
+    "death",
+    "marriages",
+    "and",
+    "care",
+    "www",
+    "gov",
+    "uk"
+  ],
+  "crawledAt": "2026-12-21T01:25:24.931Z",
+  "host": "www.gov.uk"
+}

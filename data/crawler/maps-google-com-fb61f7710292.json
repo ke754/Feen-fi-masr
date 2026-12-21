@@ -4,7 +4,7 @@
   "url": "https://maps.google.com/",
   "description": "بحث عن الأنشطة والمحلات التجارية المحلية وعرض الخرائط والحصول على اتجاهات القيادة في خرائط Google.",
   "snippet": "Find local businesses, view maps and get driving directions in Google Maps.",
-  "image": "https://maps.google.com/maps/api/staticmap?center=39.02679945%2C-77.844326&zoom=7&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=uRO_k_S0PTXm_wbFs3Gp9ahDsmI",
+  "image": "https://maps.google.com/maps/api/staticmap?center=51.4893323%2C-0.0881553&zoom=8&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=bUMmEohlsa685tSRh0-DIH-2Wxc",
   "favicon": "https://www.google.com/s2/favicons?domain=maps.google.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -33,6 +33,6 @@
     "ومراكز",
     "طبية"
   ],
-  "crawledAt": "2026-12-21T00:37:50.330Z",
+  "crawledAt": "2026-12-21T01:25:14.323Z",
   "host": "maps.google.com"
 }

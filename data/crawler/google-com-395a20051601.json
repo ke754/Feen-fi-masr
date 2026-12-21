@@ -1,0 +1,38 @@
+{
+  "id": "bing_d0db85434ad26c2c",
+  "title": "متصفّح الويب Google Chrome",
+  "url": "https://www.google.com/intl/ar/chrome/",
+  "description": "أصبح متصفّح Chrome أكثر بساطة وأمانًا وأسرع من ذي قبل بفضل ميزات Google الذكية.",
+  "snippet": "Chrome مصمّم ليضمن أداءً مميّزًا، مع ميزات مخصّصة لتحسين تجربة الاستخدام، مثل \"توفير البطارية\" و\"توفير الذاكرة\". يتضمّن Chrome أدوات تساعدك في إدارة علامات التبويب التي لا تريد …",
+  "image": "https://www.google.com/chrome/static/images/homepage/homepage-v2.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-395a20051601.json",
+  "source": "bing",
+  "keywords": [
+    "متصفح",
+    "الويب",
+    "google",
+    "chrome",
+    "مصمم",
+    "ليضمن",
+    "أداء",
+    "مميزا",
+    "مع",
+    "ميزات",
+    "مخصصة",
+    "لتحسين",
+    "تجربة",
+    "الاستخدام",
+    "مثل"
+  ],
+  "crawledAt": "2026-12-21T01:25:14.322Z",
+  "host": "www.google.com"
+}
