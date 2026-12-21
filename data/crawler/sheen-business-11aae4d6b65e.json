@@ -1,0 +1,25 @@
+{
+  "id": "crawl_11aae4d6b65ed6eb",
+  "title": "Sheen Marketing",
+  "url": "https://sheen.business/ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"futureintl-logistics.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"futureintl-logistics.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=sheen.business&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=sheen.business&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "sheen-business-11aae4d6b65e.json",
+  "source": "crawler",
+  "keywords": [
+    "sheen",
+    "marketing",
+    "business"
+  ],
+  "crawledAt": "2026-12-21T16:48:31.324Z",
+  "host": "sheen.business"
+}
