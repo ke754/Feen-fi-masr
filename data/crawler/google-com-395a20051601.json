@@ -3,7 +3,7 @@
   "title": "متصفّح الويب Google Chrome",
   "url": "https://www.google.com/intl/ar/chrome/",
   "description": "أصبح متصفّح Chrome أكثر بساطة وأمانًا وأسرع من ذي قبل بفضل ميزات Google الذكية.",
-  "snippet": "يتضمّن Chrome خدمة \"مدير كلمات المرور في Google\" التي تسهّل عليك حفظ كلمات المرور وإدارتها وحمايتها على الإنترنت.",
+  "snippet": "Chrome مصمّم ليضمن أداءً مميّزًا، مع ميزات مخصّصة لتحسين تجربة الاستخدام، مثل \"توفير البطارية\" و\"توفير الذاكرة\". يتضمّن Chrome أدوات تساعدك في إدارة علامات التبويب التي لا تريد إغلاقها حاليًا. أضِف...",
   "image": "https://www.google.com/chrome/static/images/homepage/homepage-v2.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "الاستخدام",
     "مثل"
   ],
-  "crawledAt": "2026-12-21T01:45:23.754Z",
+  "crawledAt": "2026-12-21T19:29:07.724Z",
   "host": "www.google.com"
 }
