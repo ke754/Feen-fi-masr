@@ -1,0 +1,25 @@
+{
+  "id": "crawl_386c9efc0d386031",
+  "title": "للاستشارات",
+  "url": "https://elraif.com/contact.php",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elraif.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elraif.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=elraif.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=elraif.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "elraif-com-386c9efc0d38.json",
+  "source": "crawler",
+  "keywords": [
+    "للاستشارات",
+    "elraif",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:27:13.304Z",
+  "host": "elraif.com"
+}

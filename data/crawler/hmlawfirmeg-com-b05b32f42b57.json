@@ -1,0 +1,26 @@
+{
+  "id": "crawl_b05b32f42b57af03",
+  "title": "English",
+  "url": "https://www.hmlawfirmeg.com/index.php?lang=en",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hmlawfirmeg.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hmlawfirmeg.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.hmlawfirmeg.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.hmlawfirmeg.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "hmlawfirmeg-com-b05b32f42b57.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "www",
+    "hmlawfirmeg",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:27:13.436Z",
+  "host": "www.hmlawfirmeg.com"
+}

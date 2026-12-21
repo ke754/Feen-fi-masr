@@ -1,0 +1,37 @@
+{
+  "id": "google_9abebefc3e6f6062",
+  "title": "دورات ودروس تعليمية مجانية في أساسيات البرمجة",
+  "url": "https://www.udemy.com/ar/topic/programming-fundamentals/free/",
+  "description": "Learn the fundamentals of programming from a top-rated Udemy instructor. Whether you're interested in learning programming languages like C, PHP, HTML, and C#, or concepts like Object Oriented Programming, Udemy has a course to help you become a master coder.",
+  "snippet": "Learn the fundamentals of programming from a top-rated Udemy instructor. Whether you're interested in learning programming languages like C, PHP, HTML, and C#, or concepts like Object Oriented Programming, Udemy has a course to help you become a master coder.",
+  "image": "https://www.google.com/s2/favicons?domain=www.udemy.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.udemy.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "udemy-com-aeb78fe7e260.json",
+  "source": "google",
+  "keywords": [
+    "دورات",
+    "ودروس",
+    "تعليمية",
+    "مجانية",
+    "في",
+    "أساسيات",
+    "البرمجة",
+    "learn",
+    "the",
+    "fundamentals",
+    "of",
+    "programming",
+    "from",
+    "top",
+    "rated"
+  ],
+  "crawledAt": "2026-12-21T14:27:05.278Z",
+  "host": "www.udemy.com"
+}
