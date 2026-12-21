@@ -1,0 +1,28 @@
+{
+  "id": "crawl_e781e22faf45effb",
+  "title": "شراء Microsoft 365",
+  "url": "https://go.microsoft.com/fwlink/?linkid=849747",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=go.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=go.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "go-microsoft-com-e781e22faf45.json",
+  "source": "crawler",
+  "keywords": [
+    "شراء",
+    "microsoft",
+    "365",
+    "go",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.408Z",
+  "host": "go.microsoft.com"
+}

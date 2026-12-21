@@ -1,0 +1,26 @@
+{
+  "id": "crawl_41842cdb721ec200",
+  "title": "الدعم",
+  "url": "https://www.asus.com/me-ar/support/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asus.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asus.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.asus.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.asus.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "asus-com-adc97f26aed7.json",
+  "source": "crawler",
+  "keywords": [
+    "الدعم",
+    "www",
+    "asus",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:55.240Z",
+  "host": "www.asus.com"
+}

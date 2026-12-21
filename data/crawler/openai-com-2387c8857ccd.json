@@ -4,7 +4,7 @@
   "url": "https://openai.com/",
   "description": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
   "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
-  "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png?w=1600&h=900&fit=fill",
   "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "system",
     "that"
   ],
-  "crawledAt": "2026-12-21T17:03:28.289Z",
+  "crawledAt": "2026-12-21T20:22:50.097Z",
   "host": "openai.com"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_e6f61cb34689bee3",
+  "title": "بيان الخصوصية.",
+  "url": "https://privacy.microsoft.com/ar-SA/privacystatement",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=privacy.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=privacy.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "privacy-microsoft-com-c59f1413756a.json",
+  "source": "crawler",
+  "keywords": [
+    "بيان",
+    "الخصوصية",
+    "privacy",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.408Z",
+  "host": "privacy.microsoft.com"
+}

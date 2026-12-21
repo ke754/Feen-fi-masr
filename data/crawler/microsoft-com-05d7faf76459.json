@@ -1,0 +1,30 @@
+{
+  "id": "crawl_85110878292111a9",
+  "title": "الإبلاغ عن دعم احتيالي",
+  "url": "https://www.microsoft.com/reportascam/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-05d7faf76459.json",
+  "source": "crawler",
+  "keywords": [
+    "الإبلاغ",
+    "عن",
+    "دعم",
+    "احتيالي",
+    "www",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.408Z",
+  "host": "www.microsoft.com"
+}

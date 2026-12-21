@@ -2,8 +2,8 @@
   "id": "crawl_343e2b869ec1d825",
   "title": "Microsoft 365",
   "url": "https://www.microsoft.com/microsoft-365",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"microsoftedge.microsoft.com\" (معهد محمد صديق المنشاوي vercel).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"microsoftedge.microsoft.com\" (معهد محمد صديق المنشاوي vercel).",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
   "image": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
   "isSafe": true,
@@ -27,6 +27,6 @@
     "المنشاوي",
     "vercel"
   ],
-  "crawledAt": "2026-12-21T00:52:29.437Z",
+  "crawledAt": "2026-12-21T20:22:53.408Z",
   "host": "www.microsoft.com"
 }

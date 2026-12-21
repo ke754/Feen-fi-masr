@@ -1,0 +1,27 @@
+{
+  "id": "crawl_7acb2f3a8f57d2b3",
+  "title": "Outlook",
+  "url": "https://support.microsoft.com/ar-sa/outlook/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-microsoft-com-1448b3b20bf1.json",
+  "source": "crawler",
+  "keywords": [
+    "outlook",
+    "support",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.138Z",
+  "host": "support.microsoft.com"
+}

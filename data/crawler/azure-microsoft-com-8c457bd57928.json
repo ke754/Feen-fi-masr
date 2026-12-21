@@ -1,0 +1,26 @@
+{
+  "id": "crawl_b18d1612510d788e",
+  "title": "Azure",
+  "url": "https://azure.microsoft.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "azure-microsoft-com-8c457bd57928.json",
+  "source": "crawler",
+  "keywords": [
+    "azure",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.187Z",
+  "host": "azure.microsoft.com"
+}

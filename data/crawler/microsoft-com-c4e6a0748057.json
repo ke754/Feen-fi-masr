@@ -1,0 +1,28 @@
+{
+  "id": "crawl_c4e6a0748057e5f4",
+  "title": "استكشف منتجات Microsoft",
+  "url": "https://www.microsoft.com/ar-sa/microsoft-products-and-apps",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-c4e6a0748057.json",
+  "source": "crawler",
+  "keywords": [
+    "استكشف",
+    "منتجات",
+    "microsoft",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.408Z",
+  "host": "www.microsoft.com"
+}

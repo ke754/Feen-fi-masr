@@ -1,0 +1,28 @@
+{
+  "id": "crawl_0021ce864e09ee12",
+  "title": "مجتمع Microsoft Tech",
+  "url": "https://techcommunity.microsoft.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "techcommunity-microsoft-com-fc118d180f61.json",
+  "source": "crawler",
+  "keywords": [
+    "مجتمع",
+    "microsoft",
+    "tech",
+    "techcommunity",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.188Z",
+  "host": "techcommunity.microsoft.com"
+}

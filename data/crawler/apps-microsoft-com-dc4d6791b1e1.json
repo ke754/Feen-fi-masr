@@ -1,0 +1,28 @@
+{
+  "id": "crawl_dc4d6791b1e11e41",
+  "title": "تطبيقات Windows",
+  "url": "https://apps.microsoft.com/home",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=apps.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=apps.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "apps-microsoft-com-dc4d6791b1e1.json",
+  "source": "crawler",
+  "keywords": [
+    "تطبيقات",
+    "windows",
+    "apps",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.155Z",
+  "host": "apps.microsoft.com"
+}

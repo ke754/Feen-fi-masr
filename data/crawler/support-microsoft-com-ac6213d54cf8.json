@@ -1,0 +1,27 @@
+{
+  "id": "crawl_abbe9fba700c06f2",
+  "title": "Microsoft 365",
+  "url": "https://support.microsoft.com/ar-sa/microsoft-365/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-microsoft-com-ac6213d54cf8.json",
+  "source": "crawler",
+  "keywords": [
+    "microsoft",
+    "365",
+    "support",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.138Z",
+  "host": "support.microsoft.com"
+}

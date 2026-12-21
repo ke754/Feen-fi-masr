@@ -1,0 +1,31 @@
+{
+  "id": "crawl_5c1b2f99bf4d2357",
+  "title": "انتقال من Skype إلى Teams",
+  "url": "https://support.microsoft.com/ar-sa/office/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D9%86-skype-%D8%A5%D9%84%D9%89-microsoft-teams-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A-3c0caa26-d9db-4179-bcb3-930ae2c87570?icid=DSM_All_Skype",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.microsoft.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-microsoft-com-fbbf4aa5a2cd.json",
+  "source": "crawler",
+  "keywords": [
+    "انتقال",
+    "من",
+    "skype",
+    "إلى",
+    "teams",
+    "support",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:53.155Z",
+  "host": "support.microsoft.com"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "crawl_0283000ebac81f4d",
+  "title": "موقع دعم Windows",
+  "url": "https://support.microsoft.com/en-US/windows?ui=zh-TW&rs=zh-TW&ad=TW",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asus.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.asus.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-microsoft-com-36a4601f77f7.json",
+  "source": "crawler",
+  "keywords": [
+    "موقع",
+    "دعم",
+    "windows",
+    "support",
+    "microsoft",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T20:22:55.240Z",
+  "host": "support.microsoft.com"
+}

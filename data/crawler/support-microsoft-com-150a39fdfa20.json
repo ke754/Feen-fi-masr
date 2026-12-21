@@ -1,0 +1,38 @@
+{
+  "id": "bing_b3d5eed93b4eb647",
+  "title": "المساعدة والتعلّم لـ Windows | Microsoft Support",
+  "url": "https://support.microsoft.com/ar-sa/windows/",
+  "description": "ابحث عن مقالات التعليمات والمقالات الإرشادية لأنظمة تشغيل Windows. احصل على الدعم لنظام التشغيل Windows وتعرف على المزيد حول التثبيت والتحديثات والخصوصية والأمان والمزيد.",
+  "snippet": "احصل على الدعم لنظام التشغيل Windows وتعرف على المزيد حول التثبيت والتحديثات والخصوصية والأمان والمزيد.",
+  "image": "https://support.microsoft.com/apple-touch-icon.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-microsoft-com-150a39fdfa20.json",
+  "source": "bing",
+  "keywords": [
+    "المساعدة",
+    "والتعلم",
+    "لـ",
+    "windows",
+    "microsoft",
+    "support",
+    "احصل",
+    "على",
+    "الدعم",
+    "لنظام",
+    "التشغيل",
+    "وتعرف",
+    "المزيد",
+    "حول",
+    "التثبيت"
+  ],
+  "crawledAt": "2026-12-21T20:22:50.078Z",
+  "host": "support.microsoft.com"
+}
