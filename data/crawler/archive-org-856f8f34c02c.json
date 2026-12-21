@@ -1,0 +1,34 @@
+{
+  "id": "archive_ExtrasensoryPerceptionResearchFinding",
+  "title": "🏛️ [أرشيف الإنترنت] Notes on the Paranormal",
+  "url": "https://archive.org/details/ExtrasensoryPerceptionResearchFinding",
+  "description": "here I supply information related to the paranormal.",
+  "snippet": "here I supply information related to the paranormal.",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-856f8f34c02c.json",
+  "source": "archive",
+  "keywords": [
+    "notes",
+    "on",
+    "the",
+    "paranormal",
+    "here",
+    "supply",
+    "information",
+    "related",
+    "to",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:20:25.857Z",
+  "host": "archive.org"
+}

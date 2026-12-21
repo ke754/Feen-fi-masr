@@ -1,0 +1,28 @@
+{
+  "id": "crawl_e9669bbd7f6c6750",
+  "title": "Terms of Use",
+  "url": "https://www.picturehouses.com/terms&conditions",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificialuk.film\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificialuk.film\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.picturehouses.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.picturehouses.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "picturehouses-com-e9669bbd7f6c.json",
+  "source": "crawler",
+  "keywords": [
+    "terms",
+    "of",
+    "use",
+    "www",
+    "picturehouses",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:20:26.754Z",
+  "host": "www.picturehouses.com"
+}

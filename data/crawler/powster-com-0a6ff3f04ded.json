@@ -1,0 +1,28 @@
+{
+  "id": "crawl_541243b31d36be8f",
+  "title": "MOVIE PLATFORM © 2026 POWSTER",
+  "url": "https://www.powster.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificialuk.film\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificialuk.film\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.powster.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.powster.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "powster-com-0a6ff3f04ded.json",
+  "source": "crawler",
+  "keywords": [
+    "movie",
+    "platform",
+    "2026",
+    "powster",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:20:26.753Z",
+  "host": "www.powster.com"
+}

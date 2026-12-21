@@ -1,0 +1,30 @@
+{
+  "id": "archive_OS2_Arsenal_v1.0_Disc_2_Arsenal_Computer",
+  "title": "🏛️ [أرشيف الإنترنت] OS2 Arsenal v1.0 (Disc 2)(Arsenal Computer)",
+  "url": "https://archive.org/details/OS2_Arsenal_v1.0_Disc_2_Arsenal_Computer",
+  "description": "OS2 Arsenal v1.0 (Disc 2)(Arsenal Computer)",
+  "snippet": "OS2 Arsenal v1.0 (Disc 2)(Arsenal Computer)",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-c370487767e7.json",
+  "source": "archive",
+  "keywords": [
+    "os2",
+    "arsenal",
+    "v1",
+    "disc",
+    "computer",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:20:25.818Z",
+  "host": "archive.org"
+}

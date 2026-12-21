@@ -1,0 +1,28 @@
+{
+  "id": "archive_025b_Word_Analogy",
+  "title": "🏛️ [أرشيف الإنترنت] 025b Word Analogy",
+  "url": "https://archive.org/details/025b_Word_Analogy",
+  "description": "025b Word Analogy",
+  "snippet": "025b Word Analogy",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-6f7486097a0e.json",
+  "source": "archive",
+  "keywords": [
+    "025b",
+    "word",
+    "analogy",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:20:25.833Z",
+  "host": "archive.org"
+}

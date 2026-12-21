@@ -1,0 +1,25 @@
+{
+  "id": "crawl_4e1dda60f3dddeb5",
+  "title": "Trailer Trailer",
+  "url": "https://artificialuk.film/videos/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificialuk.film\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificialuk.film\".",
+  "image": "https://www.google.com/s2/favicons?domain=artificialuk.film&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=artificialuk.film&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "artificialuk-film-69dafaf07ffa.json",
+  "source": "crawler",
+  "keywords": [
+    "trailer",
+    "artificialuk",
+    "film"
+  ],
+  "crawledAt": "2026-12-21T02:20:26.753Z",
+  "host": "artificialuk.film"
+}

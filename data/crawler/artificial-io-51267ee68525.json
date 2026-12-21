@@ -1,0 +1,25 @@
+{
+  "id": "crawl_51267ee68525bba9",
+  "title": "Articles",
+  "url": "https://artificial.io/resources",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificial.io\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificial.io\".",
+  "image": "https://www.google.com/s2/favicons?domain=artificial.io&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=artificial.io&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "artificial-io-51267ee68525.json",
+  "source": "crawler",
+  "keywords": [
+    "articles",
+    "artificial",
+    "io"
+  ],
+  "crawledAt": "2026-12-21T02:20:26.758Z",
+  "host": "artificial.io"
+}

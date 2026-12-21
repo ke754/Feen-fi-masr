@@ -1,0 +1,38 @@
+{
+  "id": "archive_sharware",
+  "title": "🏛️ [أرشيف الإنترنت] chestnut-multimedia",
+  "url": "https://archive.org/details/sharware",
+  "description": "This is some stuff from the 1990s. I'm not supposed to share it. On BBS, or use it to make money. But libraries for free are licensed/ok. GOOD THING! Or else I couldn't post this here, the repercussions would be far more",
+  "snippet": "This is some stuff from the 1990s. I'm not supposed to share it. On BBS, or use it to make money. But libraries for free are licensed/ok. GOOD THING! Or else I couldn't post this here, the repercussions would be far more",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-546b3836f766.json",
+  "source": "archive",
+  "keywords": [
+    "chestnut",
+    "multimedia",
+    "this",
+    "is",
+    "some",
+    "stuff",
+    "from",
+    "the",
+    "1990s",
+    "not",
+    "supposed",
+    "to",
+    "share",
+    "it",
+    "on"
+  ],
+  "crawledAt": "2026-12-21T02:20:25.815Z",
+  "host": "archive.org"
+}

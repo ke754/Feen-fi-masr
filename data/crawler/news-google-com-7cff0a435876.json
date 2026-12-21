@@ -1,0 +1,32 @@
+{
+  "id": "gnews_7de988d2f8ecc823",
+  "title": "ما المقصود بحوسبة الذكاء الاصطناعي؟ - IBM",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iVjJCbGhxc2J4c2ROUjZqVlVSX0J6WVJNSkUwRmx1bWpuTHVGc0tndVJPbXlQQzlCNm4xQ2k2SmdQbXR3eXRWa0JUMWtabFJ1U1lBZ0EtZmpoSDl3TlBIcA?oc=5",
+  "description": "منشور عبر IBM — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر IBM — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-7cff0a435876.json",
+  "source": "google",
+  "keywords": [
+    "ما",
+    "المقصود",
+    "بحوسبة",
+    "الذكاء",
+    "الاصطناعي",
+    "ibm",
+    "news",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T02:20:24.572Z",
+  "host": "news.google.com"
+}

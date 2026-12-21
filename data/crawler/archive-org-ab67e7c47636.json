@@ -1,0 +1,38 @@
+{
+  "id": "archive_sotn2024",
+  "title": "🏛️ [أرشيف الإنترنت] State of the Net 2024",
+  "url": "https://archive.org/details/sotn2024",
+  "description": "On Monday February 12 2024 , from 9am-5:15pm EST (14:00-22:15 UTC), the Internet Education Foundation presents the 2024 State of the Internet (SOTN) conference in Washington DC. The livestream is provided via a partnersh",
+  "snippet": "On Monday February 12 2024 , from 9am-5:15pm EST (14:00-22:15 UTC), the Internet Education Foundation presents the 2024 State of the Internet (SOTN) conference in Washington DC. The livestream is provided via a partnersh",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-ab67e7c47636.json",
+  "source": "archive",
+  "keywords": [
+    "state",
+    "of",
+    "the",
+    "net",
+    "2024",
+    "on",
+    "monday",
+    "february",
+    "12",
+    "from",
+    "9am",
+    "15pm",
+    "est",
+    "14",
+    "00"
+  ],
+  "crawledAt": "2026-12-21T02:20:25.833Z",
+  "host": "archive.org"
+}

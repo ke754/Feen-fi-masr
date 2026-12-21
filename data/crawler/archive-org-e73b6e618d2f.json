@@ -1,0 +1,38 @@
+{
+  "id": "archive_palworld-setup-v0.1.5.1",
+  "title": "🏛️ [أرشيف الإنترنت] Palworld Setup v0.1.5.1",
+  "url": "https://archive.org/details/palworld-setup-v0.1.5.1",
+  "description": "Palworld is an action-adventure computer game with survival simulation elements, developed and published by Pocket Pair, Japan. The game is set in an open world populated by beast-like creatures known as \"Pals\". TRANSLAT",
+  "snippet": "Palworld is an action-adventure computer game with survival simulation elements, developed and published by Pocket Pair, Japan. The game is set in an open world populated by beast-like creatures known as \"Pals\". TRANSLAT",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-e73b6e618d2f.json",
+  "source": "archive",
+  "keywords": [
+    "palworld",
+    "setup",
+    "v0",
+    "is",
+    "an",
+    "action",
+    "adventure",
+    "computer",
+    "game",
+    "with",
+    "survival",
+    "simulation",
+    "elements",
+    "developed",
+    "and"
+  ],
+  "crawledAt": "2026-12-21T02:20:25.823Z",
+  "host": "archive.org"
+}

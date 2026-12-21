@@ -1,0 +1,37 @@
+{
+  "id": "bing_93fdf09d3a3f40e6",
+  "title": "Artificial (2026) - IMDb",
+  "url": "https://www.imdb.com/title/tt37171180/",
+  "description": "Read all When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.",
+  "snippet": "Read all When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.",
+  "image": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "imdb-com-b758f3f49fa4.json",
+  "source": "bing",
+  "keywords": [
+    "artificial",
+    "2026",
+    "imdb",
+    "read",
+    "all",
+    "when",
+    "scientists",
+    "make",
+    "an",
+    "ai",
+    "breakthrough",
+    "prominent",
+    "figures",
+    "in",
+    "silicon"
+  ],
+  "crawledAt": "2026-12-21T02:20:23.759Z",
+  "host": "www.imdb.com"
+}
