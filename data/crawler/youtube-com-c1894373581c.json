@@ -2,7 +2,7 @@
   "id": "google_a2a612c1205eb8e4",
   "title": "YouTube",
   "url": "https://www.youtube.com/?gl=GB&hl=en-GB",
-  "description": "يمكنك الاستمتاع بالفيديوهات والموسيقى التي تحبها وتحميل المحتوى الأصلي ومشاركته بكامله مع أصدقائك وأفراد عائلتك والعالم أجمع على YouTube.",
+  "description": "Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
   "snippet": "Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
   "image": "https://www.youtube.com/img/desktop/yt_1200.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
@@ -33,6 +33,6 @@
     "all",
     "with"
   ],
-  "crawledAt": "2026-12-21T02:35:23.731Z",
+  "crawledAt": "2026-12-21T19:38:02.277Z",
   "host": "www.youtube.com"
 }

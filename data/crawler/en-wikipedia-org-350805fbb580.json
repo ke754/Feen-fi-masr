@@ -2,8 +2,8 @@
   "id": "google_f977c7731531d8a9",
   "title": "YouTube - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/YouTube",
-  "description": "On November 13, 2006, YouTube was purchased by Google for 1.65 billion USD (equivalent to $ 2.44 billion in 2025). Google expanded YouTube's business model from generating revenue through advertisements alone to paid offerings such as movies and exclusive programming explicitly produced for YouTube.",
-  "snippet": "On November 13, 2006, YouTube was purchased by Google for 1.65 billion USD (equivalent to $ 2.44 billion in 2025). Google expanded YouTube's business model from generating revenue through advertisements alone to paid offerings such as movies and exclusive prog",
+  "description": "On November 13, 2006, YouTube was purchased by Google for 1.65 billion USD (equivalent to $ 2.44 billion in 2025). Google …",
+  "snippet": "On November 13, 2006, YouTube was purchased by Google for 1.65 billion USD (equivalent to $ 2.44 billion in 2025). Google …",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png/1280px-Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "three",
     "were"
   ],
-  "crawledAt": "2026-12-21T02:35:23.731Z",
+  "crawledAt": "2026-12-21T19:38:02.279Z",
   "host": "en.wikipedia.org"
 }

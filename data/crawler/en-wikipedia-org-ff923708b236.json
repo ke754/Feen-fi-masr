@@ -2,8 +2,8 @@
   "id": "bing_1ea08051bf58f755",
   "title": "YouTube (YouTube channel) - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/YouTube_(YouTube_channel)",
-  "description": "YouTube, formerly named YouTube Spotlight, [1] is the official YouTube channel for the American video-sharing platform of the same name, spotlighting videos and events on the platform.",
-  "snippet": "YouTube, formerly named YouTube Spotlight, [1] is the official YouTube channel for the American video-sharing platform of the same name, spotlighting videos and events on the platform.",
+  "description": "YouTube, formerly named YouTube Spotlight, [1] is the official YouTube channel for the American video-sharing platform of the same …",
+  "snippet": "YouTube, formerly named YouTube Spotlight, [1] is the official YouTube channel for the American video-sharing platform of the same …",
   "image": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "platform",
     "of"
   ],
-  "crawledAt": "2026-12-21T01:25:24.498Z",
+  "crawledAt": "2026-12-21T19:38:02.279Z",
   "host": "en.wikipedia.org"
 }
