@@ -4,7 +4,7 @@
   "url": "https://tv.youtube.com/start",
   "description": "Enter the code displayed on your device Enter code",
   "snippet": "Enter the code displayed on your device Enter code",
-  "image": "https://www.google.com/s2/favicons?domain=tv.youtube.com&sz=128",
+  "image": "https://www.google.com/favicon.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=tv.youtube.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "device",
     "com"
   ],
-  "crawledAt": "2026-12-21T01:25:24.498Z",
+  "crawledAt": "2026-12-21T02:35:23.731Z",
   "host": "tv.youtube.com"
 }
