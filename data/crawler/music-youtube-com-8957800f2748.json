@@ -2,8 +2,8 @@
   "id": "bing_8d73f23c4c1a89f2",
   "title": "YouTube Music",
   "url": "https://music.youtube.com/",
-  "description": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can’t get...",
-  "snippet": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can’t get...",
+  "description": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can't get anywhere else.",
+  "snippet": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can't get anywhere else.",
   "image": "https://music.youtube.com/favicon.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=music.youtube.com&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "plus",
     "albums"
   ],
-  "crawledAt": "2026-12-21T16:33:49.973Z",
+  "crawledAt": "2026-12-21T19:16:18.912Z",
   "host": "music.youtube.com"
 }

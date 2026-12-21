@@ -1,0 +1,35 @@
+{
+  "id": "google_83879b6cad72fa91",
+  "title": "YouTube",
+  "url": "https://studio.youtube.com/",
+  "description": "Share your videos with friends, family, and the world.",
+  "snippet": "Share your videos with friends, family, and the world.",
+  "image": "https://www.google.com/s2/favicons?domain=studio.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=studio.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "studio-youtube-com-d88086247180.json",
+  "source": "google",
+  "keywords": [
+    "youtube",
+    "share",
+    "your",
+    "videos",
+    "with",
+    "friends",
+    "family",
+    "and",
+    "the",
+    "world",
+    "studio",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:16:18.912Z",
+  "host": "studio.youtube.com"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "google_a846bb8eb59a27e9",
+  "title": "Movies & TV - YouTube",
+  "url": "https://shows.youtube.com/",
+  "description": "Dr. Seuss' How the Grinch Stole Christmas Action & adventure • 2000",
+  "snippet": "Dr. Seuss' How the Grinch Stole Christmas Action & adventure • 2000",
+  "image": "https://www.google.com/s2/favicons?domain=shows.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=shows.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "shows-youtube-com-aec91f22e84f.json",
+  "source": "google",
+  "keywords": [
+    "movies",
+    "tv",
+    "youtube",
+    "dr",
+    "seuss",
+    "how",
+    "the",
+    "grinch",
+    "stole",
+    "christmas",
+    "action",
+    "adventure",
+    "2000",
+    "shows",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:16:18.912Z",
+  "host": "shows.youtube.com"
+}

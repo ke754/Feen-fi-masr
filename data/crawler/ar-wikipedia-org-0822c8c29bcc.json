@@ -1,0 +1,27 @@
+{
+  "id": "bing_wiki_d4d2bc8f2d516fdd",
+  "title": "يوتيوب في آر — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8_%D9%81%D9%8A_%D8%A2%D8%B1",
+  "description": "مقالة ومعلومات موثوقة حول يوتيوب في آر.",
+  "snippet": "مقالة ومعلومات موثوقة حول يوتيوب في آر.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-0822c8c29bcc.json",
+  "source": "bing",
+  "keywords": [
+    "يوتيوب",
+    "في",
+    "آر",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:16:18.747Z",
+  "host": "ar.wikipedia.org"
+}

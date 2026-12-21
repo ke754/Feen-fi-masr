@@ -2,9 +2,9 @@
   "id": "google_0742fb430e215410",
   "title": "YouTube",
   "url": "https://www.youtube.com/feed",
-  "description": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy & SafetyHow YouTube worksTest new featuresNFL Sunday Ticket © 2026 Google LLC",
-  "snippet": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy & SafetyHow YouTube worksTest new featuresNFL Sunday Ticket © 2026 Google LLC",
-  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "description": "TermsPrivacyMoreAboutPressCopyrightContact usCreatorsAdvertiseDevelopersPolicy & SafetyHow YouTube worksTest new featuresNFL Sunday Ticket",
+  "snippet": "TermsPrivacyMoreAboutPressCopyrightContact usCreatorsAdvertiseDevelopersPolicy & SafetyHow YouTube worksTest new featuresNFL Sunday Ticket",
+  "image": "https://www.youtube.com/s/desktop/3692d572/img/favicon.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -28,8 +28,11 @@
     "ticket",
     "2026",
     "google",
-    "llc"
+    "llc",
+    "termsprivacymoreaboutpresscopyrightcontact",
+    "uscreatorsadvertisedeveloperspolicy",
+    "www"
   ],
-  "crawledAt": "2026-12-21T01:21:54.349Z",
+  "crawledAt": "2026-12-21T19:16:18.912Z",
   "host": "www.youtube.com"
 }

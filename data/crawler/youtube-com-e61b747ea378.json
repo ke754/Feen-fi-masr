@@ -1,0 +1,38 @@
+{
+  "id": "google_e61b747ea3784bfc",
+  "title": "Google - YouTube",
+  "url": "https://www.youtube.com/google",
+  "description": "Explore Google's official YouTube channel for videos on organizing and making the world's information accessible and useful.",
+  "snippet": "Explore Google's official YouTube channel for videos on organizing and making the world's information accessible and useful.",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-e61b747ea378.json",
+  "source": "google",
+  "keywords": [
+    "google",
+    "youtube",
+    "explore",
+    "official",
+    "channel",
+    "for",
+    "videos",
+    "on",
+    "organizing",
+    "and",
+    "making",
+    "the",
+    "world",
+    "information",
+    "accessible"
+  ],
+  "crawledAt": "2026-12-21T19:16:18.912Z",
+  "host": "www.youtube.com"
+}
