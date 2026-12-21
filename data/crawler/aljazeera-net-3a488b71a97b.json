@@ -1,0 +1,37 @@
+{
+  "id": "bing_b782ee3bbd7100a0",
+  "title": "أخبار العالم - الجزيرة نت",
+  "url": "https://www.aljazeera.net/news/",
+  "description": "ابقَ على اطلاعٍ مع أحدث التحديثات حول أخبار من قبل الجزيرة. استكشف المقالات العميقة والتحليلات وأخبار اللحظة، برعاية فريقنا المكرس من الصحفيين.",
+  "snippet": "ابقَ على اطلاعٍ مع أحدث التحديثات حول أخبار من قبل الجزيرة. استكشف المقالات العميقة والتحليلات وأخبار اللحظة، برعاية فريقنا المكرس من الصحفيين.",
+  "image": "https://www.aljazeera.net/images/aljazeera-arabic-social-preview-v2.jpg",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.aljazeera.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aljazeera-net-3a488b71a97b.json",
+  "source": "bing",
+  "keywords": [
+    "أخبار",
+    "العالم",
+    "الجزيرة",
+    "نت",
+    "ابق",
+    "على",
+    "اطلاع",
+    "مع",
+    "أحدث",
+    "التحديثات",
+    "حول",
+    "من",
+    "قبل",
+    "استكشف",
+    "المقالات"
+  ],
+  "crawledAt": "2026-12-21T01:50:23.767Z",
+  "host": "www.aljazeera.net"
+}
