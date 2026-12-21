@@ -2,8 +2,8 @@
   "id": "crawl_af02b53e4472a961",
   "title": "Afrikaans",
   "url": "https://af.wikipedia.org/wiki/Antieke_Egipte",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T17:03:33.514Z",
+  "crawledAt": "2026-12-21T20:28:12.855Z",
   "host": "af.wikipedia.org"
 }

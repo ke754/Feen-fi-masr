@@ -1,0 +1,27 @@
+{
+  "id": "crawl_dbf9a077ab4ce2e9",
+  "title": "AI Assistant",
+  "url": "https://dictionary.cambridge.org/assistant",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dictionary-cambridge-org-dbf9a077ab4c.json",
+  "source": "crawler",
+  "keywords": [
+    "ai",
+    "assistant",
+    "dictionary",
+    "cambridge",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:28:12.699Z",
+  "host": "dictionary.cambridge.org"
+}

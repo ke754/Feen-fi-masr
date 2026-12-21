@@ -4,7 +4,7 @@
   "url": "https://artificial.io/contact",
   "description": "Book a demo, ask a question or get in touch with our team. We work with brokers, insurers and coverholders across the specialty (re)insurance market.",
   "snippet": "Book a demo, ask a question or get in touch with our team. We work with brokers, insurers and coverholders across the specialty (re)insurance market.",
-  "image": "https://www.google.com/s2/favicons?domain=artificial.io&sz=128",
+  "image": "https://cdn.sanity.io/images/4blakbj3/production/f73993028693761aa6528a03f9730496a04fa69c-3840x2160.png",
   "favicon": "https://www.google.com/s2/favicons?domain=artificial.io&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "with",
     "our"
   ],
-  "crawledAt": "2026-12-21T17:08:28.315Z",
+  "crawledAt": "2026-12-21T20:27:50.097Z",
   "host": "artificial.io"
 }

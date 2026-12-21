@@ -1,0 +1,26 @@
+{
+  "id": "crawl_62b6821c71f27408",
+  "title": "Cambridge English",
+  "url": "https://www.cambridge.org/us/cambridgeenglish",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.cambridge.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.cambridge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cambridge-org-62b6821c71f2.json",
+  "source": "crawler",
+  "keywords": [
+    "cambridge",
+    "english",
+    "www",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:28:12.764Z",
+  "host": "www.cambridge.org"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "crawl_6329a63f7028fd29",
+  "title": "1-3 Frederick's PlaceLondon, EC2R 8AEUnited Kingdom",
+  "url": "https://maps.app.goo.gl/qnkCUAukLvZMRhDJ8",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificial.io\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"artificial.io\".",
+  "image": "https://www.google.com/s2/favicons?domain=maps.app.goo.gl&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=maps.app.goo.gl&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "maps-app-goo-gl-a8519d167759.json",
+  "source": "crawler",
+  "keywords": [
+    "frederick",
+    "placelondon",
+    "ec2r",
+    "8aeunited",
+    "kingdom",
+    "maps",
+    "app",
+    "goo",
+    "gl"
+  ],
+  "crawledAt": "2026-12-21T20:28:12.827Z",
+  "host": "maps.app.goo.gl"
+}

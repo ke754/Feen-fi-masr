@@ -1,9 +1,9 @@
 {
   "id": "google_2f8769de98d8e067",
-  "title": "ذكاء اصطناعي - ويكيبيديا",
+  "title": "العربية",
   "url": "https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-  "description": "وفي مايو 2023، أصدر مركز سلامة الذكاء الاصطناعي (الإنجليزية: Center for AI Safety) بيانًا وقّعه عدد من الباحثين وقادة شركات التقنية، منهم الرئيس التنفيذي لشركة أوبن إيه آي سام ألتمان ، يدعو إلى جعل الحد ...",
-  "snippet": "وفي مايو 2023، أصدر مركز سلامة الذكاء الاصطناعي (الإنجليزية: Center for AI Safety) بيانًا وقّعه عدد من الباحثين وقادة شركات التقنية، منهم الرئيس التنفيذي لشركة أوبن إيه آي سام ألتمان ، يدعو إلى جعل الحد ...",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "for",
     "ai"
   ],
-  "crawledAt": "2026-12-21T19:15:36.131Z",
+  "crawledAt": "2026-12-21T20:28:12.659Z",
   "host": "ar.wikipedia.org"
 }

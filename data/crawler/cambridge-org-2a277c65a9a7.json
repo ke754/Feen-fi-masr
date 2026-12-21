@@ -1,0 +1,26 @@
+{
+  "id": "crawl_1a28b39d3da305dc",
+  "title": "Accessibility",
+  "url": "https://www.cambridge.org/accessibility/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.cambridge.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.cambridge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cambridge-org-2a277c65a9a7.json",
+  "source": "crawler",
+  "keywords": [
+    "accessibility",
+    "www",
+    "cambridge",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:28:12.701Z",
+  "host": "www.cambridge.org"
+}

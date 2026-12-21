@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b83d9a61abb77f3b",
+  "title": "In Print",
+  "url": "https://www.cambridge.org/gb/cambridgeenglish/catalog/dictionaries",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.cambridge.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.cambridge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cambridge-org-b83d9a61abb7.json",
+  "source": "crawler",
+  "keywords": [
+    "in",
+    "print",
+    "www",
+    "cambridge",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:28:12.701Z",
+  "host": "www.cambridge.org"
+}

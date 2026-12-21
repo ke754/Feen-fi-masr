@@ -1,0 +1,25 @@
+{
+  "id": "crawl_33f34b4e6d43e97d",
+  "title": "Dictionary",
+  "url": "https://dictionary.cambridge.org/dictionary/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dictionary-cambridge-org-61c4a2802cfd.json",
+  "source": "crawler",
+  "keywords": [
+    "dictionary",
+    "cambridge",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:28:12.699Z",
+  "host": "dictionary.cambridge.org"
+}
