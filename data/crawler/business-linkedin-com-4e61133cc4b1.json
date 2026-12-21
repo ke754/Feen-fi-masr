@@ -1,0 +1,31 @@
+{
+  "id": "crawl_4e61133cc4b1efb5",
+  "title": "LinkedIn: Most In-Demand Skills in MENA 2025",
+  "url": "https://business.linkedin.com/talent-solutions/emerging-jobs-mena",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aidarsi.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aidarsi.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=business.linkedin.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=business.linkedin.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "business-linkedin-com-4e61133cc4b1.json",
+  "source": "crawler",
+  "keywords": [
+    "linkedin",
+    "most",
+    "in",
+    "demand",
+    "skills",
+    "mena",
+    "2025",
+    "business",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:22:09.529Z",
+  "host": "business.linkedin.com"
+}

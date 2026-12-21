@@ -1,0 +1,29 @@
+{
+  "id": "crawl_8fc12513b0173800",
+  "title": "Stack Overflow Developer Survey 2025",
+  "url": "https://survey.stackoverflow.co/2025/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aidarsi.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aidarsi.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=survey.stackoverflow.co&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=survey.stackoverflow.co&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "survey-stackoverflow-co-aeb41b380326.json",
+  "source": "crawler",
+  "keywords": [
+    "stack",
+    "overflow",
+    "developer",
+    "survey",
+    "2025",
+    "stackoverflow",
+    "co"
+  ],
+  "crawledAt": "2026-12-21T15:22:09.529Z",
+  "host": "survey.stackoverflow.co"
+}

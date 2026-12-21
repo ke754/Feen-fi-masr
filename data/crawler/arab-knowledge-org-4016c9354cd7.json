@@ -1,0 +1,29 @@
+{
+  "id": "crawl_4016c9354cd7aef1",
+  "title": "Arab Knowledge Economy Report 2025",
+  "url": "https://www.arab-knowledge.org/report",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aidarsi.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aidarsi.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.arab-knowledge.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.arab-knowledge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "arab-knowledge-org-4016c9354cd7.json",
+  "source": "crawler",
+  "keywords": [
+    "arab",
+    "knowledge",
+    "economy",
+    "report",
+    "2025",
+    "www",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:22:09.529Z",
+  "host": "www.arab-knowledge.org"
+}

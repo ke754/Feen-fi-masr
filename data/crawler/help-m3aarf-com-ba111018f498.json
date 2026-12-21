@@ -1,0 +1,27 @@
+{
+  "id": "crawl_3e98c8190702d1f8",
+  "title": "تواصل معنا",
+  "url": "https://help.m3aarf.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.m3aarf.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.m3aarf.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=help.m3aarf.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=help.m3aarf.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "help-m3aarf-com-ba111018f498.json",
+  "source": "crawler",
+  "keywords": [
+    "تواصل",
+    "معنا",
+    "help",
+    "m3aarf",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:22:09.602Z",
+  "host": "help.m3aarf.com"
+}

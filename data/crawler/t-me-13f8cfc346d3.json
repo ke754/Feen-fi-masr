@@ -1,0 +1,26 @@
+{
+  "id": "crawl_13f8cfc346d34f4c",
+  "title": "اشترك الآن مجانا",
+  "url": "https://t.me/m3aarf",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.m3aarf.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.m3aarf.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=t.me&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=t.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "t-me-13f8cfc346d3.json",
+  "source": "crawler",
+  "keywords": [
+    "اشترك",
+    "الآن",
+    "مجانا",
+    "me"
+  ],
+  "crawledAt": "2026-12-21T15:22:09.570Z",
+  "host": "t.me"
+}
