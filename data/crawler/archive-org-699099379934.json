@@ -1,0 +1,29 @@
+{
+  "id": "archive_books4arab_20170109",
+  "title": "🏛️ [أرشيف الإنترنت] الخيل رياضة الأباء والأجداد",
+  "url": "https://archive.org/details/books4arab_20170109",
+  "description": "الخيل رياضة الأباء والأجداد",
+  "snippet": "الخيل رياضة الأباء والأجداد",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-699099379934.json",
+  "source": "archive",
+  "keywords": [
+    "الخيل",
+    "رياضة",
+    "الأباء",
+    "والأجداد",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:42:05.885Z",
+  "host": "archive.org"
+}

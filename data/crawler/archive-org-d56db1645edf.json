@@ -1,0 +1,32 @@
+{
+  "id": "archive_riyaad_al-lisaan",
+  "title": "🏛️ [أرشيف الإنترنت] رياضة اللسان على النطق بأحرف القرآن",
+  "url": "https://archive.org/details/riyaad_al-lisaan",
+  "description": "رياضة اللسان على النطق بأحرف القرآن",
+  "snippet": "رياضة اللسان على النطق بأحرف القرآن",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-d56db1645edf.json",
+  "source": "archive",
+  "keywords": [
+    "رياضة",
+    "اللسان",
+    "على",
+    "النطق",
+    "با",
+    "حرف",
+    "القرا",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:42:05.885Z",
+  "host": "archive.org"
+}

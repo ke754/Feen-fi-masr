@@ -1,0 +1,29 @@
+{
+  "id": "crawl_bd0abd201f2a9091",
+  "title": "الموارد التعليمية ودراسات الحالة",
+  "url": "https://www.agrisolarclearinghouse.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"couleenergy.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"couleenergy.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.agrisolarclearinghouse.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.agrisolarclearinghouse.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "agrisolarclearinghouse-org-ec650ab83c5c.json",
+  "source": "crawler",
+  "keywords": [
+    "الموارد",
+    "التعليمية",
+    "ودراسات",
+    "الحالة",
+    "www",
+    "agrisolarclearinghouse",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:42:06.443Z",
+  "host": "www.agrisolarclearinghouse.org"
+}
