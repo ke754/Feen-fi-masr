@@ -1,0 +1,29 @@
+{
+  "id": "crawl_b36aeb2ac7e76f53",
+  "title": "الشحن مع أمازون",
+  "url": "https://sell.amazon.eg/fulfillment-by-amazon.html?lang=ar-EG&ref_=AZEGSOA_footer_sell_FBA&ld=AZEGSOA_footer_FBA_AR",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=sell.amazon.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=sell.amazon.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "sell-amazon-eg-9b5d90d6ff64.json",
+  "source": "crawler",
+  "keywords": [
+    "الشحن",
+    "مع",
+    "أمازون",
+    "sell",
+    "amazon",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T16:38:31.385Z",
+  "host": "sell.amazon.eg"
+}

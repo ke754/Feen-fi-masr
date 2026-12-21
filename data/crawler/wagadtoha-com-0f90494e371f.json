@@ -1,0 +1,27 @@
+{
+  "id": "crawl_0f90494e371f3b0f",
+  "title": "أضف موقع تسوق",
+  "url": "https://wagadtoha.com/ar/add-an-online-shop",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wagadtoha.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wagadtoha.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=wagadtoha.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=wagadtoha.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wagadtoha-com-0f90494e371f.json",
+  "source": "crawler",
+  "keywords": [
+    "أضف",
+    "موقع",
+    "تسوق",
+    "wagadtoha",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:38:31.125Z",
+  "host": "wagadtoha.com"
+}

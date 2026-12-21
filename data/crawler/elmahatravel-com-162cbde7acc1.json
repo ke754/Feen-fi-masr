@@ -1,0 +1,26 @@
+{
+  "id": "crawl_fc462b8c3b6852f3",
+  "title": "الانتقالات",
+  "url": "https://www.elmahatravel.com/transfers/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.elmahatravel.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.elmahatravel.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.elmahatravel.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.elmahatravel.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "elmahatravel-com-162cbde7acc1.json",
+  "source": "crawler",
+  "keywords": [
+    "الانتقالات",
+    "www",
+    "elmahatravel",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:38:34.834Z",
+  "host": "www.elmahatravel.com"
+}

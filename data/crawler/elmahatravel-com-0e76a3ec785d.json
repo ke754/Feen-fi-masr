@@ -1,0 +1,26 @@
+{
+  "id": "crawl_4e5606c5308e8fe4",
+  "title": "الطيران",
+  "url": "https://www.elmahatravel.com/flights/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.elmahatravel.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.elmahatravel.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.elmahatravel.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.elmahatravel.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "elmahatravel-com-0e76a3ec785d.json",
+  "source": "crawler",
+  "keywords": [
+    "الطيران",
+    "www",
+    "elmahatravel",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:38:34.834Z",
+  "host": "www.elmahatravel.com"
+}

@@ -4,7 +4,7 @@
   "url": "https://flynest-eg.com/",
   "description": "احجز فنادق شرم الشيخ والغردقة ودهب، وتذاكر طيران، وتأشيرات السعودية والإمارات ودول الخليج مع Fly Nest. ابعتلنا على واتساب ونرد عليك من 10 الصبح لـ 10 بالليل.",
   "snippet": "احجز فنادق شرم الشيخ والغردقة ودهب، وتذاكر طيران، وتأشيرات السعودية والإمارات ودول الخليج مع Fly Nest. ابعتلنا على واتساب ونرد عليك من 10 الصبح لـ 10 بالليل.",
-  "image": "https://www.google.com/s2/favicons?domain=flynest-eg.com&sz=128",
+  "image": "https://flynest-eg.com/images/og-flynest.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=flynest-eg.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "السعودية",
     "والإمارات"
   ],
-  "crawledAt": "2026-12-21T15:27:05.462Z",
+  "crawledAt": "2026-12-21T16:38:28.730Z",
   "host": "flynest-eg.com"
 }
