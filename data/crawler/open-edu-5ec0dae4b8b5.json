@@ -1,0 +1,38 @@
+{
+  "id": "bing_5ec0dae4b8b58e40",
+  "title": "Free short courses from the Open University - OpenLearn",
+  "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+  "description": "Browse hundreds of free short courses written by Open University academics. Study at your own pace and earn digital badges and certificates.",
+  "snippet": "Browse hundreds of free short courses written by Open University academics. Study at your own pace and earn digital badges and certificates.",
+  "image": "https://www.google.com/s2/favicons?domain=www.open.edu&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.open.edu&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "open-edu-5ec0dae4b8b5.json",
+  "source": "bing",
+  "keywords": [
+    "free",
+    "short",
+    "courses",
+    "from",
+    "the",
+    "open",
+    "university",
+    "openlearn",
+    "browse",
+    "hundreds",
+    "of",
+    "written",
+    "by",
+    "academics",
+    "study"
+  ],
+  "crawledAt": "2026-12-21T02:15:27.805Z",
+  "host": "www.open.edu"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bing_90585b8e44881d40",
+  "title": "Sign IN - Open University",
+  "url": "https://msds.open.ac.uk/signon/SAMSDefault/SAMS001_Default.aspx",
+  "description": "Find more information on our Help with signing in to OU systems page.",
+  "snippet": "Find more information on our Help with signing in to OU systems page.",
+  "image": "https://www.google.com/s2/favicons?domain=msds.open.ac.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=msds.open.ac.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "msds-open-ac-uk-0c8991191d75.json",
+  "source": "bing",
+  "keywords": [
+    "sign",
+    "in",
+    "open",
+    "university",
+    "find",
+    "more",
+    "information",
+    "on",
+    "our",
+    "help",
+    "with",
+    "signing",
+    "to",
+    "ou",
+    "systems"
+  ],
+  "crawledAt": "2026-12-21T02:15:27.805Z",
+  "host": "msds.open.ac.uk"
+}

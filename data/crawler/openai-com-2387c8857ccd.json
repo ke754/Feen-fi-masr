@@ -1,0 +1,37 @@
+{
+  "id": "bing_04d39e8bd5d50dd5",
+  "title": "OpenAI | Research & Deployment",
+  "url": "https://openai.com/",
+  "description": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
+  "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
+  "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "openai-com-2387c8857ccd.json",
+  "source": "bing",
+  "keywords": [
+    "openai",
+    "research",
+    "deployment",
+    "we",
+    "believe",
+    "our",
+    "will",
+    "eventually",
+    "lead",
+    "to",
+    "artificial",
+    "general",
+    "intelligence",
+    "system",
+    "that"
+  ],
+  "crawledAt": "2026-12-21T02:15:27.805Z",
+  "host": "openai.com"
+}
