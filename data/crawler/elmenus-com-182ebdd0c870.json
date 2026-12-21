@@ -4,7 +4,7 @@
   "url": "https://www.elmenus.com/ar/%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9",
   "description": "المنيوز حيساعدك تقرر تاكل إيه النهاردة. إكتشف منيو مطاعم توصيل (ديليفري) و أماكن خروج أكتر من 6000 مطعم في الاسكندرية بارقام تليفونات. اطلب أكلك أونلاين و اتفرج على تقييمات الأكيلة و صورهم.",
   "snippet": "المنيوز حيساعدك تقرر تاكل إيه النهاردة. إكتشف منيو مطاعم توصيل (ديليفري) و أماكن خروج أكتر من 6000 مطعم في الاسكندرية بارقام تليفونات. اطلب أكلك أونلاين و اتفرج على تقييمات الأكيلة و صورهم.",
-  "image": "https://www.google.com/s2/favicons?domain=www.elmenus.com&sz=128",
+  "image": "https://www.elmenus.com/public/img/elmenus.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.elmenus.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "إكتشف",
     "توصيل"
   ],
-  "crawledAt": "2026-12-21T14:32:05.295Z",
+  "crawledAt": "2026-12-21T15:27:05.348Z",
   "host": "www.elmenus.com"
 }
