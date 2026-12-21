@@ -1,0 +1,25 @@
+{
+  "id": "crawl_0a8f2c3853e30ec6",
+  "title": "الرئيسية",
+  "url": "https://yalacars.com/sa",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"yalacars.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"yalacars.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=yalacars.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=yalacars.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "yalacars-com-0a8f2c3853e3.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "yalacars",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:28:31.977Z",
+  "host": "yalacars.com"
+}

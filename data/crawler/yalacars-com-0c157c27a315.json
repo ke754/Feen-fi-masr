@@ -4,7 +4,7 @@
   "url": "https://yalacars.com/workshops",
   "description": "دليل شامل لأفضل ورش ومراكز صيانة السيارات في مصر. ورش معتمدة، أسعار مناسبة، خدمات متنوعة في القاهرة والمحافظات.",
   "snippet": "دليل شامل لأفضل ورش ومراكز صيانة السيارات في مصر. ورش معتمدة، أسعار مناسبة، خدمات متنوعة في القاهرة والمحافظات.",
-  "image": "https://www.google.com/s2/favicons?domain=yalacars.com&sz=128",
+  "image": "https://yalacars.com/logo1.png",
   "favicon": "https://www.google.com/s2/favicons?domain=yalacars.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "مناسبة",
     "خدمات"
   ],
-  "crawledAt": "2026-12-21T16:33:28.801Z",
+  "crawledAt": "2026-12-21T17:28:28.744Z",
   "host": "yalacars.com"
 }
