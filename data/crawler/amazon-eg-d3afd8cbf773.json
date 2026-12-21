@@ -1,0 +1,31 @@
+{
+  "id": "crawl_5f630f28816f5299",
+  "title": "مرحباً. تسجيل الدخول الحساب والقوائم",
+  "url": "https://www.amazon.eg/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.eg%2Fb%2F%3F_encoding%3DUTF8%26ie%3DUTF8%26node%3D202438314031%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=egflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.amazon.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.amazon.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "amazon-eg-d3afd8cbf773.json",
+  "source": "crawler",
+  "keywords": [
+    "مرحبا",
+    "تسجيل",
+    "الدخول",
+    "الحساب",
+    "والقوائم",
+    "www",
+    "amazon",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T14:37:10.684Z",
+  "host": "www.amazon.eg"
+}

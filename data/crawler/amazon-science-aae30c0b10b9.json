@@ -1,0 +1,27 @@
+{
+  "id": "crawl_9da9710dff5c7d17",
+  "title": "أمازون ساينس",
+  "url": "https://www.amazon.science/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.amazon.science&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.amazon.science&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "amazon-science-aae30c0b10b9.json",
+  "source": "crawler",
+  "keywords": [
+    "أمازون",
+    "ساينس",
+    "www",
+    "amazon",
+    "science"
+  ],
+  "crawledAt": "2026-12-21T14:37:10.685Z",
+  "host": "www.amazon.science"
+}

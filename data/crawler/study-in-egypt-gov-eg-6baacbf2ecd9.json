@@ -1,0 +1,38 @@
+{
+  "id": "google_6baacbf2ecd90c06",
+  "title": "Study in Egypt",
+  "url": "https://study-in-egypt.gov.eg/ar/universities",
+  "description": "The official government platform for international students interested in studying in Egypt. Discover universities, programs, and scholarships.",
+  "snippet": "The official government platform for international students interested in studying in Egypt. Discover universities, programs, and scholarships.",
+  "image": "https://www.google.com/s2/favicons?domain=study-in-egypt.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=study-in-egypt.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "study-in-egypt-gov-eg-6baacbf2ecd9.json",
+  "source": "google",
+  "keywords": [
+    "study",
+    "in",
+    "egypt",
+    "the",
+    "official",
+    "government",
+    "platform",
+    "for",
+    "international",
+    "students",
+    "interested",
+    "studying",
+    "discover",
+    "universities",
+    "programs"
+  ],
+  "crawledAt": "2026-12-21T14:37:05.354Z",
+  "host": "study-in-egypt.gov.eg"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "crawl_83660c4bf718ac2a",
+  "title": "حساب البيع الخاص بك",
+  "url": "https://sellercentral.amazon.eg/?mons_sel_locale=ar_AE&ref=top_flyout_seller&ld=SC_HNAV_YAcc_EGcc",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.amazon.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=sellercentral.amazon.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=sellercentral.amazon.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "sellercentral-amazon-eg-749d9282162e.json",
+  "source": "crawler",
+  "keywords": [
+    "حساب",
+    "البيع",
+    "الخاص",
+    "بك",
+    "sellercentral",
+    "amazon",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T14:37:10.685Z",
+  "host": "sellercentral.amazon.eg"
+}
