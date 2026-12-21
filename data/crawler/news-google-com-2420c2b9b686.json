@@ -28,8 +28,11 @@
     "أداة",
     "ونصوص",
     "تفريغ",
-    "orcarouter"
+    "orcarouter",
+    "news",
+    "google",
+    "com"
   ],
-  "crawledAt": "2026-12-21T01:23:44.127Z",
+  "crawledAt": "2026-12-21T01:25:25.043Z",
   "host": "news.google.com"
 }
