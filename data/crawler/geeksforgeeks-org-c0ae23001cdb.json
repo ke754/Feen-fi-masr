@@ -1,0 +1,37 @@
+{
+  "id": "bing_18e8728a976ae98a",
+  "title": "C++ Programming Language - GeeksforGeeks",
+  "url": "https://www.geeksforgeeks.org/cpp/c-plus-plus/",
+  "description": "C++ is a programming language known for its fast speed, low level memory management and is often taught as first programming language. Used for making operating systems, embedded systems, graphical user interfaces and nowadays in High Frequency Trading (HFT) systems.",
+  "snippet": "C++ is a programming language known for its fast speed, low level memory management and is often taught as first programming language. Used for making operating systems, embedded systems, graphical user interfaces and nowadays in High Frequency Trading (HFT) s",
+  "image": "https://www.google.com/s2/favicons?domain=www.geeksforgeeks.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.geeksforgeeks.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "geeksforgeeks-org-c0ae23001cdb.json",
+  "source": "bing",
+  "keywords": [
+    "programming",
+    "language",
+    "geeksforgeeks",
+    "is",
+    "known",
+    "for",
+    "its",
+    "fast",
+    "speed",
+    "low",
+    "level",
+    "memory",
+    "management",
+    "and",
+    "often"
+  ],
+  "crawledAt": "2026-12-21T00:47:25.634Z",
+  "host": "www.geeksforgeeks.org"
+}
