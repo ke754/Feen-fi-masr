@@ -1,0 +1,25 @@
+{
+  "id": "crawl_18e8e59686dcc4e8",
+  "title": "التخصصات",
+  "url": "https://aleyada.net/specialty/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aleyada.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"aleyada.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=aleyada.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aleyada.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aleyada-net-7448a1a37b79.json",
+  "source": "crawler",
+  "keywords": [
+    "التخصصات",
+    "aleyada",
+    "net"
+  ],
+  "crawledAt": "2026-12-21T15:12:12.077Z",
+  "host": "aleyada.net"
+}

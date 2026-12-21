@@ -4,7 +4,7 @@
   "url": "https://aleyada.net/",
   "description": "ابحث عن أفضل الأطباء والعيادات والمراكز الطبية في جميع محافظات مصر. احجز بسهولة، تعرف على التخصصات، اقرأ تقييمات المرضى، وتواصل مباشرة مع الطبيب عبر العيادة.",
   "snippet": "ابحث عن أفضل الأطباء والعيادات والمراكز الطبية في جميع محافظات مصر. احجز بسهولة، تعرف على التخصصات، اقرأ تقييمات المرضى، وتواصل مباشرة مع الطبيب عبر العيادة.",
-  "image": "https://www.google.com/s2/favicons?domain=aleyada.net&sz=128",
+  "image": "https://aleyada.net/wp-content/uploads/2026/07/%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9.png",
   "favicon": "https://www.google.com/s2/favicons?domain=aleyada.net&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "محافظات",
     "احجز"
   ],
-  "crawledAt": "2026-12-21T14:17:17.434Z",
+  "crawledAt": "2026-12-21T15:12:05.317Z",
   "host": "aleyada.net"
 }
