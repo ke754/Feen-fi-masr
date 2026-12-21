@@ -1,0 +1,28 @@
+{
+  "id": "crawl_194ee320fce93881",
+  "title": "Hlavní strana",
+  "url": "https://cs.wikipedia.org/wiki/Hlavn%C3%AD_strana",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cs.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cs.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cs-wikipedia-org-b55203ccb130.json",
+  "source": "crawler",
+  "keywords": [
+    "hlavní",
+    "strana",
+    "cs",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:32:35.558Z",
+  "host": "cs.wikipedia.org"
+}

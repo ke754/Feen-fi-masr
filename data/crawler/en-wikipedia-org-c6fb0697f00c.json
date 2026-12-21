@@ -1,0 +1,27 @@
+{
+  "id": "crawl_dfecff99544d6f65",
+  "title": "English",
+  "url": "https://en.wikipedia.org/wiki/Sex",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cs.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cs.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-c6fb0697f00c.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "en",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:32:35.559Z",
+  "host": "en.wikipedia.org"
+}
