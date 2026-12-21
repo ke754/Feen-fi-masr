@@ -1,0 +1,26 @@
+{
+  "id": "crawl_26981f801dbda032",
+  "title": "أخبار",
+  "url": "https://www.alaraby.com/news",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.alaraby.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.alaraby.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.alaraby.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.alaraby.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "alaraby-com-26981f801dbd.json",
+  "source": "crawler",
+  "keywords": [
+    "أخبار",
+    "www",
+    "alaraby",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:53:15.414Z",
+  "host": "www.alaraby.com"
+}

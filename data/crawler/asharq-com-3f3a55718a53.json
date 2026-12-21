@@ -1,0 +1,25 @@
+{
+  "id": "crawl_fadf4ec11311ccf0",
+  "title": "مباشر",
+  "url": "https://asharq.com/videos/live/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"asharq.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"asharq.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=asharq.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=asharq.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "asharq-com-3f3a55718a53.json",
+  "source": "crawler",
+  "keywords": [
+    "مباشر",
+    "asharq",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:53:15.319Z",
+  "host": "asharq.com"
+}

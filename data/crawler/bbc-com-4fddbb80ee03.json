@@ -1,9 +1,9 @@
 {
   "id": "bing_4fddbb80ee03ec09",
-  "title": "أخبار - BBC News عربي",
+  "title": "أخبار",
   "url": "https://www.bbc.com/arabic/topics/cv2xyrnr8dnt",
-  "description": "بين المصالح الاقتصادية والتحديات الإقليمية، ماذا تكشف زيارة لابيد للإمارات؟",
-  "snippet": "بين المصالح الاقتصادية والتحديات الإقليمية، ماذا تكشف زيارة لابيد للإمارات؟",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.com\".",
   "image": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/metadata/poster-1024x576.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "للإمارات",
     "www"
   ],
-  "crawledAt": "2026-12-21T17:23:28.264Z",
+  "crawledAt": "2026-12-21T19:53:15.477Z",
   "host": "www.bbc.com"
 }

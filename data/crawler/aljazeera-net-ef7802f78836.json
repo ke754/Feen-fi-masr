@@ -1,9 +1,9 @@
 {
   "id": "bing_60a2eb12f4853317",
-  "title": "الرئيسية",
+  "title": "الجزيرة نت: آخر أخبار اليوم حول العالم",
   "url": "https://www.aljazeera.net/",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
+  "description": "الأخبار والتحليلات من الشرق الأوسط والعالم ، الوسائط المتعددة والتفاعلات ، الآراء ، الأفلام الوثائقية ، البودكاست ، القراءات الطويلة وجدول البث",
+  "snippet": "من أبرز المتهمين والموقوفين وهل يُحاكم ميشال عون؟ إذا حكم “اليمين المتطرف”..",
   "image": "https://www.aljazeera.net/images/aljazeera-arabic-social-preview-v2.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.aljazeera.net&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "الوسائط",
     "المتعددة"
   ],
-  "crawledAt": "2026-12-21T18:31:43.418Z",
+  "crawledAt": "2026-12-21T19:52:50.144Z",
   "host": "www.aljazeera.net"
 }

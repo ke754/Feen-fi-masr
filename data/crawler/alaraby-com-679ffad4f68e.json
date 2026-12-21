@@ -1,0 +1,26 @@
+{
+  "id": "crawl_679ffad4f68e4d9a",
+  "title": "اقتصاد",
+  "url": "https://www.alaraby.com/economy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.alaraby.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.alaraby.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.alaraby.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.alaraby.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "alaraby-com-679ffad4f68e.json",
+  "source": "crawler",
+  "keywords": [
+    "اقتصاد",
+    "www",
+    "alaraby",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:53:15.414Z",
+  "host": "www.alaraby.com"
+}
