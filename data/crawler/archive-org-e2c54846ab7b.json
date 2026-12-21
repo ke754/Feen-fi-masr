@@ -1,0 +1,29 @@
+{
+  "id": "archive_base_20210625",
+  "title": "🏛️ [أرشيف الإنترنت] Yuotub smart",
+  "url": "https://archive.org/details/base_20210625",
+  "description": "يوتيوب سمارت",
+  "snippet": "يوتيوب سمارت",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-e2c54846ab7b.json",
+  "source": "archive",
+  "keywords": [
+    "yuotub",
+    "smart",
+    "يوتيوب",
+    "سمارت",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:33:50.256Z",
+  "host": "archive.org"
+}

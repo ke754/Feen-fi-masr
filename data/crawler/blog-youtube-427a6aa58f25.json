@@ -2,8 +2,8 @@
   "id": "google_9f6dea0d1274b4d4",
   "title": "YouTube Insider for the Latest YouTube News & Insights",
   "url": "https://blog.youtube/",
-  "description": "Come to YouTube Insider for the latest news about YouTube, creator and artist profiles, culture and trends analyses, and behind-the-scenes insights.",
-  "snippet": "Come to YouTube Insider for the latest news about YouTube, creator and artist profiles, culture and trends analyses, and behind-the-scenes insights.",
+  "description": "One consistent source for all your impactful news and updates, event coverage, deep dive podcasts on product and strategy – for all the why behind the what – and lots more to come.",
+  "snippet": "One consistent source for all your impactful news and updates, event coverage, deep dive podcasts on product and strategy – for all the why behind the what – and lots more to come.",
   "image": "https://www.google.com/s2/favicons?domain=blog.youtube&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=blog.youtube&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "profiles",
     "culture"
   ],
-  "crawledAt": "2026-12-21T01:21:54.349Z",
+  "crawledAt": "2026-12-21T16:33:49.973Z",
   "host": "blog.youtube"
 }

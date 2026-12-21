@@ -1,0 +1,38 @@
+{
+  "id": "bing_47cccf100d80298f",
+  "title": "YouTube - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.automotive.youtube&hl=ar",
+  "description": "استمتع بمقاطع الفيديو والقنوات المفضلة لديك باستخدام تطبيق YouTube الرسمي.",
+  "snippet": "استمتع بمقاطع الفيديو والقنوات المفضلة لديك باستخدام تطبيق YouTube الرسمي.",
+  "image": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-47cccf100d80.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "التطبيقات",
+    "على",
+    "google",
+    "play",
+    "استمتع",
+    "بمقاطع",
+    "الفيديو",
+    "والقنوات",
+    "المفضلة",
+    "لديك",
+    "باستخدام",
+    "تطبيق",
+    "الرسمي",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:33:49.973Z",
+  "host": "play.google.com"
+}

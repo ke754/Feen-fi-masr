@@ -1,0 +1,38 @@
+{
+  "id": "bing_30c9014fa16adf5e",
+  "title": "YouTube - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=ar",
+  "description": "نزِّل تطبيق YouTube الرسمي للهواتف والأجهزة اللوحية التي تعمل بنظام التشغيل Android. واطّلِع على المحتوى الذي يشاهده المستخدمون من حول العالم، من الفيديوهات الموسيقية الأكثر رواجًا إلى الفيديوهات...",
+  "snippet": "نزِّل تطبيق YouTube الرسمي للهواتف والأجهزة اللوحية التي تعمل بنظام التشغيل Android. واطّلِع على المحتوى الذي يشاهده المستخدمون من حول العالم، من الفيديوهات الموسيقية الأكثر رواجًا إلى الفيديوهات...",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-30c9014fa16a.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "التطبيقات",
+    "على",
+    "google",
+    "play",
+    "نزل",
+    "تطبيق",
+    "الرسمي",
+    "للهواتف",
+    "والأجهزة",
+    "اللوحية",
+    "التي",
+    "تعمل",
+    "بنظام",
+    "التشغيل"
+  ],
+  "crawledAt": "2026-12-21T16:33:49.973Z",
+  "host": "play.google.com"
+}
