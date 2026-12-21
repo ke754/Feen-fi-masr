@@ -1,0 +1,29 @@
+{
+  "id": "crawl_cfbaa4c7afd5685f",
+  "title": "dentoflow-ai.comمرّر المؤشر لتتصفح الصفحة",
+  "url": "https://dentoflow-ai.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.acryna.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.acryna.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=dentoflow-ai.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=dentoflow-ai.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dentoflow-ai-com-e0232726c48c.json",
+  "source": "crawler",
+  "keywords": [
+    "dentoflow",
+    "ai",
+    "comمرر",
+    "المؤشر",
+    "لتتصفح",
+    "الصفحة",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:22:17.744Z",
+  "host": "dentoflow-ai.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_8ee9706ad663e368",
+  "title": "الخدمات",
+  "url": "https://www.barmagblog.com/services/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.barmagblog.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.barmagblog.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.barmagblog.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.barmagblog.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "barmagblog-com-cdfec57b39da.json",
+  "source": "crawler",
+  "keywords": [
+    "الخدمات",
+    "www",
+    "barmagblog",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:22:15.823Z",
+  "host": "www.barmagblog.com"
+}

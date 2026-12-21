@@ -1,0 +1,26 @@
+{
+  "id": "crawl_3c6ab1e0c9efc893",
+  "title": "المدونة",
+  "url": "https://www.acryna.com/ar/blog",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.acryna.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.acryna.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.acryna.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.acryna.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "acryna-com-3c6ab1e0c9ef.json",
+  "source": "crawler",
+  "keywords": [
+    "المدونة",
+    "www",
+    "acryna",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:22:17.742Z",
+  "host": "www.acryna.com"
+}

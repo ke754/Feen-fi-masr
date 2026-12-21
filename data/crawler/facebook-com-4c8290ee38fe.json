@@ -1,0 +1,25 @@
+{
+  "id": "crawl_d91783b5ca1c2355",
+  "title": "Facebook",
+  "url": "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fyousefmanafikhi.com%2F%25d8%25aa%25d9%2583%25d9%2586%25d9%2588%25d9%2584%25d9%2588%25d8%25ac%25d9%258a%25d8%25a7-%25d8%25a7%25d9%2584%25d8%25ad%25d8%25af%25d9%258a%25d8%25ab%25d8%25a9-%25d9%2588%25d8%25a7%25d9%2584%25d8%25b0%25d9%2583%25d8%25a7%25d8%25a1-%25d8%25a7%25d9%2584%25d8%25a7%25d8%25b5%25d8%25b7%25d9%2586%25d8%25a7%25d8%25b9%25d9%258a%2F",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"yousefmanafikhi.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"yousefmanafikhi.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-4c8290ee38fe.json",
+  "source": "crawler",
+  "keywords": [
+    "facebook",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:22:18.472Z",
+  "host": "www.facebook.com"
+}

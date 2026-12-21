@@ -1,9 +1,9 @@
 {
   "id": "bing_60a2eb12f4853317",
-  "title": "الجزيرة نت: آخر أخبار اليوم حول العالم",
+  "title": "الرئيسية",
   "url": "https://www.aljazeera.net/",
-  "description": "الأخبار والتحليلات من الشرق الأوسط والعالم ، الوسائط المتعددة والتفاعلات ، الآراء ، الأفلام الوثائقية ، البودكاست ، القراءات الطويلة وجدول البث",
-  "snippet": "كيف تستعد دول المغرب العربي لمواجهة إيبولا؟",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
   "image": "https://www.aljazeera.net/images/aljazeera-arabic-social-preview-v2.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.aljazeera.net&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "الوسائط",
     "المتعددة"
   ],
-  "crawledAt": "2026-12-21T02:35:23.772Z",
+  "crawledAt": "2026-12-21T14:22:17.997Z",
   "host": "www.aljazeera.net"
 }

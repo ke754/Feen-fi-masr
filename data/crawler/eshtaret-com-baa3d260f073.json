@@ -1,0 +1,26 @@
+{
+  "id": "crawl_baa3d260f073583e",
+  "title": "المنتجات",
+  "url": "https://www.eshtaret.com/products",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.eshtaret.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.eshtaret.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.eshtaret.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.eshtaret.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "eshtaret-com-baa3d260f073.json",
+  "source": "crawler",
+  "keywords": [
+    "المنتجات",
+    "www",
+    "eshtaret",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:22:18.238Z",
+  "host": "www.eshtaret.com"
+}

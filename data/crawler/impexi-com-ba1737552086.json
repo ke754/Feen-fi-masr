@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ba1737552086944c",
+  "title": "عرض التصنيفات",
+  "url": "https://impexi.com/portal/groups",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"impexi.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"impexi.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=impexi.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=impexi.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "impexi-com-ba1737552086.json",
+  "source": "crawler",
+  "keywords": [
+    "عرض",
+    "التصنيفات",
+    "impexi",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:22:15.845Z",
+  "host": "impexi.com"
+}
