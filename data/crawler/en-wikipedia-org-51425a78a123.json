@@ -1,0 +1,38 @@
+{
+  "id": "bing_e9c4a837f7f1a1e9",
+  "title": "Microsoft Windows - Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+  "description": "Windows is a proprietary operating system developed by Microsoft. Windows is grouped into families that cater to particular sectors of the computing industry – Windows for personal computers, Windows Server for servers and Windows IoT for embedded systems.",
+  "snippet": "Windows is a proprietary operating system developed by Microsoft. Windows is grouped into families that cater to particular sectors of the computing industry – Windows for personal computers, Windows Server for servers and Windows IoT for embedded systems.",
+  "image": "https://en.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-51425a78a123.json",
+  "source": "bing",
+  "keywords": [
+    "microsoft",
+    "windows",
+    "wikipedia",
+    "is",
+    "proprietary",
+    "operating",
+    "system",
+    "developed",
+    "by",
+    "grouped",
+    "into",
+    "families",
+    "that",
+    "cater",
+    "to"
+  ],
+  "crawledAt": "2026-12-21T00:50:59.526Z",
+  "host": "en.wikipedia.org"
+}
