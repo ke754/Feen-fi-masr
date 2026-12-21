@@ -1,0 +1,37 @@
+{
+  "id": "bing_deeb3c2887958fdf",
+  "title": "Help Center",
+  "url": "https://help.instagram.com/1053588012132894",
+  "description": "Find out why Instagram may ask you to upload a selfie video to confirm your identity if you're having trouble logging in to your account and learn how it works.",
+  "snippet": "Find out why Instagram may ask you to upload a selfie video to confirm your identity if you're having trouble logging in to your account and learn how it works.",
+  "image": "https://static.xx.fbcdn.net/rsrc.php/yr/r/rzWiSjZRxk5.webp",
+  "favicon": "https://www.google.com/s2/favicons?domain=help.instagram.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "help-instagram-com-deeb3c288795.json",
+  "source": "bing",
+  "keywords": [
+    "help",
+    "center",
+    "find",
+    "out",
+    "why",
+    "instagram",
+    "may",
+    "ask",
+    "you",
+    "to",
+    "upload",
+    "selfie",
+    "video",
+    "confirm",
+    "your"
+  ],
+  "crawledAt": "2026-12-21T00:36:28.115Z",
+  "host": "help.instagram.com"
+}
