@@ -1,0 +1,38 @@
+{
+  "id": "archive_SheikhAminAldishnawi",
+  "title": "🏛️ [أرشيف الإنترنت] Sheikh Amin Aldishnawi",
+  "url": "https://archive.org/details/SheikhAminAldishnawi",
+  "description": "Sheikh Amin Aldishnawi inshad madih sufi مدَّاح العصبة الهاشمية الشيخ أمين الدشناوي مكتبة رائعة من المدائح والإنشاد الديني مقدمة من مكتبات المودة http://almuada.mam9.com/",
+  "snippet": "Sheikh Amin Aldishnawi inshad madih sufi مدَّاح العصبة الهاشمية الشيخ أمين الدشناوي مكتبة رائعة من المدائح والإنشاد الديني مقدمة من مكتبات المودة http://almuada.mam9.com/",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-7605e195966f.json",
+  "source": "archive",
+  "keywords": [
+    "sheikh",
+    "amin",
+    "aldishnawi",
+    "inshad",
+    "madih",
+    "sufi",
+    "مداح",
+    "العصبة",
+    "الهاشمية",
+    "الشيخ",
+    "أمين",
+    "الدشناوي",
+    "مكتبة",
+    "رائعة",
+    "من"
+  ],
+  "crawledAt": "2026-12-21T00:13:57.769Z",
+  "host": "archive.org"
+}
