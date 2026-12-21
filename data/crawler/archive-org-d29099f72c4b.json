@@ -1,0 +1,38 @@
+{
+  "id": "archive_005X264_20150419",
+  "title": "🏛️ [أرشيف الإنترنت] 005 X 264",
+  "url": "https://archive.org/details/005X264_20150419",
+  "description": "5- رجلُ يعمل في بنك ربوي . هل لا يتعامل معه سباك أو خادم لحرمة ماله ؟",
+  "snippet": "5- رجلُ يعمل في بنك ربوي . هل لا يتعامل معه سباك أو خادم لحرمة ماله ؟",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-d29099f72c4b.json",
+  "source": "archive",
+  "keywords": [
+    "005",
+    "264",
+    "رجل",
+    "يعمل",
+    "في",
+    "بنك",
+    "ربوي",
+    "هل",
+    "لا",
+    "يتعامل",
+    "معه",
+    "سباك",
+    "أو",
+    "خادم",
+    "لحرمة"
+  ],
+  "crawledAt": "2026-12-21T16:29:05.709Z",
+  "host": "archive.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_70c0ad739af629d9",
+  "title": "Asturianu",
+  "url": "https://ast.wikipedia.org/wiki/Estadiu_Internacional_d%27El_Cairu",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ast-wikipedia-org-629621036aab.json",
+  "source": "crawler",
+  "keywords": [
+    "asturianu",
+    "ast",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T16:29:06.711Z",
+  "host": "ast.wikipedia.org"
+}
