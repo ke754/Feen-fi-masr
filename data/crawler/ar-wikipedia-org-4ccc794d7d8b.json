@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_d2bcac2abeb8e10b",
+  "title": "أطباء العالم — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+  "description": "مقالة ومعلومات موثوقة حول أطباء العالم.",
+  "snippet": "مقالة ومعلومات موثوقة حول أطباء العالم.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Logo_M%C3%A9decins_du_Monde.svg/1280px-Logo_M%C3%A9decins_du_Monde.svg.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-4ccc794d7d8b.json",
+  "source": "bing",
+  "keywords": [
+    "أطباء",
+    "العالم"
+  ],
+  "crawledAt": "2026-12-21T01:22:01.465Z",
+  "host": "ar.wikipedia.org"
+}

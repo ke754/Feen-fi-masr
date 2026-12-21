@@ -1,0 +1,24 @@
+{
+  "id": "bing_wiki_001f69bc379bc205",
+  "title": "أطباء — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1",
+  "description": "مقالة ومعلومات موثوقة حول أطباء.",
+  "snippet": "مقالة ومعلومات موثوقة حول أطباء.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg/1280px-The_Doctor_-_Joseph_Tomanek%2C_after_Luke_Fildes.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-c9785af4a192.json",
+  "source": "bing",
+  "keywords": [
+    "أطباء"
+  ],
+  "crawledAt": "2026-12-21T01:22:01.465Z",
+  "host": "ar.wikipedia.org"
+}

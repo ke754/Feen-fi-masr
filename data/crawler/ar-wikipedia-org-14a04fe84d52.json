@@ -1,0 +1,26 @@
+{
+  "id": "bing_wiki_7df76bf20e7112bf",
+  "title": "أطباء بلا حدود — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1_%D8%A8%D9%84%D8%A7_%D8%AD%D8%AF%D9%88%D8%AF",
+  "description": "مقالة ومعلومات موثوقة حول أطباء بلا حدود.",
+  "snippet": "مقالة ومعلومات موثوقة حول أطباء بلا حدود.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/MSF_HQ.jpg/1280px-MSF_HQ.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-14a04fe84d52.json",
+  "source": "bing",
+  "keywords": [
+    "أطباء",
+    "بلا",
+    "حدود"
+  ],
+  "crawledAt": "2026-12-21T01:22:01.465Z",
+  "host": "ar.wikipedia.org"
+}

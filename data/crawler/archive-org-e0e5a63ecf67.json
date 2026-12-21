@@ -1,0 +1,32 @@
+{
+  "id": "archive_sfooo77_gmail_201712",
+  "title": "🏛️ [أرشيف الإنترنت] نظرية المعنى",
+  "url": "https://archive.org/details/sfooo77_gmail_201712",
+  "description": "نظرية المعنى، أ.د أحمد الودرني",
+  "snippet": "نظرية المعنى، أ.د أحمد الودرني",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-e0e5a63ecf67.json",
+  "source": "archive",
+  "keywords": [
+    "نظرية",
+    "المعنى",
+    "أحمد",
+    "الودرني",
+    "أطباء",
+    "ومستشفيات",
+    "ومراكز",
+    "طبية",
+    "مصر"
+  ],
+  "crawledAt": "2026-12-21T01:22:01.733Z",
+  "host": "archive.org"
+}
