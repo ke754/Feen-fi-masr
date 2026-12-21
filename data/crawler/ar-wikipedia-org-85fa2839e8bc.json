@@ -2,9 +2,9 @@
   "id": "bing_wiki_484cf43be09fa9e0",
   "title": "العربية",
   "url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"als.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"als.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/YouTube_results_screenshot.jpg/1280px-YouTube_results_screenshot.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -24,6 +24,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T19:42:59.053Z",
+  "crawledAt": "2026-12-21T19:47:57.606Z",
   "host": "ar.wikipedia.org"
 }

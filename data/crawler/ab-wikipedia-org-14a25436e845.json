@@ -2,9 +2,9 @@
   "id": "crawl_adcac31ef08e1bbd",
   "title": "Аԥсшәа",
   "url": "https://ab.wikipedia.org/wiki/YouTube",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://ab.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -23,6 +23,6 @@
     "org",
     "youtube"
   ],
-  "crawledAt": "2026-12-21T19:42:59.053Z",
+  "crawledAt": "2026-12-21T19:47:57.287Z",
   "host": "ab.wikipedia.org"
 }

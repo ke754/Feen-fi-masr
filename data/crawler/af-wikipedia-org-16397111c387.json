@@ -2,9 +2,9 @@
   "id": "crawl_cc3ced95a6be1dca",
   "title": "Afrikaans",
   "url": "https://af.wikipedia.org/wiki/YouTube",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/901_Cherry_Avenue.jpg/1280px-901_Cherry_Avenue.jpg?utm_source=af.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -23,6 +23,6 @@
     "org",
     "youtube"
   ],
-  "crawledAt": "2026-12-21T19:42:59.053Z",
+  "crawledAt": "2026-12-21T19:47:57.287Z",
   "host": "af.wikipedia.org"
 }

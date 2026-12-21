@@ -2,8 +2,8 @@
   "id": "crawl_772d2e62a50d00cd",
   "title": "الدارجة",
   "url": "https://ary.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%88%D8%A8",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=ary.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=ary.wikipedia.org&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T19:42:59.053Z",
+  "crawledAt": "2026-12-21T19:47:57.287Z",
   "host": "ary.wikipedia.org"
 }
