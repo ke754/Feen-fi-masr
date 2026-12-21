@@ -1,0 +1,26 @@
+{
+  "id": "bing_wiki_876402253b3ca78b",
+  "title": "وندوز فون — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%86%D8%AF%D9%88%D8%B2_%D9%81%D9%88%D9%86",
+  "description": "مقالة ومعلومات موثوقة حول وندوز فون.",
+  "snippet": "مقالة ومعلومات موثوقة حول وندوز فون.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-af11e83ec324.json",
+  "source": "bing",
+  "keywords": [
+    "وندوز",
+    "فون",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:17.945Z",
+  "host": "ar.wikipedia.org"
+}
