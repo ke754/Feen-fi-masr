@@ -1,0 +1,29 @@
+{
+  "id": "archive_s0000003",
+  "title": "🏛️ [أرشيف الإنترنت] مذكرات ماجيستير علوم سياسية 1",
+  "url": "https://archive.org/details/s0000003",
+  "description": "مذكرات ماجيستير علوم سياسية",
+  "snippet": "مذكرات ماجيستير علوم سياسية",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-9237b2cb0af2.json",
+  "source": "archive",
+  "keywords": [
+    "مذكرات",
+    "ماجيستير",
+    "علوم",
+    "سياسية",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:00:25.632Z",
+  "host": "archive.org"
+}

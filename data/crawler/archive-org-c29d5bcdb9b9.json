@@ -1,0 +1,28 @@
+{
+  "id": "archive_3_20260429_20260429_0502",
+  "title": "🏛️ [أرشيف الإنترنت] تصميم بدون عنوان ( 3)",
+  "url": "https://archive.org/details/3_20260429_20260429_0502",
+  "description": "1",
+  "snippet": "1",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-c29d5bcdb9b9.json",
+  "source": "archive",
+  "keywords": [
+    "تصميم",
+    "بدون",
+    "عنوان",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:00:25.632Z",
+  "host": "archive.org"
+}

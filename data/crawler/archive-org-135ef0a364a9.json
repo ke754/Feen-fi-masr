@@ -1,0 +1,30 @@
+{
+  "id": "archive_29_20250119",
+  "title": "🏛️ [أرشيف الإنترنت] تصميم بدون عنوان ( 29)",
+  "url": "https://archive.org/details/29_20250119",
+  "description": "كتاب",
+  "snippet": "كتاب",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-135ef0a364a9.json",
+  "source": "archive",
+  "keywords": [
+    "تصميم",
+    "بدون",
+    "عنوان",
+    "29",
+    "كتاب",
+    "archive",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T02:00:25.632Z",
+  "host": "archive.org"
+}
