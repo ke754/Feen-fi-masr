@@ -1,0 +1,38 @@
+{
+  "id": "bing_b6a87d1c373ff1f8",
+  "title": "Experience the Windows difference with Windows 11 OS, Laptops, PCs ...",
+  "url": "https://www.microsoft.com/en-us/windows/",
+  "description": "Windows brings your worlds together with the latest version of Windows 11 OS. Learn how high-performance and AI-powered features in Windows 11 and Windows PCs give you more ways to work, play and create.",
+  "snippet": "Windows brings your worlds together with the latest version of Windows 11 OS. Learn how high-performance and AI-powered features in Windows 11 and Windows PCs give you more ways to work, play and create.",
+  "image": "https://images.ctfassets.net/oaw3z7v3x0ep/53Zym0nkA4NkZCiX964RsJ/dcc51f6cdb1f6389482a6501ce6bd1a8/Snap-052826_1x1_mobile.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-756a8b96456f.json",
+  "source": "bing",
+  "keywords": [
+    "experience",
+    "the",
+    "windows",
+    "difference",
+    "with",
+    "11",
+    "os",
+    "laptops",
+    "pcs",
+    "brings",
+    "your",
+    "worlds",
+    "together",
+    "latest",
+    "version"
+  ],
+  "crawledAt": "2026-12-21T00:50:59.525Z",
+  "host": "www.microsoft.com"
+}
