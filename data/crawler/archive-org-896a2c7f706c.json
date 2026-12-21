@@ -1,0 +1,38 @@
+{
+  "id": "archive_bb_house_cleaning_blues",
+  "title": "🏛️ [أرشيف الإنترنت] Betty Boop: House Cleaning Blues",
+  "url": "https://archive.org/details/bb_house_cleaning_blues",
+  "description": "محتوى مؤرشف وموثق من أرشيف الإنترنت التاريخي.",
+  "snippet": "محتوى مؤرشف وموثق من أرشيف الإنترنت التاريخي.",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-896a2c7f706c.json",
+  "source": "archive",
+  "keywords": [
+    "betty",
+    "boop",
+    "house",
+    "cleaning",
+    "blues",
+    "محتوى",
+    "مؤرشف",
+    "وموثق",
+    "من",
+    "أرشيف",
+    "الإنترنت",
+    "التاريخي",
+    "صيانة",
+    "تكييف",
+    "وثلاجات"
+  ],
+  "crawledAt": "2026-12-21T00:43:58.532Z",
+  "host": "archive.org"
+}
