@@ -1,0 +1,27 @@
+{
+  "id": "crawl_ac4211e02a9d0a1d",
+  "title": "ﺗﺨﻄﻴﻂ اﻟﺤﻤﻞ",
+  "url": "https://baby.webteb.com/planning-pregnancy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.webteb.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.webteb.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=baby.webteb.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=baby.webteb.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "baby-webteb-com-ac4211e02a9d.json",
+  "source": "crawler",
+  "keywords": [
+    "ﺗﺨﻄﻴﻂ",
+    "اﻟﺤﻤﻞ",
+    "baby",
+    "webteb",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:33:37.482Z",
+  "host": "baby.webteb.com"
+}

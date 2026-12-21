@@ -1,0 +1,26 @@
+{
+  "id": "crawl_2c9d483a56d361ae",
+  "title": "\"Insomnia\"",
+  "url": "https://www.mayoclinic.org/diseases-conditions/insomnia/symptoms-causes/syc-20355167",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"mawdoo3.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"mawdoo3.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.mayoclinic.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.mayoclinic.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mayoclinic-org-2c9d483a56d3.json",
+  "source": "crawler",
+  "keywords": [
+    "insomnia",
+    "www",
+    "mayoclinic",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:33:37.415Z",
+  "host": "www.mayoclinic.org"
+}

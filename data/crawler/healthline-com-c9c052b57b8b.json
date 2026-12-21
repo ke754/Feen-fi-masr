@@ -1,0 +1,29 @@
+{
+  "id": "crawl_c9c052b57b8b5353",
+  "title": "\"What Causes Difficulty Sleeping?\"",
+  "url": "https://www.healthline.com/symptom/difficulty-sleeping",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"mawdoo3.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"mawdoo3.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.healthline.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.healthline.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "healthline-com-c9c052b57b8b.json",
+  "source": "crawler",
+  "keywords": [
+    "what",
+    "causes",
+    "difficulty",
+    "sleeping",
+    "www",
+    "healthline",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:33:37.415Z",
+  "host": "www.healthline.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_026547787e0adfe2",
+  "title": "الصحة والجمال",
+  "url": "https://www.webteb.com/lifestyle",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.webteb.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.webteb.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.webteb.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.webteb.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "webteb-com-026547787e0a.json",
+  "source": "crawler",
+  "keywords": [
+    "الصحة",
+    "والجمال",
+    "www",
+    "webteb",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T01:33:37.481Z",
+  "host": "www.webteb.com"
+}

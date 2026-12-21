@@ -1,0 +1,34 @@
+{
+  "id": "crawl_7e10745f6302886b",
+  "title": "\"Why lack of sleep is bad for your health\"",
+  "url": "https://www.nhs.uk/live-well/sleep-and-tiredness/why-lack-of-sleep-is-bad-for-your-health/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"mawdoo3.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"mawdoo3.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.nhs.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "nhs-uk-de30d474cab8.json",
+  "source": "crawler",
+  "keywords": [
+    "why",
+    "lack",
+    "of",
+    "sleep",
+    "is",
+    "bad",
+    "for",
+    "your",
+    "health",
+    "www",
+    "nhs",
+    "uk"
+  ],
+  "crawledAt": "2026-12-21T01:33:37.400Z",
+  "host": "www.nhs.uk"
+}
