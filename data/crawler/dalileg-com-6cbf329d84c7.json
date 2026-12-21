@@ -1,0 +1,25 @@
+{
+  "id": "crawl_6cbf329d84c7e598",
+  "title": "English",
+  "url": "https://dalileg.com/en",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dalileg.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dalileg.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=dalileg.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=dalileg.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dalileg-com-6cbf329d84c7.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "dalileg",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:26.996Z",
+  "host": "dalileg.com"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "crawl_68ff17a8f365146a",
+  "title": "Facebook",
+  "url": "https://www.facebook.com/DremanTantawy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"bestdentistdentalclinic.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"bestdentistdentalclinic.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-7468453269be.json",
+  "source": "crawler",
+  "keywords": [
+    "facebook",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:27.736Z",
+  "host": "www.facebook.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b0291ec8b74c9fd6",
+  "title": "طب الأسنان",
+  "url": "https://ar.bookimed.com/clinics/direction=dentistry/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.bookimed.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.bookimed.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=ar.bookimed.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.bookimed.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-bookimed-com-93d58cf60b96.json",
+  "source": "crawler",
+  "keywords": [
+    "طب",
+    "الأسنان",
+    "ar",
+    "bookimed",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:27.895Z",
+  "host": "ar.bookimed.com"
+}

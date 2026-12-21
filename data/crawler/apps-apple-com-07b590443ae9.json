@@ -1,0 +1,29 @@
+{
+  "id": "crawl_07b590443ae96d8a",
+  "title": "حمّل التطبيق منApp Store",
+  "url": "https://apps.apple.com/app/id6819298470",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"factorya.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"factorya.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apps-apple-com-07b590443ae9.json",
+  "source": "crawler",
+  "keywords": [
+    "حمل",
+    "التطبيق",
+    "منapp",
+    "store",
+    "apps",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:26.984Z",
+  "host": "apps.apple.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_f1055b192dd93b4b",
+  "title": "Youtube",
+  "url": "https://www.youtube.com/@dremantantawy9764",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"bestdentistdentalclinic.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"bestdentistdentalclinic.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-f1055b192dd9.json",
+  "source": "crawler",
+  "keywords": [
+    "youtube",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:27.736Z",
+  "host": "www.youtube.com"
+}

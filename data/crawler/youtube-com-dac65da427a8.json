@@ -1,0 +1,26 @@
+{
+  "id": "crawl_092ef5361e3a03aa",
+  "title": "Youtube",
+  "url": "https://www.youtube.com/channel/UCP5ntFCzFL0Y2nPO0RV15Jw",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wondersdentistry.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wondersdentistry.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-dac65da427a8.json",
+  "source": "crawler",
+  "keywords": [
+    "youtube",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:28.142Z",
+  "host": "www.youtube.com"
+}

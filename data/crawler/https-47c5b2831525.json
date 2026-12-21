@@ -1,0 +1,26 @@
+{
+  "id": "crawl_22ebd229ef46c8ca",
+  "title": "https://promech-group.com/",
+  "url": "http://https//promech-group.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.egyptianindustry.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.egyptianindustry.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=https&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=https&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "https-47c5b2831525.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "promech",
+    "group",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:27.634Z",
+  "host": "https"
+}

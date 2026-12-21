@@ -1,0 +1,25 @@
+{
+  "id": "crawl_2adabcd28807c934",
+  "title": "الرئيسية",
+  "url": "https://smartdentalcenters.com/ar/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"smartdentalcenters.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"smartdentalcenters.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=smartdentalcenters.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=smartdentalcenters.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "smartdentalcenters-com-1cf7aef87f99.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "smartdentalcenters",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:29.102Z",
+  "host": "smartdentalcenters.com"
+}

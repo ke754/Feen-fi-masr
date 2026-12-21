@@ -1,0 +1,26 @@
+{
+  "id": "crawl_a0b1a5b2f473874f",
+  "title": "Tiktok",
+  "url": "https://www.tiktok.com/@dentistemantantawy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"bestdentistdentalclinic.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"bestdentistdentalclinic.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.tiktok.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.tiktok.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 55,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "tiktok-com-a0b1a5b2f473.json",
+  "source": "crawler",
+  "keywords": [
+    "tiktok",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:57:27.736Z",
+  "host": "www.tiktok.com"
+}
