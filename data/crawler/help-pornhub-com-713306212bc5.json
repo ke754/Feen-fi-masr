@@ -1,9 +1,9 @@
 {
   "id": "crawl_46e48e790aa07135",
-  "title": "AVIS AUX UTILISATEURS",
+  "title": "إشعار إلى المستخدمين",
   "url": "https://help.pornhub.com/hc/en-us/articles/44854458951571-The-Steps-We-re-Taking-to-Stop-the-Publication-of-CSAM-and-NCM",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.pornhub.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.pornhub.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pornhub.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pornhub.com\".",
   "image": "https://www.google.com/s2/favicons?domain=help.pornhub.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=help.pornhub.com&sz=128",
   "isSafe": false,
@@ -22,8 +22,11 @@
     "utilisateurs",
     "help",
     "pornhub",
-    "com"
+    "com",
+    "إشعار",
+    "إلى",
+    "المستخدمين"
   ],
-  "crawledAt": "2026-12-21T01:31:31.269Z",
+  "crawledAt": "2026-12-21T02:30:40.241Z",
   "host": "help.pornhub.com"
 }
