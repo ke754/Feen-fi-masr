@@ -1,0 +1,37 @@
+{
+  "id": "bing_5200452213c93be5",
+  "title": "Log in to - myTNT",
+  "url": "https://mytnt.tnt.com/?locale=en_GB",
+  "description": "You can book, manage and track all your shipments directly. Register now or login!",
+  "snippet": "You can book, manage and track all your shipments directly. Register now or login!",
+  "image": "https://www.google.com/s2/favicons?domain=mytnt.tnt.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=mytnt.tnt.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mytnt-tnt-com-6138e6f95f2c.json",
+  "source": "bing",
+  "keywords": [
+    "log",
+    "in",
+    "to",
+    "mytnt",
+    "you",
+    "can",
+    "book",
+    "manage",
+    "and",
+    "track",
+    "all",
+    "your",
+    "shipments",
+    "directly",
+    "register"
+  ],
+  "crawledAt": "2026-12-21T19:10:47.776Z",
+  "host": "mytnt.tnt.com"
+}
