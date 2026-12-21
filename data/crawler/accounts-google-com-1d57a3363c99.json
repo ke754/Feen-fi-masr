@@ -1,0 +1,38 @@
+{
+  "id": "bing_1d57a3363c990391",
+  "title": "تسجيل الدخول - حسابات Google",
+  "url": "https://accounts.google.com/login?hl=ar",
+  "description": "هل نسيت بريدك الإلكتروني؟ يُرجى كتابة النص المسموع أو الظاهر على الشاشة. ألا تمتلك هذا الكمبيوتر؟ استخدِم نافذة التصفّح بخصوصية تامّة لتسجيل الدخول. مزيد من المعلومات حول استخدام \"وضع …",
+  "snippet": "هل نسيت بريدك الإلكتروني؟ يُرجى كتابة النص المسموع أو الظاهر على الشاشة. ألا تمتلك هذا الكمبيوتر؟ استخدِم نافذة التصفّح بخصوصية تامّة لتسجيل الدخول. مزيد من المعلومات حول استخدام \"وضع …",
+  "image": "https://www.google.com/s2/favicons?domain=accounts.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=accounts.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "accounts-google-com-1d57a3363c99.json",
+  "source": "bing",
+  "keywords": [
+    "تسجيل",
+    "الدخول",
+    "حسابات",
+    "google",
+    "هل",
+    "نسيت",
+    "بريدك",
+    "الإلكتروني",
+    "يرجى",
+    "كتابة",
+    "النص",
+    "المسموع",
+    "أو",
+    "الظاهر",
+    "على"
+  ],
+  "crawledAt": "2026-12-21T00:37:50.518Z",
+  "host": "accounts.google.com"
+}
