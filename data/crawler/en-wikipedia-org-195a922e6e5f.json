@@ -1,0 +1,38 @@
+{
+  "id": "bing_a6f1dae2decd23ea",
+  "title": "Ancient Egypt - Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+  "description": "Ancient Egyptian cities and other sites following the Nile up to the Fifth Cataract. Modern Cairo is marked for reference.",
+  "snippet": "Ancient Egyptian cities and other sites following the Nile up to the Fifth Cataract. Modern Cairo is marked for reference.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ancient_Egypt_map-en.svg/960px-Ancient_Egypt_map-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-195a922e6e5f.json",
+  "source": "bing",
+  "keywords": [
+    "ancient",
+    "egypt",
+    "wikipedia",
+    "egyptian",
+    "cities",
+    "and",
+    "other",
+    "sites",
+    "following",
+    "the",
+    "nile",
+    "up",
+    "to",
+    "fifth",
+    "cataract"
+  ],
+  "crawledAt": "2026-12-21T15:07:04.905Z",
+  "host": "en.wikipedia.org"
+}

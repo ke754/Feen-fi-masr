@@ -1,0 +1,38 @@
+{
+  "id": "google_11feb88df058b6f6",
+  "title": "TIEC - Startups",
+  "url": "https://tiec.gov.eg/english/Pages/StartupsCompanies.aspx",
+  "description": "Wuzzuf is a technology firm specialized in developing innovative web-based online recruitment software solutions. BasharSoft is the only software solution provider in Egypt fully focused on online recruitment, talent management, and workforce planning software systems.",
+  "snippet": "Wuzzuf is a technology firm specialized in developing innovative web-based online recruitment software solutions. BasharSoft is the only software solution provider in Egypt fully focused on online recruitment, talent management, and workforce planning software",
+  "image": "https://www.google.com/s2/favicons?domain=tiec.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=tiec.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "tiec-gov-eg-3578f3d35889.json",
+  "source": "google",
+  "keywords": [
+    "tiec",
+    "startups",
+    "wuzzuf",
+    "is",
+    "technology",
+    "firm",
+    "specialized",
+    "in",
+    "developing",
+    "innovative",
+    "web",
+    "based",
+    "online",
+    "recruitment",
+    "software"
+  ],
+  "crawledAt": "2026-12-21T15:07:05.299Z",
+  "host": "tiec.gov.eg"
+}

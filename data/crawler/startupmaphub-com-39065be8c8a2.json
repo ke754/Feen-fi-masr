@@ -1,0 +1,25 @@
+{
+  "id": "crawl_39065be8c8a2f027",
+  "title": "Startups",
+  "url": "https://startupmaphub.com/startups",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"startupmaphub.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"startupmaphub.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=startupmaphub.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=startupmaphub.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "startupmaphub-com-39065be8c8a2.json",
+  "source": "crawler",
+  "keywords": [
+    "startups",
+    "startupmaphub",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:07:10.426Z",
+  "host": "startupmaphub.com"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "crawl_5a81419ca0230439",
+  "title": "techstartupslist.com",
+  "url": "https://www.techstartupslist.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.techstartupslist.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.techstartupslist.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.techstartupslist.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.techstartupslist.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "techstartupslist-com-f21e95cf01d0.json",
+  "source": "crawler",
+  "keywords": [
+    "techstartupslist",
+    "com",
+    "www"
+  ],
+  "crawledAt": "2026-12-21T15:07:10.485Z",
+  "host": "www.techstartupslist.com"
+}

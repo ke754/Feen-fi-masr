@@ -1,0 +1,38 @@
+{
+  "id": "bing_75073dfab424c04f",
+  "title": "Egypt e-Visa Portal",
+  "url": "https://www.visa2egypt.gov.eg/eVisa/",
+  "description": "Fill in the application form and pay using Visa card, MasterCard or other debit cards. You have to create an e-Visa application at least 7 days before your departure. After you have completed your application and made the payment, your application will be processed.",
+  "snippet": "Fill in the application form and pay using Visa card, MasterCard or other debit cards. You have to create an e-Visa application at least 7 days before your departure. After you have completed your application and made the payment, your application will be proc",
+  "image": "https://www.google.com/s2/favicons?domain=www.visa2egypt.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.visa2egypt.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "visa2egypt-gov-eg-25fecc026f8f.json",
+  "source": "bing",
+  "keywords": [
+    "egypt",
+    "visa",
+    "portal",
+    "fill",
+    "in",
+    "the",
+    "application",
+    "form",
+    "and",
+    "pay",
+    "using",
+    "card",
+    "mastercard",
+    "or",
+    "other"
+  ],
+  "crawledAt": "2026-12-21T15:07:04.905Z",
+  "host": "www.visa2egypt.gov.eg"
+}

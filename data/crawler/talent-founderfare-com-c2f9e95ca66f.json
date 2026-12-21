@@ -1,0 +1,25 @@
+{
+  "id": "crawl_b7270fa47dd4f115",
+  "title": "Talent",
+  "url": "https://talent.founderfare.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"founderfare.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"founderfare.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=talent.founderfare.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=talent.founderfare.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "talent-founderfare-com-c2f9e95ca66f.json",
+  "source": "crawler",
+  "keywords": [
+    "talent",
+    "founderfare",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:07:10.259Z",
+  "host": "talent.founderfare.com"
+}
