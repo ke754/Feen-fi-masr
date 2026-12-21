@@ -1,0 +1,38 @@
+{
+  "id": "gnews_a28f2f74dec82233",
+  "title": "Nvidia's Jensen Huang - the indispensable godfather of AI - AFP.com",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtMW9IVU5yeTBhcDZOb0RrZFBBUEpCTmZtSGlpRWxaemVFVlZGLXdHR3FOYlpFMnZHNjlFejRTT1FfTDFhQl9lSUtCcw?oc=5",
+  "description": "منشور عبر AFP.com — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر AFP.com — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-eec972339f6b.json",
+  "source": "google",
+  "keywords": [
+    "nvidia",
+    "jensen",
+    "huang",
+    "the",
+    "indispensable",
+    "godfather",
+    "of",
+    "ai",
+    "afp",
+    "com",
+    "artificial",
+    "intelligence",
+    "tools",
+    "cloud",
+    "computing"
+  ],
+  "crawledAt": "2026-12-21T00:38:57.008Z",
+  "host": "news.google.com"
+}
