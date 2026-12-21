@@ -1,0 +1,27 @@
+{
+  "id": "crawl_3f829666663c0d74",
+  "title": "Deutsch",
+  "url": "https://de.wikipedia.org/wiki/Lixus",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=de.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=de.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "de-wikipedia-org-1fb727326415.json",
+  "source": "crawler",
+  "keywords": [
+    "deutsch",
+    "de",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:47.678Z",
+  "host": "de.wikipedia.org"
+}

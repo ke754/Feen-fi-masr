@@ -1,0 +1,27 @@
+{
+  "id": "crawl_95fcb9328069e34a",
+  "title": "Afrikaans",
+  "url": "https://af.wikipedia.org/wiki/Luxemburg",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "af-wikipedia-org-ac62996e6d72.json",
+  "source": "crawler",
+  "keywords": [
+    "afrikaans",
+    "af",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:49.867Z",
+  "host": "af.wikipedia.org"
+}

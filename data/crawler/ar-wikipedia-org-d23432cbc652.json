@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_dad3b023a99a8526",
+  "title": "لاكسا — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%83%D8%B3%D8%A7",
+  "description": "مقالة ومعلومات موثوقة حول لاكسا.",
+  "snippet": "مقالة ومعلومات موثوقة حول لاكسا.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-d23432cbc652.json",
+  "source": "bing",
+  "keywords": [
+    "لاكسا",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.328Z",
+  "host": "ar.wikipedia.org"
+}

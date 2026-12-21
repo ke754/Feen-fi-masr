@@ -1,0 +1,33 @@
+{
+  "id": "gnews_09f576f816d1f5df",
+  "title": "كيفية تثبيت Telegram على نظام Linux؟ - Desde Linux",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DVlo3T2lhZnhrSjBxekJnaU9QNU5fbHpDT1ZyU0lVZ0ZrQmdzNE1nWFFyOXlKVXE1eTFMcTBpM2t2NVFvUVB3RURGdWRweVhTNWZueUVHOVZyVF9pUzFBc2YwVEFqaEdwd3hxNFNjMHU?oc=5",
+  "description": "منشور عبر Desde Linux — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر Desde Linux — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-116faeadab39.json",
+  "source": "google",
+  "keywords": [
+    "كيفية",
+    "تثبيت",
+    "telegram",
+    "على",
+    "نظام",
+    "linux",
+    "desde",
+    "news",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.253Z",
+  "host": "news.google.com"
+}

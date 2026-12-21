@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_6a31db15d8a1aaac",
+  "title": "ليكسوس — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%83%D8%B3%D9%88%D8%B3",
+  "description": "مقالة ومعلومات موثوقة حول ليكسوس.",
+  "snippet": "مقالة ومعلومات موثوقة حول ليكسوس.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%D9%85%D9%88%D9%82%D8%B9_%D9%84%D9%83%D8%B3%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A.jpg/960px-%D9%85%D9%88%D9%82%D8%B9_%D9%84%D9%83%D8%B3%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-32668b70be60.json",
+  "source": "bing",
+  "keywords": [
+    "ليكسوس",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.328Z",
+  "host": "ar.wikipedia.org"
+}

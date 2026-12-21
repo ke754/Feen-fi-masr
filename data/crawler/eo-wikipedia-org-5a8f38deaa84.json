@@ -1,0 +1,27 @@
+{
+  "id": "crawl_7bb6344d1b173f7c",
+  "title": "Esperanto",
+  "url": "https://eo.wikipedia.org/wiki/Lynx_Edicions",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=eo.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=eo.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "eo-wikipedia-org-5a8f38deaa84.json",
+  "source": "crawler",
+  "keywords": [
+    "esperanto",
+    "eo",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:28:47.904Z",
+  "host": "eo.wikipedia.org"
+}

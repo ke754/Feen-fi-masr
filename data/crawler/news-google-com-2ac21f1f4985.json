@@ -1,0 +1,32 @@
+{
+  "id": "gnews_10546e2d3bf0da69",
+  "title": "كيفية تثبيت Discord على Linux - Desde Linux",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1NUVTNTVTQXV6eWdESjhzVlhXR0FVS3hUanB1UTgzUHF0REkyY0JVTGJ0OW5zeGJHdnVHbU52QVhabUUwX3pNZVRrcEVFZjdXbW1pS1Mzck45MGtNQzRNeE1CcW4?oc=5",
+  "description": "منشور عبر Desde Linux — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر Desde Linux — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-2ac21f1f4985.json",
+  "source": "google",
+  "keywords": [
+    "كيفية",
+    "تثبيت",
+    "discord",
+    "على",
+    "linux",
+    "desde",
+    "news",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.253Z",
+  "host": "news.google.com"
+}

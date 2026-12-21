@@ -1,0 +1,27 @@
+{
+  "id": "bing_wiki_86683c77adbddb7a",
+  "title": "لنكس (لغة برمجة) — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%86%D9%83%D8%B3_(%D9%84%D8%BA%D8%A9_%D8%A8%D8%B1%D9%85%D8%AC%D8%A9)",
+  "description": "مقالة ومعلومات موثوقة حول لنكس (لغة برمجة).",
+  "snippet": "مقالة ومعلومات موثوقة حول لنكس (لغة برمجة).",
+  "image": "https://ar.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-f47b9c2c395c.json",
+  "source": "bing",
+  "keywords": [
+    "لنكس",
+    "لغة",
+    "برمجة",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.328Z",
+  "host": "ar.wikipedia.org"
+}

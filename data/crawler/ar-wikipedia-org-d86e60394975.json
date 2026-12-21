@@ -1,0 +1,26 @@
+{
+  "id": "bing_wiki_d32b161905005a8d",
+  "title": "لوكسمبورغ (مدينة) — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%83%D8%B3%D9%85%D8%A8%D9%88%D8%B1%D8%BA_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+  "description": "مقالة ومعلومات موثوقة حول لوكسمبورغ (مدينة).",
+  "snippet": "مقالة ومعلومات موثوقة حول لوكسمبورغ (مدينة).",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-d86e60394975.json",
+  "source": "bing",
+  "keywords": [
+    "لوكسمبورغ",
+    "مدينة",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.328Z",
+  "host": "ar.wikipedia.org"
+}

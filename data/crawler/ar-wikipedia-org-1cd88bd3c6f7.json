@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_e356536791981e56",
+  "title": "لينكس — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%86%D9%83%D8%B3",
+  "description": "مقالة ومعلومات موثوقة حول لينكس.",
+  "snippet": "مقالة ومعلومات موثوقة حول لينكس.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/1280px-Tux.svg.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-1cd88bd3c6f7.json",
+  "source": "bing",
+  "keywords": [
+    "لينكس",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-21T19:28:45.328Z",
+  "host": "ar.wikipedia.org"
+}
