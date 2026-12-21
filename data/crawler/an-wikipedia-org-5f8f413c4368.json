@@ -1,0 +1,27 @@
+{
+  "id": "crawl_2f0accea4b819ff4",
+  "title": "Portalada",
+  "url": "https://an.wikipedia.org/wiki/Portalada",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Willem_Dafoe.jpg?utm_source=an.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=an.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "an-wikipedia-org-5f8f413c4368.json",
+  "source": "crawler",
+  "keywords": [
+    "portalada",
+    "an",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.531Z",
+  "host": "an.wikipedia.org"
+}

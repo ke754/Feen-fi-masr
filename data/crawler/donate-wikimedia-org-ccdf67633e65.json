@@ -4,7 +4,7 @@
   "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=af.wikipedia.org&uselang=af",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "image": "https://donate.wikimedia.org/static/favicon/wmf.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "wikimedia",
     "org"
   ],
-  "crawledAt": "2026-12-21T20:32:59.526Z",
+  "crawledAt": "2026-12-21T20:38:14.250Z",
   "host": "donate.wikimedia.org"
 }

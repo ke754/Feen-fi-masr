@@ -1,0 +1,26 @@
+{
+  "id": "crawl_9b1e97d29261a7e6",
+  "title": "Wikiespecies",
+  "url": "https://species.wikimedia.org/wiki/Main_Page",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=species.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=species.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "species-wikimedia-org-1ee5f46f2274.json",
+  "source": "crawler",
+  "keywords": [
+    "wikiespecies",
+    "species",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.281Z",
+  "host": "species.wikimedia.org"
+}

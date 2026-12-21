@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b23dde7be341fb66",
+  "title": "Alemannisch",
+  "url": "https://als.wikipedia.org/wiki/Wikipedia:Stammtisch",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "als-wikipedia-org-8d9340368b87.json",
+  "source": "crawler",
+  "keywords": [
+    "alemannisch",
+    "als",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.259Z",
+  "host": "als.wikipedia.org"
+}

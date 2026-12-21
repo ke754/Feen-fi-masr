@@ -2,8 +2,8 @@
   "id": "crawl_622bb0cfc9e8b0b2",
   "title": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/Main_Page",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=commons.wikimedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=commons.wikimedia.org&sz=128",
   "isSafe": true,
@@ -20,6 +20,6 @@
     "commons",
     "org"
   ],
-  "crawledAt": "2026-12-21T02:25:25.714Z",
+  "crawledAt": "2026-12-21T20:38:14.250Z",
   "host": "commons.wikimedia.org"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_2ca4f00245292069",
+  "title": "Aragonés",
+  "url": "https://an.wikipedia.org/wiki/Wikipedia:Tabierna",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "image": "https://an.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=an.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "an-wikipedia-org-6ccc0f7d8b63.json",
+  "source": "crawler",
+  "keywords": [
+    "tabierna",
+    "an",
+    "wikipedia",
+    "org",
+    "aragonés"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.259Z",
+  "host": "an.wikipedia.org"
+}

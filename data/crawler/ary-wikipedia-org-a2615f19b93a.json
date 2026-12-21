@@ -1,0 +1,27 @@
+{
+  "id": "crawl_31b7dc6cab4db2a4",
+  "title": "الدارجة",
+  "url": "https://ary.wikipedia.org/wiki/%D9%88%D9%8A%D9%83%D9%8A%D9%BE%D9%8A%D8%AF%D9%8A%D8%A7:%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ary.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ary.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ary-wikipedia-org-a2615f19b93a.json",
+  "source": "crawler",
+  "keywords": [
+    "الدارجة",
+    "ary",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.532Z",
+  "host": "ary.wikipedia.org"
+}

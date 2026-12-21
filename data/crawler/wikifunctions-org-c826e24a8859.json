@@ -1,0 +1,26 @@
+{
+  "id": "crawl_67a72ac28bf807f4",
+  "title": "Wikifunciones",
+  "url": "https://www.wikifunctions.org/wiki/Wikifunctions:Main_Page",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.wikifunctions.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.wikifunctions.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wikifunctions-org-c826e24a8859.json",
+  "source": "crawler",
+  "keywords": [
+    "wikifunciones",
+    "www",
+    "wikifunctions",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.281Z",
+  "host": "www.wikifunctions.org"
+}

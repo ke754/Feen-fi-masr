@@ -1,0 +1,29 @@
+{
+  "id": "crawl_4a7b513fc34d6502",
+  "title": "Una pachina a l'azar",
+  "url": "https://an.wikipedia.org/wiki/Especial:Pachina_a_l%27azar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=an.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=an.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "an-wikipedia-org-08df5be752c2.json",
+  "source": "crawler",
+  "keywords": [
+    "una",
+    "pachina",
+    "azar",
+    "an",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.280Z",
+  "host": "an.wikipedia.org"
+}

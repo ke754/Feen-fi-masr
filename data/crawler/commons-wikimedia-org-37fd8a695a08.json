@@ -1,0 +1,27 @@
+{
+  "id": "crawl_13c7462bb4b2735f",
+  "title": "Cargar fichero",
+  "url": "https://commons.wikimedia.org/wiki/Special:UploadWizard?uselang=an",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=commons.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=commons.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commons-wikimedia-org-37fd8a695a08.json",
+  "source": "crawler",
+  "keywords": [
+    "cargar",
+    "fichero",
+    "commons",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.280Z",
+  "host": "commons.wikimedia.org"
+}

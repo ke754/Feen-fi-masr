@@ -1,9 +1,9 @@
 {
   "id": "crawl_c2220691898a8d2e",
-  "title": "Se Þorpes Wella",
+  "title": "Ænglisc",
   "url": "https://ang.wikipedia.org/wiki/Wikip%C7%A3dia:Se_%C3%9Eorpes_Wella",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ang.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ang.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"af.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=ang.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=ang.wikipedia.org&sz=128",
   "isSafe": true,
@@ -22,8 +22,9 @@
     "wella",
     "ang",
     "wikipedia",
-    "org"
+    "org",
+    "ænglisc"
   ],
-  "crawledAt": "2026-12-21T19:29:13.521Z",
+  "crawledAt": "2026-12-21T20:38:14.259Z",
   "host": "ang.wikipedia.org"
 }

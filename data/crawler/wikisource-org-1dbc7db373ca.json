@@ -1,0 +1,25 @@
+{
+  "id": "crawl_0f22475565407d6b",
+  "title": "Wikisource multilingüe",
+  "url": "https://wikisource.org/wiki/Wikisource:Main_Page",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"an.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=wikisource.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=wikisource.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wikisource-org-1dbc7db373ca.json",
+  "source": "crawler",
+  "keywords": [
+    "wikisource",
+    "multilingüe",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T20:38:14.281Z",
+  "host": "wikisource.org"
+}
