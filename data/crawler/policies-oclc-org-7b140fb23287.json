@@ -1,0 +1,27 @@
+{
+  "id": "crawl_7b140fb2328782a0",
+  "title": "OCLC Privacy Policy",
+  "url": "https://policies.oclc.org/es/home.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"connect.oclc.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"connect.oclc.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=policies.oclc.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=policies.oclc.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "policies-oclc-org-7b140fb23287.json",
+  "source": "crawler",
+  "keywords": [
+    "oclc",
+    "privacy",
+    "policy",
+    "policies",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T14:42:10.322Z",
+  "host": "policies.oclc.org"
+}

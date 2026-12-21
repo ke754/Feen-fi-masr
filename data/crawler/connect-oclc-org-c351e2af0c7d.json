@@ -1,0 +1,37 @@
+{
+  "id": "google_c351e2af0c7d4037",
+  "title": "Arabic Discovery Catalog - OCLC",
+  "url": "https://connect.oclc.org/en/arabic-discovery-catalog",
+  "description": "Welcome to the Arabic Discovery Catalog! The Arabic Discovery Catalog is one of the most comprehensive bibliographic databases of Arabic culture.",
+  "snippet": "Welcome to the Arabic Discovery Catalog The Arabic Discovery Catalog is a comprehensive resource for exploring library materials related to Arabic culture, including content in Arabic and from the Arabic-speaking world. The search box supports searches in Arab",
+  "image": "https://www.oclc.org/content/dam/oclc/logos/worldcat/worldcat-logo.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=connect.oclc.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "connect-oclc-org-c351e2af0c7d.json",
+  "source": "google",
+  "keywords": [
+    "arabic",
+    "discovery",
+    "catalog",
+    "oclc",
+    "welcome",
+    "to",
+    "the",
+    "is",
+    "comprehensive",
+    "resource",
+    "for",
+    "exploring",
+    "library",
+    "materials",
+    "related"
+  ],
+  "crawledAt": "2026-12-21T14:42:05.337Z",
+  "host": "connect.oclc.org"
+}

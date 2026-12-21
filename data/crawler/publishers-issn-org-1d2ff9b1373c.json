@@ -1,0 +1,27 @@
+{
+  "id": "crawl_f227add801900445",
+  "title": "3080-3713",
+  "url": "https://publishers.issn.org/resource/ISSN/3080-3713",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"damascuslibrary.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"damascuslibrary.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=publishers.issn.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=publishers.issn.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "publishers-issn-org-1d2ff9b1373c.json",
+  "source": "crawler",
+  "keywords": [
+    "3080",
+    "3713",
+    "publishers",
+    "issn",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T14:42:10.099Z",
+  "host": "publishers.issn.org"
+}

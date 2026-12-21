@@ -1,0 +1,26 @@
+{
+  "id": "crawl_6d5a055144f4fcc9",
+  "title": "Membership",
+  "url": "https://www.oclc.org/en/membership.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"connect.oclc.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"connect.oclc.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.oclc.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.oclc.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "oclc-org-6d5a055144f4.json",
+  "source": "crawler",
+  "keywords": [
+    "membership",
+    "www",
+    "oclc",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T14:42:10.322Z",
+  "host": "www.oclc.org"
+}

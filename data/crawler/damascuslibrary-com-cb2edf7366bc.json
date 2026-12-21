@@ -1,0 +1,26 @@
+{
+  "id": "crawl_cb2edf7366bc1a7a",
+  "title": "الأبحاث المنشورة",
+  "url": "https://damascuslibrary.com/journal/research",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"damascuslibrary.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"damascuslibrary.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=damascuslibrary.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=damascuslibrary.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "damascuslibrary-com-cb2edf7366bc.json",
+  "source": "crawler",
+  "keywords": [
+    "الأبحاث",
+    "المنشورة",
+    "damascuslibrary",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:42:10.099Z",
+  "host": "damascuslibrary.com"
+}

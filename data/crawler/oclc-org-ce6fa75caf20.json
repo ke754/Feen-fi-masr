@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ce6fa75caf20e4ef",
+  "title": "OCLC Research",
+  "url": "https://www.oclc.org/research/home.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"connect.oclc.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"connect.oclc.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.oclc.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.oclc.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "oclc-org-ce6fa75caf20.json",
+  "source": "crawler",
+  "keywords": [
+    "oclc",
+    "research",
+    "www",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T14:42:10.322Z",
+  "host": "www.oclc.org"
+}

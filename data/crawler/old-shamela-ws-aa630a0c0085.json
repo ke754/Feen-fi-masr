@@ -1,0 +1,27 @@
+{
+  "id": "crawl_46443366475f1c0a",
+  "title": "الموقع القديم",
+  "url": "https://old.shamela.ws/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"shamela.ws\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"shamela.ws\".",
+  "image": "https://www.google.com/s2/favicons?domain=old.shamela.ws&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=old.shamela.ws&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "old-shamela-ws-aa630a0c0085.json",
+  "source": "crawler",
+  "keywords": [
+    "الموقع",
+    "القديم",
+    "old",
+    "shamela",
+    "ws"
+  ],
+  "crawledAt": "2026-12-21T14:42:09.956Z",
+  "host": "old.shamela.ws"
+}

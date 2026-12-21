@@ -1,0 +1,37 @@
+{
+  "id": "google_c25602486844ad02",
+  "title": "المكتبة الرقمية — كتب ومخطوطات ورسائل جامعية | مكتبة دمشق",
+  "url": "https://damascuslibrary.com/library",
+  "description": "مكتبةٌ رقميّة شاملة تضمّ الكتب الأكاديمية والمخطوطات العربية والرسائل الجامعية — قراءةٌ مجانية مفتوحة للجميع.",
+  "snippet": "مكتبةٌ رقميّة شاملة تضمّ الكتب الأكاديمية والمخطوطات العربية والرسائل الجامعية — قراءةٌ مجانية مفتوحة للجميع.",
+  "image": "https://damascuslibrary.com/assets/img/logo/logo-circle-maroon.svg",
+  "favicon": "https://www.google.com/s2/favicons?domain=damascuslibrary.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "damascuslibrary-com-c25602486844.json",
+  "source": "google",
+  "keywords": [
+    "المكتبة",
+    "الرقمية",
+    "كتب",
+    "ومخطوطات",
+    "ورسائل",
+    "جامعية",
+    "مكتبة",
+    "دمشق",
+    "رقمية",
+    "شاملة",
+    "تضم",
+    "الكتب",
+    "الأكاديمية",
+    "والمخطوطات",
+    "العربية"
+  ],
+  "crawledAt": "2026-12-21T14:42:05.337Z",
+  "host": "damascuslibrary.com"
+}
