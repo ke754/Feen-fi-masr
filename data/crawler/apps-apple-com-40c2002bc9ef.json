@@ -1,0 +1,29 @@
+{
+  "id": "crawl_40c2002bc9ef39ab",
+  "title": "Download on theApp Store",
+  "url": "https://apps.apple.com/us/developer/method-center-for-training-llc/id6828485054",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"method.com.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"method.com.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "apps-apple-com-40c2002bc9ef.json",
+  "source": "crawler",
+  "keywords": [
+    "download",
+    "on",
+    "theapp",
+    "store",
+    "apps",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T18:54:09.150Z",
+  "host": "apps.apple.com"
+}
