@@ -1,0 +1,38 @@
+{
+  "id": "archive_Popeye_meetsSinbadtheSailor",
+  "title": "🏛️ [أرشيف الإنترنت] Popeye the Sailor meets Sinbad the Sailor",
+  "url": "https://archive.org/details/Popeye_meetsSinbadtheSailor",
+  "description": "The classic tale of Sinbad the Sailor, adapted for Popeye and Olive. Featuring memorable appearances by Wimpy, Olive, and the singing two-headed monster. You can find more information regarding this film on its IMDb page",
+  "snippet": "The classic tale of Sinbad the Sailor, adapted for Popeye and Olive. Featuring memorable appearances by Wimpy, Olive, and the singing two-headed monster. You can find more information regarding this film on its IMDb page",
+  "image": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=archive.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "archive-org-6bbbaf69fe41.json",
+  "source": "archive",
+  "keywords": [
+    "popeye",
+    "the",
+    "sailor",
+    "meets",
+    "sinbad",
+    "classic",
+    "tale",
+    "of",
+    "adapted",
+    "for",
+    "and",
+    "olive",
+    "featuring",
+    "memorable",
+    "appearances"
+  ],
+  "crawledAt": "2026-12-21T00:43:58.532Z",
+  "host": "archive.org"
+}
