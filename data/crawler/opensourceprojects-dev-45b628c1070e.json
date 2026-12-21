@@ -1,0 +1,37 @@
+{
+  "id": "google_fef8491054182cf5",
+  "title": "Discover the Best Open Source Projects | Open-source Projects",
+  "url": "https://www.opensourceprojects.dev/",
+  "description": "Explore our curated collection of the best open-source projects from GitHub. Find trending repositories, hidden gems, and amazing developer tools. Discover projects in JavaScript, Python, React, Node.js, and more.",
+  "snippet": "Explore our curated collection of the best open-source projects from GitHub. Find trending repositories, hidden gems, and amazing developer tools.",
+  "image": "https://www.opensourceprojects.dev/images/open-source-logo-830x460.jpg",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.opensourceprojects.dev&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "opensourceprojects-dev-45b628c1070e.json",
+  "source": "google",
+  "keywords": [
+    "discover",
+    "the",
+    "best",
+    "open",
+    "source",
+    "projects",
+    "explore",
+    "our",
+    "curated",
+    "collection",
+    "of",
+    "from",
+    "github",
+    "find",
+    "trending"
+  ],
+  "crawledAt": "2026-12-21T15:02:05.346Z",
+  "host": "www.opensourceprojects.dev"
+}

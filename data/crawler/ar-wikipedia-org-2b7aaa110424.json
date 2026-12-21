@@ -1,10 +1,10 @@
 {
   "id": "crawl_5e62c9939b8c26ec",
-  "title": "العربية",
+  "title": "تاريخ مصر - ويكيبيديا",
   "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D9%85%D8%B5%D8%B1",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
-  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "description": "تاريخ مصر هو أطول تاريخ مستمر لدولة في العالم لما يزيد عن 7000 عام قبل الميلاد. [1][2] حيث تميزت مصر بوجود نهر النيل الذي يشق أرضها والذي اعتبر عامل مساعد لقيام حضارة عريقة بها، كما تقع مصر بموقع جغرافي متميز يربط بين قارتي ...",
+  "snippet": "تاريخ مصر هو أطول تاريخ مستمر لدولة في العالم لما يزيد عن 7000 عام قبل الميلاد. [1][2] حيث تميزت مصر بوجود نهر النيل الذي يشق أرضها والذي اعتبر عامل مساعد لقيام حضارة عريقة بها، كما تقع مصر بموقع جغرافي متميز يربط بين قارتي ...",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -23,8 +23,16 @@
     "org",
     "egypt",
     "tech",
-    "startups"
+    "startups",
+    "تاريخ",
+    "مصر",
+    "ويكيبيديا",
+    "هو",
+    "أطول",
+    "مستمر",
+    "لدولة",
+    "في"
   ],
-  "crawledAt": "2026-12-21T01:23:52.388Z",
+  "crawledAt": "2026-12-21T15:02:05.328Z",
   "host": "ar.wikipedia.org"
 }

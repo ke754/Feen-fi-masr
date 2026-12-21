@@ -1,0 +1,27 @@
+{
+  "id": "crawl_2c7dcdfcc3f2d92d",
+  "title": "لينك ديفيلوبمينت",
+  "url": "https://www.linkdevelopment.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egymonuments.gov.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egymonuments.gov.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.linkdevelopment.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.linkdevelopment.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "linkdevelopment-com-5375834dd2b8.json",
+  "source": "crawler",
+  "keywords": [
+    "لينك",
+    "ديفيلوبمينت",
+    "www",
+    "linkdevelopment",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T15:02:11.045Z",
+  "host": "www.linkdevelopment.com"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "crawl_2095f2a2b1cbb477",
+  "title": "Electron",
+  "url": "https://electronjs.org/docs/latest",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"docs.github.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"docs.github.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=electronjs.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=electronjs.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "electronjs-org-2095f2a2b1cb.json",
+  "source": "crawler",
+  "keywords": [
+    "electron",
+    "electronjs",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:02:14.325Z",
+  "host": "electronjs.org"
+}

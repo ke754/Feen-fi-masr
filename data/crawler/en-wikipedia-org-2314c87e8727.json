@@ -1,9 +1,9 @@
 {
   "id": "bing_dab5888656c788a4",
-  "title": "English",
+  "title": "Artificial (2026 film) - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"de.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"de.wikipedia.org\".",
+  "description": "From Luca Guadagnino comes the story of OpenAI and the two decade artificial intelligence arms race.",
+  "snippet": "From Luca Guadagnino comes the story of OpenAI and the two decade artificial intelligence arms race.",
   "image": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "luca",
     "guadagnino"
   ],
-  "crawledAt": "2026-12-21T02:25:25.967Z",
+  "crawledAt": "2026-12-21T15:02:04.851Z",
   "host": "en.wikipedia.org"
 }

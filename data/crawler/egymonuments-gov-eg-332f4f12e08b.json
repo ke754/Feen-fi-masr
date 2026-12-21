@@ -1,0 +1,27 @@
+{
+  "id": "crawl_332f4f12e08bd64a",
+  "title": "English",
+  "url": "https://egymonuments.gov.eg/en/monuments",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egymonuments.gov.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egymonuments.gov.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=egymonuments.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=egymonuments.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "egymonuments-gov-eg-332f4f12e08b.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "egymonuments",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T15:02:11.163Z",
+  "host": "egymonuments.gov.eg"
+}

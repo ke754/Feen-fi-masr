@@ -2,8 +2,8 @@
   "id": "bing_c09890c5660482d8",
   "title": "The home of free learning from The Open University",
   "url": "https://www.open.edu/openlearn/",
-  "description": "Everything on the multi-award winning OpenLearn is free to everyone! With hundreds of courses, articles, videos and interactives, OpenLearn has options for all. Earn a free digital badge or statement of participation on most courses. Refresh your study skills and prepare for student life.",
-  "snippet": "Everything on the multi-award winning OpenLearn is free to everyone! With hundreds of courses, articles, videos and interactives, OpenLearn has options for all. Earn a free digital badge or statement of participation on most courses. Refresh your study skills",
+  "description": "Study hundreds of free short courses, discover thousands of articles, activities, and videos, and earn digital badges and certificates.",
+  "snippet": "Study hundreds of free short courses, discover thousands of articles, activities, and videos, and earn digital badges and certificates.",
   "image": "https://www.google.com/s2/favicons?domain=www.open.edu&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=www.open.edu&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "openlearn",
     "is"
   ],
-  "crawledAt": "2026-12-21T02:15:27.805Z",
+  "crawledAt": "2026-12-21T15:02:04.838Z",
   "host": "www.open.edu"
 }

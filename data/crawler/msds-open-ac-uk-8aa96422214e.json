@@ -2,8 +2,8 @@
   "id": "bing_37a8c3ea5bcdc262",
   "title": "Sign IN - Open University",
   "url": "https://msds.open.ac.uk/signon/SAMS001_CDC.aspx",
-  "description": "The Open University is incorporated by Royal Charter (RC 000391), an exempt charity in England & Wales and a charity registered in Scotland (SC 038302). The Open University is authorised and regulated by the Financial Conduct Authority in relation to its secondary activity of credit broking.",
-  "snippet": "The Open University is incorporated by Royal Charter (RC 000391), an exempt charity in England & Wales and a charity registered in Scotland (SC 038302). The Open University is authorised and regulated by the Financial Conduct Authority in relation to its secon",
+  "description": "Find more information on our Help with signing in to OU systems page.",
+  "snippet": "Find more information on our Help with signing in to OU systems page.",
   "image": "https://www.google.com/s2/favicons?domain=msds.open.ac.uk&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=msds.open.ac.uk&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "exempt",
     "charity"
   ],
-  "crawledAt": "2026-12-21T02:15:27.805Z",
+  "crawledAt": "2026-12-21T15:02:04.838Z",
   "host": "msds.open.ac.uk"
 }

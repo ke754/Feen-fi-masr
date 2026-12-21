@@ -2,8 +2,8 @@
   "id": "bing_aef977fc2141d0a3",
   "title": "Artificial intelligence - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
-  "description": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
-  "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+  "description": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and s",
+  "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning comput",
   "image": "https://en.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "typically",
     "associated"
   ],
-  "crawledAt": "2026-12-21T02:20:23.760Z",
+  "crawledAt": "2026-12-21T15:02:04.852Z",
   "host": "en.wikipedia.org"
 }

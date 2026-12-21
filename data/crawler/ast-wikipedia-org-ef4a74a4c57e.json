@@ -2,8 +2,8 @@
   "id": "crawl_0659d98bfc84c9bb",
   "title": "Asturianu",
   "url": "https://ast.wikipedia.org/wiki/Historia_d%27Exiptu",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
   "isSafe": true,
@@ -25,6 +25,6 @@
     "tech",
     "startups"
   ],
-  "crawledAt": "2026-12-21T01:23:52.388Z",
+  "crawledAt": "2026-12-21T15:02:11.450Z",
   "host": "ast.wikipedia.org"
 }

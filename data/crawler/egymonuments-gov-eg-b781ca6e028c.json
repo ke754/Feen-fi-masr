@@ -1,0 +1,28 @@
+{
+  "id": "crawl_a05efd0517a3a5e3",
+  "title": "الدخول / التسجيل",
+  "url": "https://egymonuments.gov.eg/ar/Membership",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egymonuments.gov.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"egymonuments.gov.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=egymonuments.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=egymonuments.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "egymonuments-gov-eg-b781ca6e028c.json",
+  "source": "crawler",
+  "keywords": [
+    "الدخول",
+    "التسجيل",
+    "egymonuments",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T15:02:11.044Z",
+  "host": "egymonuments.gov.eg"
+}

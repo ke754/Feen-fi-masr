@@ -1,0 +1,26 @@
+{
+  "id": "crawl_6757cdb9eb0e3a75",
+  "title": "المواقع والمجموعات",
+  "url": "https://historybooks.org/ar/places",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"historybooks.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"historybooks.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=historybooks.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=historybooks.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "historybooks-org-6757cdb9eb0e.json",
+  "source": "crawler",
+  "keywords": [
+    "المواقع",
+    "والمجموعات",
+    "historybooks",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:02:10.821Z",
+  "host": "historybooks.org"
+}

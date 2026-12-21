@@ -1,0 +1,27 @@
+{
+  "id": "crawl_d8d8d82469e84099",
+  "title": "Alemannisch",
+  "url": "https://als.wikipedia.org/wiki/Altes_%C3%84gypten",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=als.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "als-wikipedia-org-48eb39056410.json",
+  "source": "crawler",
+  "keywords": [
+    "alemannisch",
+    "als",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T15:02:10.783Z",
+  "host": "als.wikipedia.org"
+}
