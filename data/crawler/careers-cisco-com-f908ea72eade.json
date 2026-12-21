@@ -1,0 +1,25 @@
+{
+  "id": "crawl_f908ea72eade7e2e",
+  "title": "Careers",
+  "url": "https://careers.cisco.com/global/en/home",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.cisco.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.cisco.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=careers.cisco.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=careers.cisco.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "careers-cisco-com-f908ea72eade.json",
+  "source": "crawler",
+  "keywords": [
+    "careers",
+    "cisco",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:08:30.915Z",
+  "host": "careers.cisco.com"
+}

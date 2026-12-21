@@ -1,0 +1,37 @@
+{
+  "id": "google_1d0a514b05927b18",
+  "title": "Cloud AI on AWS: Delivering Trusted Business Results - AWS",
+  "url": "https://aws.amazon.com/ai/",
+  "description": "من الشرائح المخصصة إلى الوكلاء في بيئة الإنتاج، يمنحك الذكاء الاصطناعي السحابي من AWS النماذج والأدوات والأمان التي تحتاج إليها للإنشاء بالطريقة التي تختارها. يحظى بثقة المستخدمين عبر ملايين أعباء العمل.",
+  "snippet": "From custom chips to production agents, AWS cloud AI gives you the models, tools, and security to build your way. Trusted across millions of workloads.",
+  "image": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aws-amazon-com-70810b0c9021.json",
+  "source": "google",
+  "keywords": [
+    "cloud",
+    "ai",
+    "on",
+    "aws",
+    "delivering",
+    "trusted",
+    "business",
+    "results",
+    "from",
+    "custom",
+    "chips",
+    "to",
+    "production",
+    "agents",
+    "gives"
+  ],
+  "crawledAt": "2026-12-21T17:08:28.981Z",
+  "host": "aws.amazon.com"
+}

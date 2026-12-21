@@ -2,9 +2,9 @@
   "id": "google_d41281bb1f15a654",
   "title": "How Artificial Intelligence is Improving Cloud Computing",
   "url": "https://www.geeksforgeeks.org/blogs/how-artificial-intelligence-is-improving-cloud-computing/",
-  "description": "Embedding artificial intelligence into the cloud framework helps improve data management by automating redundant tasks, identifying, sorting, and indexing different types of data, managing data transactions on the cloud, identifying any faults in the cloud infrastructure, and ultimately streamlining the whole data mana",
+  "description": "Your All-in-One Learning Portal: GeeksforGeeks is a comprehensive educational platform that empowers learners across domains-spanning computer science and programming, school education, upskilling, commerce, software tools, competitive exams, and more.",
   "snippet": "Embedding artificial intelligence into the cloud framework helps improve data management by automating redundant tasks, identifying, sorting, and indexing different types of data, managing data transactions on the cloud, identifying any faults in the cloud inf",
-  "image": "https://www.google.com/s2/favicons?domain=www.geeksforgeeks.org&sz=128",
+  "image": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/gfg_200x200-min.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.geeksforgeeks.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "data",
     "management"
   ],
-  "crawledAt": "2026-12-21T15:02:05.399Z",
+  "crawledAt": "2026-12-21T17:08:28.982Z",
   "host": "www.geeksforgeeks.org"
 }

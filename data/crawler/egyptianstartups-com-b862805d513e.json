@@ -2,7 +2,7 @@
   "id": "google_a50376beae1f3613",
   "title": "Egypt Startup Directory - Egyptian Startups",
   "url": "https://egyptianstartups.com/directory/",
-  "description": "Browse Egypt-linked companies, scale-ups, investors and ecosystem support routes.",
+  "description": "Egypt Startup Directory in context Use the interactive directory to search Egyptian startups, investors, accelerators, workspaces, education routes and mentor networks.",
   "snippet": "Egypt Startup Directory in context Use the interactive directory to search Egyptian startups, investors, accelerators, workspaces, education routes and mentor networks.",
   "image": "https://egyptianstartups.com/images/og/egyptian-startups-og.png",
   "favicon": "https://www.google.com/s2/favicons?domain=egyptianstartups.com&sz=128",
@@ -32,6 +32,6 @@
     "accelerators",
     "workspaces"
   ],
-  "crawledAt": "2026-12-21T15:07:05.299Z",
+  "crawledAt": "2026-12-21T17:08:28.760Z",
   "host": "egyptianstartups.com"
 }

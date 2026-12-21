@@ -4,7 +4,7 @@
   "url": "https://www.digitalocean.com/resources/articles/leading-ai-cloud-providers",
   "description": "Compare leading AI cloud providers offering GPU clusters, pre-trained models, and scalable infrastructure for machine learning and AI app development.",
   "snippet": "Compare leading AI cloud providers offering GPU clusters, pre-trained models, and scalable infrastructure for machine learning and AI app development.",
-  "image": "https://www.google.com/s2/favicons?domain=www.digitalocean.com&sz=128",
+  "image": "https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/compute-1(lavender).png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.digitalocean.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "pre",
     "trained"
   ],
-  "crawledAt": "2026-12-21T15:02:05.398Z",
+  "crawledAt": "2026-12-21T17:08:28.981Z",
   "host": "www.digitalocean.com"
 }

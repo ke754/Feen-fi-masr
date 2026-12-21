@@ -1,0 +1,38 @@
+{
+  "id": "google_e50151b5f34db580",
+  "title": "AI and Machine Learning Products and Services | Google Cloud",
+  "url": "https://cloud.google.com/products/ai",
+  "description": "Easy-to-use scalable AI offerings including Gemini platform, video and image analysis, speech recognition, and vision AI.",
+  "snippet": "Ready to start building with AI? Try Google Cloud's AI products and services designed for businesses and professional developers.",
+  "image": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cloud-google-com-e50151b5f34d.json",
+  "source": "google",
+  "keywords": [
+    "ai",
+    "and",
+    "machine",
+    "learning",
+    "products",
+    "services",
+    "google",
+    "cloud",
+    "ready",
+    "to",
+    "start",
+    "building",
+    "with",
+    "try",
+    "designed"
+  ],
+  "crawledAt": "2026-12-21T17:08:28.981Z",
+  "host": "cloud.google.com"
+}
