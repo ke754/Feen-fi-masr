@@ -1,0 +1,27 @@
+{
+  "id": "crawl_f9794cd2ee7efae2",
+  "title": "هيام حايك",
+  "url": "https://blog.naseej.com/author/%D9%87%D9%8A%D8%A7%D9%85-%D8%AD%D8%A7%D9%8A%D9%83",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.naseej.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.naseej.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=blog.naseej.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=blog.naseej.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "blog-naseej-com-79f72a20049f.json",
+  "source": "crawler",
+  "keywords": [
+    "هيام",
+    "حايك",
+    "blog",
+    "naseej",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:38:43.980Z",
+  "host": "blog.naseej.com"
+}

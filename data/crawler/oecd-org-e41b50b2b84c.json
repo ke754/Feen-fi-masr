@@ -1,0 +1,31 @@
+{
+  "id": "crawl_e41b50b2b84c49c0",
+  "title": "لدراسة أجرتها منظمة التعاون والتنمية الاقتصادية (OECD)،",
+  "url": "https://www.oecd.org/en/data/indicators/employment-rate-by-age-group.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.naseej.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.naseej.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.oecd.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.oecd.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "oecd-org-e41b50b2b84c.json",
+  "source": "crawler",
+  "keywords": [
+    "لدراسة",
+    "أجرتها",
+    "منظمة",
+    "التعاون",
+    "والتنمية",
+    "الاقتصادية",
+    "oecd",
+    "www",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T17:38:43.982Z",
+  "host": "www.oecd.org"
+}

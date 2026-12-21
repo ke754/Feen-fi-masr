@@ -1,0 +1,29 @@
+{
+  "id": "crawl_bc9b87265a486479",
+  "title": "البحث عن أسماء النطاقات",
+  "url": "https://ae.godaddy.com/ar/domains",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.godaddy.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.godaddy.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=ae.godaddy.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ae.godaddy.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ae-godaddy-com-bc9b87265a48.json",
+  "source": "crawler",
+  "keywords": [
+    "البحث",
+    "عن",
+    "أسماء",
+    "النطاقات",
+    "ae",
+    "godaddy",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T17:38:44.703Z",
+  "host": "ae.godaddy.com"
+}

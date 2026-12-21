@@ -1,0 +1,26 @@
+{
+  "id": "crawl_82e3fa7f4e548f3d",
+  "title": "رواد الأعمال",
+  "url": "https://arabfounders.net/category/entrepreneurs/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arabfounders.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arabfounders.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=arabfounders.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=arabfounders.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "arabfounders-net-25111e30ad43.json",
+  "source": "crawler",
+  "keywords": [
+    "رواد",
+    "الأعمال",
+    "arabfounders",
+    "net"
+  ],
+  "crawledAt": "2026-12-21T17:38:43.972Z",
+  "host": "arabfounders.net"
+}

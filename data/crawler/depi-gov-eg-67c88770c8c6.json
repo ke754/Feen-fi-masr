@@ -1,0 +1,29 @@
+{
+  "id": "crawl_c6bf8e23c7e73156",
+  "title": "مبادرة \"مصر الرقمية\"",
+  "url": "https://depi.gov.eg/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.naseej.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.naseej.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=depi.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=depi.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "depi-gov-eg-67c88770c8c6.json",
+  "source": "crawler",
+  "keywords": [
+    "مبادرة",
+    "مصر",
+    "الرقمية",
+    "depi",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T17:38:43.982Z",
+  "host": "depi.gov.eg"
+}

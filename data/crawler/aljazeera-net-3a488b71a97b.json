@@ -1,9 +1,9 @@
 {
   "id": "bing_b782ee3bbd7100a0",
-  "title": "أخبار العالم - الجزيرة نت",
+  "title": "أخبار",
   "url": "https://www.aljazeera.net/news/",
-  "description": "ابقَ على اطلاعٍ مع أحدث التحديثات حول أخبار من قبل الجزيرة. استكشف المقالات العميقة والتحليلات وأخبار اللحظة، برعاية فريقنا المكرس من الصحفيين.",
-  "snippet": "ابقَ على اطلاعٍ مع أحدث التحديثات حول أخبار من قبل الجزيرة. استكشف المقالات العميقة والتحليلات وأخبار اللحظة، برعاية فريقنا المكرس من الصحفيين.",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.aljazeera.net\".",
   "image": "https://www.aljazeera.net/images/aljazeera-arabic-social-preview-v2.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.aljazeera.net&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "استكشف",
     "المقالات"
   ],
-  "crawledAt": "2026-12-21T17:23:28.264Z",
+  "crawledAt": "2026-12-21T17:38:43.989Z",
   "host": "www.aljazeera.net"
 }

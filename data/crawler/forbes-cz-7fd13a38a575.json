@@ -1,0 +1,26 @@
+{
+  "id": "crawl_1b357635ef70a9ec",
+  "title": "Forbes Czech",
+  "url": "http://www.forbes.cz/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.forbesmiddleeast.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.forbesmiddleeast.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.forbes.cz&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.forbes.cz&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "forbes-cz-7fd13a38a575.json",
+  "source": "crawler",
+  "keywords": [
+    "forbes",
+    "czech",
+    "www",
+    "cz"
+  ],
+  "crawledAt": "2026-12-21T17:38:44.191Z",
+  "host": "www.forbes.cz"
+}
