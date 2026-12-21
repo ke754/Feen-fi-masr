@@ -1,0 +1,38 @@
+{
+  "id": "bing_098fcbfbfc08929a",
+  "title": "Microsoft Edge Add-ons - bing+related+search+version",
+  "url": "https://microsoftedge.microsoft.com/addons/search/bing+related+search+version",
+  "description": "Make Microsoft Edge your own with extensions that help you personalize the browser and be more productive.",
+  "snippet": "This Extension can provide a more convenient and efficient bing search experience.",
+  "image": "https://www.google.com/s2/favicons?domain=microsoftedge.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=microsoftedge.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoftedge-microsoft-com-098fcbfbfc08.json",
+  "source": "bing",
+  "keywords": [
+    "microsoft",
+    "edge",
+    "add",
+    "ons",
+    "bing",
+    "related",
+    "search",
+    "version",
+    "this",
+    "extension",
+    "can",
+    "provide",
+    "more",
+    "convenient",
+    "and"
+  ],
+  "crawledAt": "2026-12-21T00:52:25.788Z",
+  "host": "microsoftedge.microsoft.com"
+}
