@@ -1,0 +1,38 @@
+{
+  "id": "bing_c07a5c71c0826a5e",
+  "title": "Use a security key for 2-Step Verification - Google Help",
+  "url": "https://support.google.com/accounts/answer/6103523?hl=en&co=GENIE.Platform%3DDesktop",
+  "description": "Security keys can be used with 2-Step Verification to help you keep hackers out of your Google Account. Your security key can help speed up the process of adding some trusted Google Account authenti",
+  "snippet": "Security keys can be used with 2-Step Verification to help you keep hackers out of your Google Account.",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-1301088060c8.json",
+  "source": "bing",
+  "keywords": [
+    "use",
+    "security",
+    "key",
+    "for",
+    "step",
+    "verification",
+    "google",
+    "help",
+    "keys",
+    "can",
+    "be",
+    "used",
+    "with",
+    "to",
+    "you"
+  ],
+  "crawledAt": "2026-12-21T01:55:23.845Z",
+  "host": "support.google.com"
+}
