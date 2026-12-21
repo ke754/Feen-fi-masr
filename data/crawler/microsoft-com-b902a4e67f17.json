@@ -1,0 +1,38 @@
+{
+  "id": "bing_b902a4e67f17e2ec",
+  "title": "Download Windows 11 - microsoft.com",
+  "url": "https://www.microsoft.com/en-us/software-download/windows11",
+  "description": "There are 3 options below for installing or creating Windows 11 media. Check out each one to determine the best option for you. Before installing, check the Windows release information status for known issues that may affect your device. If you’re running a prior version of Windows, see the Upgrade to Windows 11:FAQ fo",
+  "snippet": "There are 3 options below for installing or creating Windows 11 media. Check out each one to determine the best option for you. Before installing, check the Windows release information status for known issues that may affect your device. If you’re running a pr",
+  "image": "https://www.microsoft.com/favicon.ico?v2",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-b902a4e67f17.json",
+  "source": "bing",
+  "keywords": [
+    "download",
+    "windows",
+    "11",
+    "microsoft",
+    "com",
+    "there",
+    "are",
+    "options",
+    "below",
+    "for",
+    "installing",
+    "or",
+    "creating",
+    "media",
+    "check"
+  ],
+  "crawledAt": "2026-12-21T00:50:59.525Z",
+  "host": "www.microsoft.com"
+}
