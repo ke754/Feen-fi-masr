@@ -1,0 +1,25 @@
+{
+  "id": "crawl_d52ce84a509f3ecf",
+  "title": "المدونة",
+  "url": "https://arabicaccountant.com/%d8%a7%d9%84%d9%85%d8%af%d9%88%d9%86%d8%a9/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arabicaccountant.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"arabicaccountant.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=arabicaccountant.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=arabicaccountant.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "arabicaccountant-com-9d14a87ce3a1.json",
+  "source": "crawler",
+  "keywords": [
+    "المدونة",
+    "arabicaccountant",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T16:28:32.213Z",
+  "host": "arabicaccountant.com"
+}
