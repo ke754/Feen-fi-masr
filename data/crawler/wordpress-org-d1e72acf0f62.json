@@ -1,0 +1,24 @@
+{
+  "id": "crawl_31368c20a9917549",
+  "title": "WordPress",
+  "url": "https://wordpress.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elfareid.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elfareid.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=wordpress.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=wordpress.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wordpress-org-d1e72acf0f62.json",
+  "source": "crawler",
+  "keywords": [
+    "wordpress",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T14:47:24.962Z",
+  "host": "wordpress.org"
+}

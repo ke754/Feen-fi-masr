@@ -1,0 +1,26 @@
+{
+  "id": "crawl_6d70904ba87a2fc1",
+  "title": "من نحن",
+  "url": "https://moba.eg/%D9%85%D9%86-%D9%86%D8%AD%D9%86-moba-furniture/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"moba.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"moba.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=moba.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=moba.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "moba-eg-69a55cffd72c.json",
+  "source": "crawler",
+  "keywords": [
+    "من",
+    "نحن",
+    "moba",
+    "eg"
+  ],
+  "crawledAt": "2026-12-21T14:47:25.070Z",
+  "host": "moba.eg"
+}

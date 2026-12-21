@@ -1,0 +1,26 @@
+{
+  "id": "crawl_97ecc0a2385e7d42",
+  "title": "الأكثر مبيعاً",
+  "url": "https://furnoova.com/collections/best-seller",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"furnoova.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"furnoova.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=furnoova.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=furnoova.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "furnoova-com-97ecc0a2385e.json",
+  "source": "crawler",
+  "keywords": [
+    "الأكثر",
+    "مبيعا",
+    "furnoova",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:47:25.215Z",
+  "host": "furnoova.com"
+}

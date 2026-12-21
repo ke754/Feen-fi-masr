@@ -1,0 +1,25 @@
+{
+  "id": "crawl_f68818df8ac1ac21",
+  "title": "الخدمات",
+  "url": "https://elfareid.com/index.php/services/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elfareid.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elfareid.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=elfareid.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=elfareid.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "elfareid-com-4211eaeed7f9.json",
+  "source": "crawler",
+  "keywords": [
+    "الخدمات",
+    "elfareid",
+    "com"
+  ],
+  "crawledAt": "2026-12-21T14:47:24.961Z",
+  "host": "elfareid.com"
+}
