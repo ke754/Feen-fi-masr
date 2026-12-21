@@ -1,0 +1,25 @@
+{
+  "id": "crawl_b6b323e8161e3705",
+  "title": "Privacy",
+  "url": "https://aternos.gmbh/en/aternos/privacy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=aternos.gmbh&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aternos.gmbh&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aternos-gmbh-b6b323e8161e.json",
+  "source": "crawler",
+  "keywords": [
+    "privacy",
+    "aternos",
+    "gmbh"
+  ],
+  "crawledAt": "2026-12-21T01:35:57.584Z",
+  "host": "aternos.gmbh"
+}

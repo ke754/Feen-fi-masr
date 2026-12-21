@@ -1,0 +1,37 @@
+{
+  "id": "bing_b5dadb09eb92fe43",
+  "title": "Create a free Minecraft server – Aternos | Help center",
+  "url": "https://support.aternos.org/en/1023-create-a-free-minecraft-server",
+  "description": "Create your own free Minecraft server on Aternos, start it and join it with your friends in a few minutes.",
+  "snippet": "What is Aternos? Aternos lets you play Minecraft together with your friends on your own Java or Bedrock server. Create a vanilla …قراءة المزيد",
+  "image": "https://support.aternos.org/media/8a5127c808a84ce655d400e065e194a96825eaf61f3092dfe0d232ca617e145e.jpg",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-aternos-org-b5dadb09eb92.json",
+  "source": "bing",
+  "keywords": [
+    "create",
+    "free",
+    "minecraft",
+    "server",
+    "aternos",
+    "help",
+    "center",
+    "what",
+    "is",
+    "lets",
+    "you",
+    "play",
+    "together",
+    "with",
+    "your"
+  ],
+  "crawledAt": "2026-12-21T01:35:35.884Z",
+  "host": "support.aternos.org"
+}

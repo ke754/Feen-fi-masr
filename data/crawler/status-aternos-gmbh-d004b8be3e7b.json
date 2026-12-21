@@ -1,0 +1,28 @@
+{
+  "id": "crawl_5905de0eadbca041",
+  "title": "All systems operational",
+  "url": "https://status.aternos.gmbh/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=status.aternos.gmbh&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=status.aternos.gmbh&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "status-aternos-gmbh-d004b8be3e7b.json",
+  "source": "crawler",
+  "keywords": [
+    "all",
+    "systems",
+    "operational",
+    "status",
+    "aternos",
+    "gmbh"
+  ],
+  "crawledAt": "2026-12-21T01:35:57.569Z",
+  "host": "status.aternos.gmbh"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bing_cb1e62e76095ce26",
+  "title": "Connect to your server – Aternos | Help center",
+  "url": "https://support.aternos.org/en/1052-connect-to-your-server",
+  "description": "Find your server address, learn how to join your own or a friend",
+  "snippet": "Find your server address, learn how to join your own or a friend's Aternos in Minecraft and fix the most common connection problems.",
+  "image": "https://support.aternos.org/media/036b0caba5d307de178d28f567b8eae4b577d3a3f3433283d4cc0551eaa3a87c.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-aternos-org-cb1e62e76095.json",
+  "source": "bing",
+  "keywords": [
+    "connect",
+    "to",
+    "your",
+    "server",
+    "aternos",
+    "help",
+    "center",
+    "find",
+    "address",
+    "learn",
+    "how",
+    "join",
+    "own",
+    "or",
+    "friend"
+  ],
+  "crawledAt": "2026-12-21T01:35:35.885Z",
+  "host": "support.aternos.org"
+}

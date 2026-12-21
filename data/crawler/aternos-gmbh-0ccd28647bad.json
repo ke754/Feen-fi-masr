@@ -1,0 +1,25 @@
+{
+  "id": "crawl_c367ff709d2361f5",
+  "title": "Company",
+  "url": "https://aternos.gmbh/en/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=aternos.gmbh&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aternos.gmbh&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aternos-gmbh-0ccd28647bad.json",
+  "source": "crawler",
+  "keywords": [
+    "company",
+    "aternos",
+    "gmbh"
+  ],
+  "crawledAt": "2026-12-21T01:35:57.571Z",
+  "host": "aternos.gmbh"
+}

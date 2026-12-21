@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b4964f57f8e80b5e",
+  "title": "Get started!",
+  "url": "https://support.aternos.org/en/category/get-started",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-aternos-org-b4964f57f8e8.json",
+  "source": "crawler",
+  "keywords": [
+    "get",
+    "started",
+    "support",
+    "aternos",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:35:57.570Z",
+  "host": "support.aternos.org"
+}

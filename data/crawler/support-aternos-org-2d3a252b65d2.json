@@ -1,0 +1,28 @@
+{
+  "id": "crawl_2d3a252b65d2d56b",
+  "title": "contact our support team",
+  "url": "https://support.aternos.org/en/1048-contact-support",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-aternos-org-2d3a252b65d2.json",
+  "source": "crawler",
+  "keywords": [
+    "contact",
+    "our",
+    "support",
+    "team",
+    "aternos",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:35:57.571Z",
+  "host": "support.aternos.org"
+}

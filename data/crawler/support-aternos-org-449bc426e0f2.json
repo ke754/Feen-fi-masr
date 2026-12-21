@@ -1,0 +1,37 @@
+{
+  "id": "bing_3f41d79d94bfc8c6",
+  "title": "Connect to your server – Aternos | Help Center",
+  "url": "https://support.aternos.org/hc/en-us/articles/360026805072-Connect-to-your-server",
+  "description": "Find your server address, learn how to join your own or a friend",
+  "snippet": "When you enter a domain like example.aternos.me in your browser or Minecraft client, your computer looks up the name to find the …قراءة المزيد",
+  "image": "https://support.aternos.org/media/036b0caba5d307de178d28f567b8eae4b577d3a3f3433283d4cc0551eaa3a87c.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-aternos-org-449bc426e0f2.json",
+  "source": "bing",
+  "keywords": [
+    "connect",
+    "to",
+    "your",
+    "server",
+    "aternos",
+    "help",
+    "center",
+    "when",
+    "you",
+    "enter",
+    "domain",
+    "like",
+    "example",
+    "me",
+    "in"
+  ],
+  "crawledAt": "2026-12-21T01:35:35.885Z",
+  "host": "support.aternos.org"
+}

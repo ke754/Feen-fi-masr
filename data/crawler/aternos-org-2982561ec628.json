@@ -1,0 +1,25 @@
+{
+  "id": "crawl_7f63b185228ded0d",
+  "title": "Server",
+  "url": "https://aternos.org/server/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"support.aternos.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=aternos.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "aternos-org-2982561ec628.json",
+  "source": "crawler",
+  "keywords": [
+    "server",
+    "aternos",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T01:35:57.571Z",
+  "host": "aternos.org"
+}
