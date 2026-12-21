@@ -1,0 +1,28 @@
+{
+  "id": "crawl_c0ed328548a8fdcd",
+  "title": "بوابة الدول الأعضاء",
+  "url": "https://www.unesco.org/en/member-states-portal",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.unesco.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.unesco.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.unesco.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.unesco.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "unesco-org-c0ed328548a8.json",
+  "source": "crawler",
+  "keywords": [
+    "بوابة",
+    "الدول",
+    "الأعضاء",
+    "www",
+    "unesco",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:04:00.043Z",
+  "host": "www.unesco.org"
+}

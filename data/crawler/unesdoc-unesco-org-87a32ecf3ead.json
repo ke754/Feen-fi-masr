@@ -1,0 +1,27 @@
+{
+  "id": "crawl_87a32ecf3ead8fe3",
+  "title": "For students",
+  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000391105",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.unesco.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.unesco.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=unesdoc.unesco.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=unesdoc.unesco.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "unesdoc-unesco-org-87a32ecf3ead.json",
+  "source": "crawler",
+  "keywords": [
+    "for",
+    "students",
+    "unesdoc",
+    "unesco",
+    "org"
+  ],
+  "crawledAt": "2026-12-21T19:04:00.044Z",
+  "host": "unesdoc.unesco.org"
+}
