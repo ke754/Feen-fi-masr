@@ -1,0 +1,37 @@
+{
+  "id": "google_f2ff09e896408db4",
+  "title": "historyBook — آثار مصر ومتاحفها وتاريخها",
+  "url": "https://historybooks.org/ar/",
+  "description": "استكشف 23 حقبة تاريخية و104 أثرًا ومتحفًا و6 موقع تراث عالمي لليونسكو في جميع أنحاء مصر — أرشيف واحد نظيف وسريع وقابل للبحث.",
+  "snippet": "استكشف 23 حقبة تاريخية و104 أثرًا ومتحفًا و6 موقع تراث عالمي لليونسكو في جميع أنحاء مصر — أرشيف واحد نظيف وسريع وقابل للبحث.",
+  "image": "https://historybooks.org/og-default.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=historybooks.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "historybooks-org-75c85c140256.json",
+  "source": "google",
+  "keywords": [
+    "historybook",
+    "آثار",
+    "مصر",
+    "ومتاحفها",
+    "وتاريخها",
+    "استكشف",
+    "23",
+    "حقبة",
+    "تاريخية",
+    "و104",
+    "أثرا",
+    "ومتحفا",
+    "و6",
+    "موقع",
+    "تراث"
+  ],
+  "crawledAt": "2026-12-21T00:33:56.769Z",
+  "host": "historybooks.org"
+}
