@@ -1,0 +1,38 @@
+{
+  "id": "bing_1ad26d0cb0e56d99",
+  "title": "نيج - ويكيبيديا",
+  "url": "https://arz.m.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC",
+  "description": "الصفحه دى فيها تقاوى مقاله, و انت ممكن تساعد ويكيپيديا مصرى علشان تكبرها.",
+  "snippet": "الصفحه دى فيها تقاوى مقاله, و انت ممكن تساعد ويكيپيديا مصرى علشان تكبرها.",
+  "image": "https://www.google.com/s2/favicons?domain=arz.m.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=arz.m.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "arz-m-wikipedia-org-c49261dfc98b.json",
+  "source": "bing",
+  "keywords": [
+    "نيج",
+    "ويكيبيديا",
+    "الصفحه",
+    "دى",
+    "فيها",
+    "تقاوى",
+    "مقاله",
+    "انت",
+    "ممكن",
+    "تساعد",
+    "ويكيپيديا",
+    "مصرى",
+    "علشان",
+    "تكبرها",
+    "arz"
+  ],
+  "crawledAt": "2026-12-21T14:17:16.950Z",
+  "host": "arz.m.wikipedia.org"
+}
