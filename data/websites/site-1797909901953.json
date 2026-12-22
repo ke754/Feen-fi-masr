@@ -1,0 +1,19 @@
+{
+  "id": "site-1797909901953",
+  "title": "coolkilledos",
+  "url": "https://coolkilledos.vercel.app",
+  "description": "نظام تشغيل كامل في الويب",
+  "category": "نظام تشغيل",
+  "status": "active",
+  "statusLabel": "نشط ومتاح 🚀",
+  "icon": "🌐",
+  "thumbnail": "",
+  "isFeatured": true,
+  "tags": [
+    "React",
+    "Cloud",
+    "Fast"
+  ],
+  "updatedAt": "2026-12-22T03:25:00.684Z",
+  "createdAt": "2026-12-22T03:25:01.953Z"
+}
