@@ -1,0 +1,19 @@
+{
+  "id": "site-1797909746496",
+  "title": "CoolVault",
+  "url": "https://coolvault.vercel.app",
+  "description": "نظام التخزين السحابي المشفر",
+  "category": "تخزين السحابي",
+  "status": "active",
+  "statusLabel": "نشط ومتاح 🚀",
+  "icon": "☁️🗄️",
+  "thumbnail": "",
+  "isFeatured": false,
+  "tags": [
+    "React",
+    "Cloud",
+    "Fast"
+  ],
+  "updatedAt": "2026-12-22T03:22:25.332Z",
+  "createdAt": "2026-12-22T03:22:26.496Z"
+}
