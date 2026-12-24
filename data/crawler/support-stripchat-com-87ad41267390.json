@@ -1,0 +1,28 @@
+{
+  "id": "crawl_1ad9473ec7d2f558",
+  "title": "لديّ أسئلة متبقية",
+  "url": "https://support.stripchat.com/hc/en-us/articles/15306146976145-Basic-Tour-for-Users",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.stripchat.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.stripchat.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.stripchat.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.stripchat.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-stripchat-com-87ad41267390.json",
+  "source": "crawler",
+  "keywords": [
+    "لدي",
+    "أسئلة",
+    "متبقية",
+    "support",
+    "stripchat",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:56:16.973Z",
+  "host": "support.stripchat.com"
+}

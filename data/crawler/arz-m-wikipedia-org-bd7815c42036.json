@@ -1,0 +1,38 @@
+{
+  "id": "bing_b4e82f9ae7ea4e9f",
+  "title": "بيبى بيل - ويكيبيديا",
+  "url": "https://arz.m.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A8%D9%89_%D8%A8%D9%8A%D9%84",
+  "description": "بيبى بيل من مواليد يوم 26 يناير سنة 1943 فى بوينوس ايريس, ماتت فى 24 يناير سنة 2000.",
+  "snippet": "بيبى بيل من مواليد يوم 26 يناير سنة 1943 فى بوينوس ايريس, ماتت فى 24 يناير سنة 2000.",
+  "image": "https://arz.m.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=arz.m.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "arz-m-wikipedia-org-bd7815c42036.json",
+  "source": "bing",
+  "keywords": [
+    "بيبى",
+    "بيل",
+    "ويكيبيديا",
+    "من",
+    "مواليد",
+    "يوم",
+    "26",
+    "يناير",
+    "سنة",
+    "1943",
+    "فى",
+    "بوينوس",
+    "ايريس",
+    "ماتت",
+    "24"
+  ],
+  "crawledAt": "2026-12-24T03:56:15.216Z",
+  "host": "arz.m.wikipedia.org"
+}

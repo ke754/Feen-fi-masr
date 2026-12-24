@@ -1,0 +1,25 @@
+{
+  "id": "crawl_482814f74ab7c143",
+  "title": "المدونة",
+  "url": "https://stripchat.com/blog/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.stripchat.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.stripchat.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=stripchat.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stripchat.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stripchat-com-6b0c656f63b7.json",
+  "source": "crawler",
+  "keywords": [
+    "المدونة",
+    "stripchat",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:56:16.971Z",
+  "host": "stripchat.com"
+}
