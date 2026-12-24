@@ -1,0 +1,27 @@
+{
+  "id": "crawl_0330f2819ceed655",
+  "title": "مدونتنا",
+  "url": "https://telmidh-tn.blogspot.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "image": "https://www.google.com/s2/favicons?domain=telmidh-tn.blogspot.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=telmidh-tn.blogspot.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "telmidh-tn-blogspot-com-8cf56a718e83.json",
+  "source": "crawler",
+  "keywords": [
+    "مدونتنا",
+    "telmidh",
+    "tn",
+    "blogspot",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.299Z",
+  "host": "telmidh-tn.blogspot.com"
+}

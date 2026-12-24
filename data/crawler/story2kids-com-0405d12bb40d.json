@@ -1,0 +1,26 @@
+{
+  "id": "crawl_7c894f5904f5de20",
+  "title": "تعليم",
+  "url": "https://www.story2kids.com/search/label/%D8%AA%D8%B9%D9%84%D9%8A%D9%85",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.story2kids.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.story2kids.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.story2kids.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.story2kids.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "story2kids-com-0405d12bb40d.json",
+  "source": "crawler",
+  "keywords": [
+    "تعليم",
+    "www",
+    "story2kids",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.132Z",
+  "host": "www.story2kids.com"
+}

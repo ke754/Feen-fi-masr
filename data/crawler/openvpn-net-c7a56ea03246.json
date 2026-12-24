@@ -1,0 +1,26 @@
+{
+  "id": "crawl_6ffd393615142580",
+  "title": "Read Why",
+  "url": "https://openvpn.net/product-comparison/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openvpn.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openvpn.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=openvpn.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=openvpn.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "openvpn-net-c7a56ea03246.json",
+  "source": "crawler",
+  "keywords": [
+    "read",
+    "why",
+    "openvpn",
+    "net"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.858Z",
+  "host": "openvpn.net"
+}

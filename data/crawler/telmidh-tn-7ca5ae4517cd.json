@@ -1,0 +1,26 @@
+{
+  "id": "crawl_106fee84bf820c4a",
+  "title": "من نحن",
+  "url": "https://telmidh.tn/qui-sommes-nous/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "image": "https://www.google.com/s2/favicons?domain=telmidh.tn&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=telmidh.tn&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "telmidh-tn-7ca5ae4517cd.json",
+  "source": "crawler",
+  "keywords": [
+    "من",
+    "نحن",
+    "telmidh",
+    "tn"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.299Z",
+  "host": "telmidh.tn"
+}

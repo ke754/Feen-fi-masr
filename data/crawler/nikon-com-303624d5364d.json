@@ -1,0 +1,37 @@
+{
+  "id": "crawl_e8ce048a1d97971c",
+  "title": "{\"@type\":\"ImageObject\",\"url\":\"https://www.theopen.com/-/media/images/logos/patrons-logos/logo-nikon.png\",\"alternateName\":\"Nikon Logo\"}",
+  "url": "https://www.nikon.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.theopen.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.theopen.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.nikon.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.nikon.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "nikon-com-303624d5364d.json",
+  "source": "crawler",
+  "keywords": [
+    "type",
+    "imageobject",
+    "url",
+    "https",
+    "www",
+    "theopen",
+    "com",
+    "media",
+    "images",
+    "logos",
+    "patrons",
+    "logo",
+    "nikon",
+    "png",
+    "alternatename"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.924Z",
+  "host": "www.nikon.com"
+}

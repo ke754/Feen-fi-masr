@@ -1,0 +1,25 @@
+{
+  "id": "crawl_265295a9a4f2c04a",
+  "title": "Pinterest",
+  "url": "https://www.pinterest.com/telmidhtn/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.pinterest.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.pinterest.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "pinterest-com-c056e1774d94.json",
+  "source": "crawler",
+  "keywords": [
+    "pinterest",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.299Z",
+  "host": "www.pinterest.com"
+}

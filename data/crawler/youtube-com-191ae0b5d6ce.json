@@ -1,0 +1,29 @@
+{
+  "id": "crawl_898c23ab387dbb8e",
+  "title": "سنويت والأقزام السبعة",
+  "url": "https://www.youtube.com/watch?v=Duc1OtPoBO4",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.story2kids.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.story2kids.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-191ae0b5d6ce.json",
+  "source": "crawler",
+  "keywords": [
+    "سنويت",
+    "والأقزام",
+    "السبعة",
+    "www",
+    "youtube",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.133Z",
+  "host": "www.youtube.com"
+}

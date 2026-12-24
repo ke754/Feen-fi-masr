@@ -1,0 +1,27 @@
+{
+  "id": "crawl_e180afd4e39a115a",
+  "title": "اتصل بنا",
+  "url": "https://www.alnaajih.com/p/call-us.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.alnaajih.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.alnaajih.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.alnaajih.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.alnaajih.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "alnaajih-com-e180afd4e39a.json",
+  "source": "crawler",
+  "keywords": [
+    "اتصل",
+    "بنا",
+    "www",
+    "alnaajih",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:17.703Z",
+  "host": "www.alnaajih.com"
+}

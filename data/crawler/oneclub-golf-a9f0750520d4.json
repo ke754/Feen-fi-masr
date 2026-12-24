@@ -1,0 +1,26 @@
+{
+  "id": "crawl_e13f1a7184cabb88",
+  "title": "ONE CLUB ONE CLUB",
+  "url": "https://oneclub.golf/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.theopen.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.theopen.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=oneclub.golf&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=oneclub.golf&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "oneclub-golf-a9f0750520d4.json",
+  "source": "crawler",
+  "keywords": [
+    "one",
+    "club",
+    "oneclub",
+    "golf"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.924Z",
+  "host": "oneclub.golf"
+}

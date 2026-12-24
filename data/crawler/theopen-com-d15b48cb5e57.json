@@ -4,7 +4,7 @@
   "url": "https://www.theopen.com/",
   "description": "Get the latest news and videos from The Open Championship, golf's original major. The 155th Open will take place at St Andrews from 11-18 July 2027.",
   "snippet": "Get the latest news and videos from The Open Championship, golf's original major. The 155th Open will take place at St Andrews from 11-18 July 2027.",
-  "image": "https://www.google.com/s2/favicons?domain=www.theopen.com&sz=128",
+  "image": "https://www.theopen.com/-/media/images/logos/TheOpen_Poster.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.theopen.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "will",
     "take"
   ],
-  "crawledAt": "2026-12-21T20:22:50.097Z",
+  "crawledAt": "2026-12-24T03:46:15.229Z",
   "host": "www.theopen.com"
 }

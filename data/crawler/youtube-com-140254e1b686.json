@@ -1,0 +1,27 @@
+{
+  "id": "crawl_140254e1b68649d3",
+  "title": "Youtube",
+  "url": "https://www.youtube.com/@telmidh-tn",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"telmidh.tn\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-140254e1b686.json",
+  "source": "crawler",
+  "keywords": [
+    "youtube",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.299Z",
+  "host": "www.youtube.com"
+}

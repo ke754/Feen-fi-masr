@@ -1,0 +1,25 @@
+{
+  "id": "crawl_07882afb509fd42c",
+  "title": "R&A TV",
+  "url": "https://www.randa.tv/home",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.theopen.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.theopen.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.randa.tv&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.randa.tv&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "randa-tv-07882afb509f.json",
+  "source": "crawler",
+  "keywords": [
+    "tv",
+    "www",
+    "randa"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.924Z",
+  "host": "www.randa.tv"
+}

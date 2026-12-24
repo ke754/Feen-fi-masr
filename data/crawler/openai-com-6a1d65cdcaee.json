@@ -1,0 +1,25 @@
+{
+  "id": "crawl_d97fbf5ffb042cfa",
+  "title": "Business",
+  "url": "https://openai.com/business/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openai.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openai.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "openai-com-6a1d65cdcaee.json",
+  "source": "crawler",
+  "keywords": [
+    "business",
+    "openai",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.933Z",
+  "host": "openai.com"
+}

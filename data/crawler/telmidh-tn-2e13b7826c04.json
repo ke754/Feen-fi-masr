@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0abaa8e1d6755db4",
+  "title": "موقع تلميذ",
+  "url": "https://telmidh.tn/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"kisas.telmidh.tn\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"kisas.telmidh.tn\".",
+  "image": "https://www.google.com/s2/favicons?domain=telmidh.tn&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=telmidh.tn&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "telmidh-tn-2e13b7826c04.json",
+  "source": "crawler",
+  "keywords": [
+    "موقع",
+    "تلميذ",
+    "telmidh",
+    "tn"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.742Z",
+  "host": "telmidh.tn"
+}

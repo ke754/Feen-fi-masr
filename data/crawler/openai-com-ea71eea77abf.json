@@ -1,0 +1,25 @@
+{
+  "id": "crawl_0f6a23dfe3ba7ab1",
+  "title": "Research",
+  "url": "https://openai.com/research/index/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openai.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openai.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "openai-com-ea71eea77abf.json",
+  "source": "crawler",
+  "keywords": [
+    "research",
+    "openai",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.933Z",
+  "host": "openai.com"
+}

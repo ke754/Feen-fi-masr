@@ -1,0 +1,27 @@
+{
+  "id": "crawl_d4c8353175dbf5c1",
+  "title": "قصص تلميذ",
+  "url": "https://kisas.telmidh.tn/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"kisas.telmidh.tn\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"kisas.telmidh.tn\".",
+  "image": "https://www.google.com/s2/favicons?domain=kisas.telmidh.tn&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=kisas.telmidh.tn&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "kisas-telmidh-tn-f311d43ccdd6.json",
+  "source": "crawler",
+  "keywords": [
+    "قصص",
+    "تلميذ",
+    "kisas",
+    "telmidh",
+    "tn"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.741Z",
+  "host": "kisas.telmidh.tn"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_5bb997bb87cbd736",
+  "title": "Sign In",
+  "url": "https://myaccount.openvpn.com/signin/product-select",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openvpn.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openvpn.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=myaccount.openvpn.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=myaccount.openvpn.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "myaccount-openvpn-com-5bb997bb87cb.json",
+  "source": "crawler",
+  "keywords": [
+    "sign",
+    "in",
+    "myaccount",
+    "openvpn",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:46:18.858Z",
+  "host": "myaccount.openvpn.com"
+}

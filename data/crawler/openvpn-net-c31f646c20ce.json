@@ -1,0 +1,37 @@
+{
+  "id": "bing_8d1fa86a4a7bfd97",
+  "title": "OpenVPN Connect - VPN For Your Operating System | OpenVPN",
+  "url": "https://openvpn.net/client/",
+  "description": "Download the official OpenVPN Connect client VPN software for your operating system, developed and maintained by our experts. Get started with our VPN software.",
+  "snippet": "Download the official OpenVPN Connect client VPN software for your operating system, developed and maintained by our experts. Get started with our VPN software.",
+  "image": "https://openvpn.net/og-image.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=openvpn.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "openvpn-net-c31f646c20ce.json",
+  "source": "bing",
+  "keywords": [
+    "openvpn",
+    "connect",
+    "vpn",
+    "for",
+    "your",
+    "operating",
+    "system",
+    "download",
+    "the",
+    "official",
+    "client",
+    "software",
+    "developed",
+    "and",
+    "maintained"
+  ],
+  "crawledAt": "2026-12-24T03:46:15.229Z",
+  "host": "openvpn.net"
+}
