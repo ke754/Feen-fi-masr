@@ -1,0 +1,37 @@
+{
+  "id": "bing_c5f4bc662f1f051e",
+  "title": "Help Center",
+  "url": "https://help.instagram.com/",
+  "description": "Find answers to your questions and get help with Instagram features, account settings, privacy, and more at the Help Center.",
+  "snippet": "Find answers to your questions and get help with Instagram features, account settings, privacy, and more at the Help Center.",
+  "image": "https://static.xx.fbcdn.net/rsrc.php/yr/r/rzWiSjZRxk5.webp",
+  "favicon": "https://www.google.com/s2/favicons?domain=help.instagram.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "help-instagram-com-639211953949.json",
+  "source": "bing",
+  "keywords": [
+    "help",
+    "center",
+    "find",
+    "answers",
+    "to",
+    "your",
+    "questions",
+    "and",
+    "get",
+    "with",
+    "instagram",
+    "features",
+    "account",
+    "settings",
+    "privacy"
+  ],
+  "crawledAt": "2026-12-24T23:05:52.935Z",
+  "host": "help.instagram.com"
+}

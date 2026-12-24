@@ -2,8 +2,8 @@
   "id": "bing_c321e8fc41d5966b",
   "title": "Instagram",
   "url": "https://platform.instagram.com/",
-  "description": "Create an account or log in to Instagram - Share what you're into with the people who get you.",
-  "snippet": "Create an account or log in to Instagram - Share what you're into with the people who get you.",
+  "description": "يمكنك إنشاء حساب أو تسجيل الدخول إلى Instagram - شارك ما يهمك مع الأشخاص الذين يفهمونك.",
+  "snippet": "Forgot password? Create an account or log in to Instagram - Share what you're into with the people who get you.",
   "image": "https://static.cdninstagram.com/rsrc.php/v4/yD/r/R0fBIMurK8v.png",
   "favicon": "https://www.google.com/s2/favicons?domain=platform.instagram.com&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "with",
     "the"
   ],
-  "crawledAt": "2026-12-21T00:36:28.269Z",
+  "crawledAt": "2026-12-24T23:05:52.935Z",
   "host": "platform.instagram.com"
 }
