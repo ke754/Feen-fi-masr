@@ -1,0 +1,27 @@
+{
+  "id": "crawl_66b98a01f85f8260",
+  "title": "COVID-19",
+  "url": "https://it.ccm.net/faq/s/covid",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"it.ccm.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"it.ccm.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=it.ccm.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=it.ccm.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "it-ccm-net-66b98a01f85f.json",
+  "source": "crawler",
+  "keywords": [
+    "covid",
+    "19",
+    "it",
+    "ccm",
+    "net"
+  ],
+  "crawledAt": "2026-12-24T03:06:16.802Z",
+  "host": "it.ccm.net"
+}

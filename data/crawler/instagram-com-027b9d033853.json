@@ -1,16 +1,16 @@
 {
   "id": "popular_ea2ecfbfdb69",
-  "title": "Instagram — إنستغرام الرسمي",
+  "title": "Instagram - Official Site",
   "url": "https://www.instagram.com/",
-  "description": "منصة مشاركة الصور ومقاطع الريلز والقصص اليومية ومتابعة المبدعين والعلامات التجارية.",
-  "snippet": "منصة مشاركة الصور ومقاطع الريلز والقصص اليومية ومتابعة المبدعين والعلامات التجارية.",
-  "image": "https://www.google.com/s2/favicons?domain=instagram.com&sz=128",
+  "description": "يمكنك إنشاء حساب أو تسجيل الدخول إلى Instagram - شارك ما يهمك مع الأشخاص الذين يفهمونك.",
+  "snippet": "Create an account or log in to Instagram - A simple, fun & creative way to capture, edit & share photos, videos & messages with …قراءة المزيد",
+  "image": "https://static.cdninstagram.com/rsrc.php/v4/yD/r/R0fBIMurK8v.png",
   "favicon": "https://www.google.com/s2/favicons?domain=instagram.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
-  "safetyScore": 100,
+  "safetyScore": 90,
   "safetyReasons": [
-    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+    "اتصال مشفّر وآمن (HTTPS)"
   ],
   "usesHttps": true,
   "fileName": "instagram-com-027b9d033853.json",
@@ -28,9 +28,11 @@
     "الإنستا",
     "الانستا",
     "instagram.com",
-    "تواصل اجتماعي"
+    "تواصل اجتماعي",
+    "official",
+    "site"
   ],
-  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "crawledAt": "2026-12-24T03:06:15.314Z",
   "category": "تواصل اجتماعي",
   "host": "instagram.com"
 }

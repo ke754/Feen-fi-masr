@@ -1,0 +1,26 @@
+{
+  "id": "crawl_130d3e76da7bdd06",
+  "title": "Mobile",
+  "url": "https://www.commentcamarche.net/mobile/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.commentcamarche.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.commentcamarche.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commentcamarche.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commentcamarche.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commentcamarche-net-aa86531dd991.json",
+  "source": "crawler",
+  "keywords": [
+    "mobile",
+    "www",
+    "commentcamarche",
+    "net"
+  ],
+  "crawledAt": "2026-12-24T03:06:16.744Z",
+  "host": "www.commentcamarche.net"
+}

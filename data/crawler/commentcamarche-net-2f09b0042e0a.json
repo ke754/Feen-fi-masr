@@ -1,0 +1,31 @@
+{
+  "id": "crawl_63dda43b7c957ba8",
+  "title": "CCM CCM - Comment Ça Marche - Communauté informatique",
+  "url": "https://www.commentcamarche.net/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.commentcamarche.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.commentcamarche.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commentcamarche.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commentcamarche.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commentcamarche-net-2f09b0042e0a.json",
+  "source": "crawler",
+  "keywords": [
+    "ccm",
+    "comment",
+    "ça",
+    "marche",
+    "communauté",
+    "informatique",
+    "www",
+    "commentcamarche",
+    "net"
+  ],
+  "crawledAt": "2026-12-24T03:06:16.743Z",
+  "host": "www.commentcamarche.net"
+}

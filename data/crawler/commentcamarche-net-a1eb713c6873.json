@@ -1,0 +1,30 @@
+{
+  "id": "crawl_479b3797d1f67d72",
+  "title": "Comment creer un compte email",
+  "url": "https://www.commentcamarche.net/applis-sites/mail/301-creer-un-compte-gmail/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.commentcamarche.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.commentcamarche.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commentcamarche.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commentcamarche.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commentcamarche-net-a1eb713c6873.json",
+  "source": "crawler",
+  "keywords": [
+    "comment",
+    "creer",
+    "un",
+    "compte",
+    "email",
+    "www",
+    "commentcamarche",
+    "net"
+  ],
+  "crawledAt": "2026-12-24T03:06:16.780Z",
+  "host": "www.commentcamarche.net"
+}
