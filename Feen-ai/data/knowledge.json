@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-24T02:24:10.662Z",
+  "engine": "Feen-AI YouTube Persona Engine v1",
+  "learnedChannelsCount": 1,
+  "channels": [
+    {
+      "id": "persona_4db254421024",
+      "channelName": "Elzero Web School",
+      "handle": "@elzerowebschool",
+      "topics": [
+        "تطوير الويب",
+        "مكتبة ريبيكت (React.js)",
+        "البرمجة بلغة جافا سكربت"
+      ],
+      "videosAnalyzed": 15,
+      "extractedAt": "2026-12-24T02:24:08.860Z"
+    }
+  ],
+  "rules": {
+    "factLock": true,
+    "simulationDisclosure": true,
+    "encryptedPerUserFolders": true
+  }
+}
