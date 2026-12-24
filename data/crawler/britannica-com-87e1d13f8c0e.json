@@ -1,0 +1,26 @@
+{
+  "id": "crawl_7699ea41b92f7924",
+  "title": "Horace",
+  "url": "https://www.britannica.com/biography/Horace-Roman-poet",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.britannica.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.britannica.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "britannica-com-87e1d13f8c0e.json",
+  "source": "crawler",
+  "keywords": [
+    "horace",
+    "www",
+    "britannica",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:01.903Z",
+  "host": "www.britannica.com"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_f4dfe1baad9a10e7",
+  "title": "Ralph Waldo Emerson",
+  "url": "https://www.biography.com/authors-writers/ralph-waldo-emerson",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.biography.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.biography.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "biography-com-f4dfe1baad9a.json",
+  "source": "crawler",
+  "keywords": [
+    "ralph",
+    "waldo",
+    "emerson",
+    "www",
+    "biography",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:01.903Z",
+  "host": "www.biography.com"
+}

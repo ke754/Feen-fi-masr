@@ -1,0 +1,26 @@
+{
+  "id": "crawl_843519591d91b9b3",
+  "title": "Knowledge Enthusiast",
+  "url": "https://knowledgeenthusiast.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=knowledgeenthusiast.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=knowledgeenthusiast.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "knowledgeenthusiast-com-2f2b2cd48966.json",
+  "source": "crawler",
+  "keywords": [
+    "knowledge",
+    "enthusiast",
+    "knowledgeenthusiast",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:01.901Z",
+  "host": "knowledgeenthusiast.com"
+}

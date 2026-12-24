@@ -1,0 +1,26 @@
+{
+  "id": "crawl_7486fd790079af28",
+  "title": "انشر طلب",
+  "url": "https://eidak.com/ar/create-task",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"eidak.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"eidak.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=eidak.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=eidak.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "eidak-com-7486fd790079.json",
+  "source": "crawler",
+  "keywords": [
+    "انشر",
+    "طلب",
+    "eidak",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:02.031Z",
+  "host": "eidak.com"
+}

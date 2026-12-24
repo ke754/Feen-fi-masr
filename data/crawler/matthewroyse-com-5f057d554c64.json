@@ -1,0 +1,26 @@
+{
+  "id": "crawl_5f057d554c6457ec",
+  "title": "Past Issues",
+  "url": "https://matthewroyse.com/posts",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"knowledgeenthusiast.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=matthewroyse.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=matthewroyse.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "matthewroyse-com-5f057d554c64.json",
+  "source": "crawler",
+  "keywords": [
+    "past",
+    "issues",
+    "matthewroyse",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:01.902Z",
+  "host": "matthewroyse.com"
+}

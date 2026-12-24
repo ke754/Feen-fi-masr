@@ -1,0 +1,26 @@
+{
+  "id": "crawl_47ada5548b0b32cc",
+  "title": "Culture",
+  "url": "https://www.bbc.com/culture",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-47ada5548b0b.json",
+  "source": "crawler",
+  "keywords": [
+    "culture",
+    "www",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:02.146Z",
+  "host": "www.bbc.com"
+}

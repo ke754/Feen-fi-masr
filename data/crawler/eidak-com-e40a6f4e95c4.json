@@ -1,0 +1,25 @@
+{
+  "id": "crawl_e40a6f4e95c46467",
+  "title": "EIDAKإيدك",
+  "url": "https://eidak.com/ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"eidak.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"eidak.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=eidak.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=eidak.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "eidak-com-e40a6f4e95c4.json",
+  "source": "crawler",
+  "keywords": [
+    "eidakإيدك",
+    "eidak",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:02.031Z",
+  "host": "eidak.com"
+}

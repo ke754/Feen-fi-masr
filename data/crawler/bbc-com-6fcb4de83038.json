@@ -1,0 +1,26 @@
+{
+  "id": "crawl_6fcb4de8303828c6",
+  "title": "Business",
+  "url": "https://www.bbc.com/business",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-6fcb4de83038.json",
+  "source": "crawler",
+  "keywords": [
+    "business",
+    "www",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:35:02.146Z",
+  "host": "www.bbc.com"
+}
