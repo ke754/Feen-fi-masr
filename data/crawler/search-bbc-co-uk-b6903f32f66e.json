@@ -1,0 +1,26 @@
+{
+  "id": "crawl_12c4d13fd6f2a8c2",
+  "title": "Search BBC",
+  "url": "https://search.bbc.co.uk/search?scope=all&destination=BBC_CORPORATE_PS",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=search.bbc.co.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=search.bbc.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "search-bbc-co-uk-b6903f32f66e.json",
+  "source": "crawler",
+  "keywords": [
+    "search",
+    "bbc",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-24T02:45:06.008Z",
+  "host": "search.bbc.co.uk"
+}

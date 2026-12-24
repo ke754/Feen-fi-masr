@@ -1,0 +1,26 @@
+{
+  "id": "crawl_455f33eda6de1605",
+  "title": "Video",
+  "url": "https://www.bbc.com/video",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-455f33eda6de.json",
+  "source": "crawler",
+  "keywords": [
+    "video",
+    "www",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:45:06.008Z",
+  "host": "www.bbc.com"
+}

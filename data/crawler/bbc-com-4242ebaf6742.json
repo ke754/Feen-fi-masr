@@ -1,0 +1,26 @@
+{
+  "id": "crawl_4242ebaf67424f60",
+  "title": "Earth",
+  "url": "https://www.bbc.com/future-planet",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-4242ebaf6742.json",
+  "source": "crawler",
+  "keywords": [
+    "earth",
+    "www",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:45:06.008Z",
+  "host": "www.bbc.com"
+}
