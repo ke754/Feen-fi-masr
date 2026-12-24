@@ -1,0 +1,31 @@
+{
+  "id": "crawl_78e1f0c3fa2a82cc",
+  "title": "Find out more about BBC accounts",
+  "url": "https://www.bbc.co.uk/usingthebbc/account",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"account.bbc.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"account.bbc.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-co-uk-78e1f0c3fa2a.json",
+  "source": "crawler",
+  "keywords": [
+    "find",
+    "out",
+    "more",
+    "about",
+    "bbc",
+    "accounts",
+    "www",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-24T02:40:13.483Z",
+  "host": "www.bbc.co.uk"
+}

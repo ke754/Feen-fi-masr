@@ -4,7 +4,7 @@
   "url": "https://www.bbc.com/sport",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/images/metadata/poster-1024x576.146fae5646.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "bbc",
     "com"
   ],
-  "crawledAt": "2026-12-24T02:35:02.146Z",
+  "crawledAt": "2026-12-24T02:40:13.333Z",
   "host": "www.bbc.com"
 }

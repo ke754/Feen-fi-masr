@@ -1,0 +1,28 @@
+{
+  "id": "crawl_2e16272a3680610a",
+  "title": "British Broadcasting Corporation",
+  "url": "https://www.bbc.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-ff03f7306b36.json",
+  "source": "crawler",
+  "keywords": [
+    "british",
+    "broadcasting",
+    "corporation",
+    "www",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:40:13.465Z",
+  "host": "www.bbc.com"
+}

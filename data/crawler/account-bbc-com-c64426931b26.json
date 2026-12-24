@@ -1,0 +1,29 @@
+{
+  "id": "crawl_e4f08cbdaa4be588",
+  "title": "Register on this page",
+  "url": "https://account.bbc.com/register/details/guardian?ab=o13&action=sign-in&clientId=Account&isCasso=false&journeyGroupType=sign-in&lang=ar-SA&mvtUserId=819fbe17-bc25-42d4-8b47-e95724ddb923&nonce=f3aRdBYL-TkYe-l1pG1Ixk4E7KfG7KnksjBo&ptrt=https%3A%2F%2Faccount.bbc.com%2Faccount&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=061207f4-c0dc-4e6a-8ee1-c1a0a67b0145&service=IdSignInService",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"account.bbc.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"account.bbc.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=account.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=account.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "account-bbc-com-c64426931b26.json",
+  "source": "crawler",
+  "keywords": [
+    "register",
+    "on",
+    "this",
+    "page",
+    "account",
+    "bbc",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:40:13.483Z",
+  "host": "account.bbc.com"
+}
