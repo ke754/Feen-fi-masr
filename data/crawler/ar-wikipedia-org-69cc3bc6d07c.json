@@ -1,0 +1,27 @@
+{
+  "id": "bing_wiki_daa40e3cbb893f58",
+  "title": "ويندوز إكس بي — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_%D8%A5%D9%83%D8%B3_%D8%A8%D9%8A",
+  "description": "مقالة ومعلومات موثوقة حول ويندوز إكس بي.",
+  "snippet": "مقالة ومعلومات موثوقة حول ويندوز إكس بي.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Windows_XP_Professional_boot.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-69cc3bc6d07c.json",
+  "source": "bing",
+  "keywords": [
+    "ويندوز",
+    "إكس",
+    "بي",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-24T23:10:04.031Z",
+  "host": "ar.wikipedia.org"
+}

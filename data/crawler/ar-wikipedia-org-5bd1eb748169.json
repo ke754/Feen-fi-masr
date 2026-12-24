@@ -4,7 +4,7 @@
   "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_%D9%84%D8%A7%D9%8A%D9%81_%D9%85%D8%A7%D8%B3%D9%86%D8%AC%D8%B1",
   "description": "مقالة ومعلومات موثوقة حول ويندوز لايف ماسنجر.",
   "snippet": "مقالة ومعلومات موثوقة حول ويندوز لايف ماسنجر.",
-  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/MSN_messenger_icon.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "ماسنجر",
     "ويكيبيديا"
   ],
-  "crawledAt": "2026-12-21T19:28:17.945Z",
+  "crawledAt": "2026-12-24T23:10:04.031Z",
   "host": "ar.wikipedia.org"
 }

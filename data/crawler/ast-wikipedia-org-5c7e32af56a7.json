@@ -1,0 +1,27 @@
+{
+  "id": "crawl_1d9290be61d4b5fc",
+  "title": "Asturianu",
+  "url": "https://ast.wikipedia.org/wiki/Windows_Vista",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ast.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ast-wikipedia-org-5c7e32af56a7.json",
+  "source": "crawler",
+  "keywords": [
+    "asturianu",
+    "ast",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.075Z",
+  "host": "ast.wikipedia.org"
+}

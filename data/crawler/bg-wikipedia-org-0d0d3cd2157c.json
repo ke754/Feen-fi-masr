@@ -1,0 +1,27 @@
+{
+  "id": "crawl_de68b42f11b7ef9f",
+  "title": "Български",
+  "url": "https://bg.wikipedia.org/wiki/Windows_XP",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=bg.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bg.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "bg-wikipedia-org-0d0d3cd2157c.json",
+  "source": "crawler",
+  "keywords": [
+    "български",
+    "bg",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.141Z",
+  "host": "bg.wikipedia.org"
+}

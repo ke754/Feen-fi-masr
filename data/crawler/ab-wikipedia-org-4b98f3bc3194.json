@@ -1,0 +1,27 @@
+{
+  "id": "crawl_fa783ecb3c3031af",
+  "title": "Аԥсшәа",
+  "url": "https://ab.wikipedia.org/wiki/Windows",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ab.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ab-wikipedia-org-4b98f3bc3194.json",
+  "source": "crawler",
+  "keywords": [
+    "аԥсшәа",
+    "ab",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.216Z",
+  "host": "ab.wikipedia.org"
+}

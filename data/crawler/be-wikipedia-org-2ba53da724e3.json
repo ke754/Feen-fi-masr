@@ -1,0 +1,27 @@
+{
+  "id": "crawl_341752437e89ce5d",
+  "title": "Беларуская",
+  "url": "https://be.wikipedia.org/wiki/Windows_XP",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=be.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=be.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "be-wikipedia-org-2ba53da724e3.json",
+  "source": "crawler",
+  "keywords": [
+    "беларуская",
+    "be",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.141Z",
+  "host": "be.wikipedia.org"
+}

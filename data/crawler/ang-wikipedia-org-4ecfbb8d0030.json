@@ -1,0 +1,27 @@
+{
+  "id": "crawl_4f9ee4937208ad75",
+  "title": "Ænglisc",
+  "url": "https://ang.wikipedia.org/wiki/Windows_Vista",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ang.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ang.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ang-wikipedia-org-4ecfbb8d0030.json",
+  "source": "crawler",
+  "keywords": [
+    "ænglisc",
+    "ang",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.075Z",
+  "host": "ang.wikipedia.org"
+}

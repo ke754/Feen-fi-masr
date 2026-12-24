@@ -1,0 +1,27 @@
+{
+  "id": "crawl_1e64d198e148fd16",
+  "title": "Aragonés",
+  "url": "https://an.wikipedia.org/wiki/Microsoft_Windows",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=an.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=an.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "an-wikipedia-org-9021c0b329b6.json",
+  "source": "crawler",
+  "keywords": [
+    "aragonés",
+    "an",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.217Z",
+  "host": "an.wikipedia.org"
+}

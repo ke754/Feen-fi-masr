@@ -4,7 +4,7 @@
   "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_%D9%81%D9%8A%D8%B3%D8%AA%D8%A7",
   "description": "مقالة ومعلومات موثوقة حول ويندوز فيستا.",
   "snippet": "مقالة ومعلومات موثوقة حول ويندوز فيستا.",
-  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "image": "https://upload.wikimedia.org/wikipedia/ar/4/4b/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_%D9%81%D9%8A%D8%B3%D8%AA%D8%A7_%D8%A5%D8%B1%D9%88.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "فيستا",
     "ويكيبيديا"
   ],
-  "crawledAt": "2026-12-21T19:28:17.945Z",
+  "crawledAt": "2026-12-24T23:10:04.031Z",
   "host": "ar.wikipedia.org"
 }

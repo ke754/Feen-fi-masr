@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_48d66c4ad87b19b4",
+  "title": "ويندوز — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2",
+  "description": "مقالة ومعلومات موثوقة حول ويندوز.",
+  "snippet": "مقالة ومعلومات موثوقة حول ويندوز.",
+  "image": "https://ar.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-0c2be3c1e60d.json",
+  "source": "bing",
+  "keywords": [
+    "ويندوز",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-24T23:10:04.031Z",
+  "host": "ar.wikipedia.org"
+}

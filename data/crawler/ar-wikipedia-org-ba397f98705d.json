@@ -1,0 +1,26 @@
+{
+  "id": "bing_wiki_1f01b9728d615580",
+  "title": "ويندوز 11 — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_11",
+  "description": "مقالة ومعلومات موثوقة حول ويندوز 11.",
+  "snippet": "مقالة ومعلومات موثوقة حول ويندوز 11.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-ba397f98705d.json",
+  "source": "bing",
+  "keywords": [
+    "ويندوز",
+    "11",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-24T23:10:04.031Z",
+  "host": "ar.wikipedia.org"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_bfc8aa72e53cf6b0",
+  "title": "अंगिका",
+  "url": "https://anp.wikipedia.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%9F_%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A1%E0%A5%8B%E0%A4%9C%E0%A4%BC",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=anp.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=anp.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "anp-wikipedia-org-e9d6f3d103b6.json",
+  "source": "crawler",
+  "keywords": [
+    "anp",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T23:10:45.217Z",
+  "host": "anp.wikipedia.org"
+}

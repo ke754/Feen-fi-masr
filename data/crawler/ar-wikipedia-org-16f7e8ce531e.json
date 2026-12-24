@@ -1,0 +1,26 @@
+{
+  "id": "bing_wiki_5515db6acc012209",
+  "title": "ويندوز لايف — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_%D9%84%D8%A7%D9%8A%D9%81",
+  "description": "مقالة ومعلومات موثوقة حول ويندوز لايف.",
+  "snippet": "مقالة ومعلومات موثوقة حول ويندوز لايف.",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-16f7e8ce531e.json",
+  "source": "bing",
+  "keywords": [
+    "ويندوز",
+    "لايف",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-24T23:10:04.031Z",
+  "host": "ar.wikipedia.org"
+}

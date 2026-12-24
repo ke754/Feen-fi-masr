@@ -1,0 +1,25 @@
+{
+  "id": "bing_wiki_ec305cb1b8cb8f3d",
+  "title": "ويندوز 7 — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2_7",
+  "description": "مقالة ومعلومات موثوقة حول ويندوز 7.",
+  "snippet": "مقالة ومعلومات موثوقة حول ويندوز 7.",
+  "image": "https://upload.wikimedia.org/wikipedia/ar/b/bd/Windows_7.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-07e01f22b708.json",
+  "source": "bing",
+  "keywords": [
+    "ويندوز",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-24T23:10:04.031Z",
+  "host": "ar.wikipedia.org"
+}
