@@ -1,0 +1,25 @@
+{
+  "id": "crawl_7749f9b6e965c1f5",
+  "title": "Terms",
+  "url": "https://s.zline0.com/terms/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "s-zline0-com-e705212bfc5e.json",
+  "source": "crawler",
+  "keywords": [
+    "terms",
+    "zline0",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:30.135Z",
+  "host": "s.zline0.com"
+}

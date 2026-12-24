@@ -1,0 +1,25 @@
+{
+  "id": "crawl_bbc24349830578f7",
+  "title": "مواعدة",
+  "url": "https://s.zline0.com/v1/d.php?z=5421034",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.xvideos.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.xvideos.com\".",
+  "image": "https://s.zline0.com/icons/www.xdating.com/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "s-zline0-com-bbc243498305.json",
+  "source": "crawler",
+  "keywords": [
+    "مواعدة",
+    "zline0",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:29.568Z",
+  "host": "s.zline0.com"
+}

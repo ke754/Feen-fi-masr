@@ -1,0 +1,26 @@
+{
+  "id": "crawl_9c5f672f87e6f19b",
+  "title": "Safari",
+  "url": "https://support.apple.com/downloads/safari",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.apple.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.apple.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-apple-com-9c5f672f87e6.json",
+  "source": "crawler",
+  "keywords": [
+    "safari",
+    "support",
+    "apple",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:30.135Z",
+  "host": "support.apple.com"
+}

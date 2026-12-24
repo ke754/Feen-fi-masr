@@ -1,0 +1,25 @@
+{
+  "id": "crawl_7a0fb3c663fd52be",
+  "title": "CCBILL",
+  "url": "https://www.ccbill.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.ccbill.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.ccbill.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ccbill-com-427838c0e187.json",
+  "source": "crawler",
+  "keywords": [
+    "ccbill",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:29.809Z",
+  "host": "www.ccbill.com"
+}

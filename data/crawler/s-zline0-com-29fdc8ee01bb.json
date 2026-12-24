@@ -1,0 +1,29 @@
+{
+  "id": "crawl_d6b246577d86ab8e",
+  "title": "Sign in with a verified account",
+  "url": "https://s.zline0.com/auth/login/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "s-zline0-com-29fdc8ee01bb.json",
+  "source": "crawler",
+  "keywords": [
+    "sign",
+    "in",
+    "with",
+    "verified",
+    "account",
+    "zline0",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:30.135Z",
+  "host": "s.zline0.com"
+}

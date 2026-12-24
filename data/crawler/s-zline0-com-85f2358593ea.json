@@ -1,0 +1,25 @@
+{
+  "id": "crawl_85f2358593ea3843",
+  "title": "Login",
+  "url": "https://s.zline0.com/members/user/login?id=xdatingcom&prg=1&tour=1&ot=&pg=1&niche=w-pg",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "s-zline0-com-85f2358593ea.json",
+  "source": "crawler",
+  "keywords": [
+    "login",
+    "zline0",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:29.809Z",
+  "host": "s.zline0.com"
+}

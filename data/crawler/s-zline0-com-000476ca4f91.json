@@ -1,0 +1,26 @@
+{
+  "id": "crawl_db9778a485c486d3",
+  "title": "Privacy Policy",
+  "url": "https://s.zline0.com/privacy/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"s.zline0.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=s.zline0.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "s-zline0-com-000476ca4f91.json",
+  "source": "crawler",
+  "keywords": [
+    "privacy",
+    "policy",
+    "zline0",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:01:30.135Z",
+  "host": "s.zline0.com"
+}
