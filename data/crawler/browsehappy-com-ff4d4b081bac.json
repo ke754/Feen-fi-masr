@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b8feb4074a3eb317",
+  "title": "upgrade your browser",
+  "url": "http://browsehappy.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.randa.tv\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.randa.tv\".",
+  "image": "https://www.google.com/s2/favicons?domain=browsehappy.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=browsehappy.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "browsehappy-com-ff4d4b081bac.json",
+  "source": "crawler",
+  "keywords": [
+    "upgrade",
+    "your",
+    "browser",
+    "browsehappy",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.364Z",
+  "host": "browsehappy.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_2aecdf9861160457",
+  "title": "অসমীয়া",
+  "url": "https://as.wikipedia.org/wiki/%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%A4",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=as.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=as.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "as-wikipedia-org-d2b013e35b5b.json",
+  "source": "crawler",
+  "keywords": [
+    "অসম",
+    "as",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.179Z",
+  "host": "as.wikipedia.org"
+}

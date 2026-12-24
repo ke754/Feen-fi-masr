@@ -2,8 +2,8 @@
   "id": "crawl_9a71952ab31d9de9",
   "title": "Afrikaans",
   "url": "https://af.wikipedia.org/wiki/Egipte",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\" (egypt tech startups).",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"simple.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"simple.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=af.wikipedia.org&sz=128",
   "isSafe": true,
@@ -25,6 +25,6 @@
     "tech",
     "startups"
   ],
-  "crawledAt": "2026-12-21T01:23:52.430Z",
+  "crawledAt": "2026-12-24T04:46:17.428Z",
   "host": "af.wikipedia.org"
 }

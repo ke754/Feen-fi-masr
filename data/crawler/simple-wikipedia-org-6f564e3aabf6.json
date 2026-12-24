@@ -1,0 +1,38 @@
+{
+  "id": "bing_ed5c33640186c9fe",
+  "title": "Egypt - Simple English Wikipedia, the free encyclopedia",
+  "url": "https://simple.wikipedia.org/wiki/Egypt",
+  "description": "Egypt, officially the Republic of Egypt, is a country in the Middle East and the Eastern Mediterranean, located in North Africa and Western Asia. It is bordered by the Mediterranean Sea to the north.",
+  "snippet": "Egypt, officially the Republic of Egypt, is a country in the Middle East and the Eastern Mediterranean, located in North Africa and Western Asia. It is bordered by the Mediterranean Sea to the north.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1280px-Flag_of_Egypt.svg.png?utm_source=simple.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "favicon": "https://www.google.com/s2/favicons?domain=simple.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "simple-wikipedia-org-6f564e3aabf6.json",
+  "source": "bing",
+  "keywords": [
+    "egypt",
+    "simple",
+    "english",
+    "wikipedia",
+    "the",
+    "free",
+    "encyclopedia",
+    "officially",
+    "republic",
+    "of",
+    "is",
+    "country",
+    "in",
+    "middle",
+    "east"
+  ],
+  "crawledAt": "2026-12-24T04:46:15.241Z",
+  "host": "simple.wikipedia.org"
+}

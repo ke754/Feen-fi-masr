@@ -1,0 +1,25 @@
+{
+  "id": "crawl_f0256e0558491063",
+  "title": "Ookla",
+  "url": "https://www.ookla.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.ookla.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.ookla.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ookla-com-75ee348b4760.json",
+  "source": "crawler",
+  "keywords": [
+    "ookla",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.336Z",
+  "host": "www.ookla.com"
+}

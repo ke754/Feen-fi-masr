@@ -1,0 +1,25 @@
+{
+  "id": "crawl_64e5f9b610726a5a",
+  "title": "linkedin",
+  "url": "https://www.linkedin.com/company/accenture",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.linkedin.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.linkedin.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "linkedin-com-64e5f9b61072.json",
+  "source": "crawler",
+  "keywords": [
+    "linkedin",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.336Z",
+  "host": "www.linkedin.com"
+}

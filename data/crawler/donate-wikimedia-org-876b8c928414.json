@@ -1,0 +1,28 @@
+{
+  "id": "crawl_876b8c9284143d9f",
+  "title": "Give to Wikipedia",
+  "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=simple.wikipedia.org&uselang=en",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"simple.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"simple.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-876b8c928414.json",
+  "source": "crawler",
+  "keywords": [
+    "give",
+    "to",
+    "wikipedia",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T04:46:17.428Z",
+  "host": "donate.wikimedia.org"
+}

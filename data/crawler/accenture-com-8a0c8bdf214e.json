@@ -1,0 +1,26 @@
+{
+  "id": "crawl_8a0c8bdf214e3f89",
+  "title": "Services",
+  "url": "https://www.accenture.com/en/services",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.accenture.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.accenture.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "accenture-com-8a0c8bdf214e.json",
+  "source": "crawler",
+  "keywords": [
+    "services",
+    "www",
+    "accenture",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.335Z",
+  "host": "www.accenture.com"
+}

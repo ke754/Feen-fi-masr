@@ -1,0 +1,27 @@
+{
+  "id": "crawl_e2713db8864d33c9",
+  "title": "Kotava",
+  "url": "https://avk.wikipedia.org/wiki/Misra",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=avk.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=avk.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "avk-wikipedia-org-c7f7b6fc064f.json",
+  "source": "crawler",
+  "keywords": [
+    "kotava",
+    "avk",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.179Z",
+  "host": "avk.wikipedia.org"
+}

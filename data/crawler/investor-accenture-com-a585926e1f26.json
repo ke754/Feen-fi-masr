@@ -1,0 +1,28 @@
+{
+  "id": "crawl_a585926e1f261ec0",
+  "title": "Board of Directors",
+  "url": "https://investor.accenture.com/corporate-governance/board-of-directors",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.accenture.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=investor.accenture.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=investor.accenture.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "investor-accenture-com-a585926e1f26.json",
+  "source": "crawler",
+  "keywords": [
+    "board",
+    "of",
+    "directors",
+    "investor",
+    "accenture",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:46:18.336Z",
+  "host": "investor.accenture.com"
+}
