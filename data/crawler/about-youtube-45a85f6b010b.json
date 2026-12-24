@@ -2,7 +2,7 @@
   "id": "bing_9730ca7a6a0ba4d8",
   "title": "About YouTube - YouTube",
   "url": "https://about.youtube/",
-  "description": "YouTube's mission is to give everyone a voice and show them the world. Learn about our brand, community, careers and more.",
+  "description": "YouTube",
   "snippet": "YouTube's mission is to give everyone a voice and show them the world. Learn about our brand, community, careers and more.",
   "image": "https://www.gstatic.com/marketing-cms/assets/images/7d/a4/65aa9b874bf5ab985c623335e053/about-hero.webp",
   "favicon": "https://www.google.com/s2/favicons?domain=about.youtube&sz=128",
@@ -32,6 +32,6 @@
     "learn",
     "our"
   ],
-  "crawledAt": "2026-12-21T19:38:02.278Z",
+  "crawledAt": "2026-12-24T04:36:15.233Z",
   "host": "about.youtube"
 }

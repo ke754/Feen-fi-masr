@@ -1,0 +1,38 @@
+{
+  "id": "bing_78b4fe948ad781b4",
+  "title": "Google Translate راهنما",
+  "url": "https://support.google.com/translate/?hl=fa",
+  "description": "Official Google Translate Help Center where you can find tips and tutorials on using Google Translate and other answers to frequently asked questions.",
+  "snippet": "Translate text, images, handwriting, or speech ترجمه کردن کلمات نوشته‌شده ترجمه نوشتار در برنامه‌های دیگر ترجمه تصاویر ترجمه گفتار شنیدن ترجمه‌های زنده گفتار به گفتار با «ترجمه سریع»",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-78b4fe948ad7.json",
+  "source": "bing",
+  "keywords": [
+    "google",
+    "translate",
+    "راهنما",
+    "text",
+    "images",
+    "handwriting",
+    "or",
+    "speech",
+    "ترجمه",
+    "کردن",
+    "کلمات",
+    "نوشته",
+    "شده",
+    "نوشتار",
+    "در"
+  ],
+  "crawledAt": "2026-12-24T04:36:15.237Z",
+  "host": "support.google.com"
+}

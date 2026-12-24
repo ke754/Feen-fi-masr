@@ -2,8 +2,8 @@
   "id": "bing_4cae63ece382a34b",
   "title": "YouTube Kids",
   "url": "https://www.youtubekids.com/",
-  "description": "YouTube Kids provides a more contained environment for kids to explore YouTube and makes it easier for parents and caregivers to …",
-  "snippet": "YouTube Kids provides a more contained environment for kids to explore YouTube and makes it easier for parents and caregivers to …",
+  "description": "مشاركة الفيديوهات مع الأصدقاء وأفراد العائلة ومستخدمين آخرين حول العالم",
+  "snippet": "YouTube Kids provides a more contained environment for kids to explore YouTube and makes it easier for parents and caregivers to guide their journey.",
   "image": "https://www.gstatic.com/ytkids/web/favicons/ytkids_favicon_2.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=www.youtubekids.com&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "parents",
     "caregivers"
   ],
-  "crawledAt": "2026-12-21T19:38:02.278Z",
+  "crawledAt": "2026-12-24T04:36:15.233Z",
   "host": "www.youtubekids.com"
 }
