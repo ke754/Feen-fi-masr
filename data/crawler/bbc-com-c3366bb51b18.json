@@ -4,7 +4,7 @@
   "url": "https://www.bbc.com/audio",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "bbc",
     "com"
   ],
-  "crawledAt": "2026-12-24T02:45:06.008Z",
+  "crawledAt": "2026-12-24T02:58:28.238Z",
   "host": "www.bbc.com"
 }

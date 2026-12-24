@@ -1,0 +1,29 @@
+{
+  "id": "crawl_fc2b7f97a0d2ff65",
+  "title": "BBC GEL Technical Accessibility Documents",
+  "url": "https://bbc.github.io/gel/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=bbc.github.io&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bbc.github.io&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-github-io-16902ffec113.json",
+  "source": "crawler",
+  "keywords": [
+    "bbc",
+    "gel",
+    "technical",
+    "accessibility",
+    "documents",
+    "github",
+    "io"
+  ],
+  "crawledAt": "2026-12-24T02:58:28.239Z",
+  "host": "bbc.github.io"
+}
