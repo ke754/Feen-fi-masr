@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-24T02:37:50.549Z",
-  "totalPersonas": 2,
+  "updatedAt": "2026-12-24T02:41:34.081Z",
+  "totalPersonas": 3,
   "personas": [
+    {
+      "id": "persona_1a4423efeea1",
+      "channelName": "Aburob",
+      "handle": "@aburob",
+      "channelUrl": "https://www.youtube.com/channel/UCQB9yZWLvcSNI9ruw74iF8Q",
+      "avatarUrl": "https://yt3.ggpht.com/PdqeyZD7bF0f9bgA27rJScpPEliPUKzegM6uXt1w1CjA2StqVtLfHWPS18n3C-sn800_jw_reM4=s240-c-k-c0x00ffffff-no-rj",
+      "tone": "نبرة حماسية غير رسمية مع لمسة سخرية وخفة دم",
+      "introStyle": "يبدأ بسؤال جذاب أو تصريح صادم ثم ينتقل مباشرة للموضوع",
+      "catchphrases": [
+        "أنا مش بني آدم",
+        "جربت",
+        "ما توقعت"
+      ],
+      "explanationStyle": "شرح مبسط خطوة بخطوة مع أمثلة واقعية من حياته اليومية",
+      "analogyStyle": "تشبيهات مع منتجات يومية أو مواقف مألوفة (مثلاً مقارنة سعر النظارة بمنتج رخيص)",
+      "teasingStyle": "طرح أسئلة تحفيزية مع وعود مفاجأة دون إهانة",
+      "challengeResponseStyle": "رد بثقة باستخدام بيانات أو تجارب شخصية لتفنيد الاعتراض",
+      "topics": [
+        "استكشاف الأماكن المهجورة",
+        "تحليل العلامات التجارية والمنتجات",
+        "تحديات بقاء وتجارب غير تقليدية"
+      ],
+      "samplePhrasing": [
+        "تخيلوا إنكم داخل مكان مهجور ومفيش ولا إشارة",
+        "النتيجة كانت غير متوقعة تمامًا، وده بسبب..."
+      ],
+      "extractedAt": "2026-12-24T02:41:33.941Z",
+      "videosAnalyzed": 15
+    },
     {
       "id": "persona_403dcf9ba838",
       "channelName": "BarryTube",
