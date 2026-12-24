@@ -1,0 +1,39 @@
+{
+  "id": "bing_3fd5143d019de442",
+  "title": "منصة كلشي - YouTube",
+  "url": "https://www.youtube.com/@%D9%85%D9%86%D8%B5%D8%A9%D9%83%D9%84%D8%B4%D9%8A",
+  "description": "أهلاً بكم في منصة كلشي 🎬 الحاضنة الأولى لأحدث المسلسلات، الدراما، والمنوعات التي تبحثون عنها.",
+  "snippet": "أهلاً بكم في منصة كلشي 🎬 الحاضنة الأولى لأحدث المسلسلات، الدراما، والمنوعات التي تبحثون عنها.",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-0fc0778cb3c4.json",
+  "source": "bing",
+  "keywords": [
+    "منصة",
+    "كلشي",
+    "youtube",
+    "أهلا",
+    "بكم",
+    "في",
+    "الحاضنة",
+    "الأولى",
+    "لأحدث",
+    "المسلسلات",
+    "الدراما",
+    "والمنوعات",
+    "التي",
+    "تبحثون",
+    "عنها"
+  ],
+  "crawledAt": "2026-12-24T03:01:27.235Z",
+  "host": "www.youtube.com"
+}

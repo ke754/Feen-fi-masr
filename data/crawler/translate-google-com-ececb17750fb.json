@@ -1,0 +1,38 @@
+{
+  "id": "bing_ececb17750fb26fd",
+  "title": "ترجمة Google",
+  "url": "https://translate.google.com/?hl=ar&sl=en&tl=ar&op=websites",
+  "description": "خدمة ترجمة مجانية مقدَّمة من Google حيث يمكن ترجمة الكلمات والعبارات وصفحات الويب بشكل فوري بين اللغة الإنجليزية وأكثر من 100 لغة أخرى.",
+  "snippet": "خدمة ترجمة مجانية مقدَّمة من Google حيث يمكن ترجمة الكلمات والعبارات وصفحات الويب بشكل فوري بين اللغة الإنجليزية وأكثر من 100 لغة أخرى.",
+  "image": "https://www.google.com/s2/favicons?domain=translate.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=translate.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "translate-google-com-ececb17750fb.json",
+  "source": "bing",
+  "keywords": [
+    "ترجمة",
+    "google",
+    "خدمة",
+    "مجانية",
+    "مقدمة",
+    "من",
+    "حيث",
+    "يمكن",
+    "الكلمات",
+    "والعبارات",
+    "وصفحات",
+    "الويب",
+    "بشكل",
+    "فوري",
+    "بين"
+  ],
+  "crawledAt": "2026-12-24T03:01:27.234Z",
+  "host": "translate.google.com"
+}
