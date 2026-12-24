@@ -1,0 +1,26 @@
+{
+  "id": "crawl_b69e7407c8bd36c2",
+  "title": "الأحدث",
+  "url": "https://www.arbada.com/latest-updates/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.arbada.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.arbada.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.arbada.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.arbada.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "arbada-com-c81ef78b3417.json",
+  "source": "crawler",
+  "keywords": [
+    "الأحدث",
+    "www",
+    "arbada",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:51:29.830Z",
+  "host": "www.arbada.com"
+}
