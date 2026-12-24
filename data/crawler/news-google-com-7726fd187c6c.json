@@ -1,0 +1,38 @@
+{
+  "id": "gnews_1fe9378ae73307f0",
+  "title": "Min. Al-Omar: Kuwait-Google Cloud partnership \"strategic step\" in nat'l digital infrastructure - كونا",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lazAtVW5PeWRCZWhUNjhfaEItZUxpeHZCaG5CRFVHTzNQTmF4RDU4czFlVlJLOFRpWVJSVlNwV0E0aTg4UHdlT1ctcFg3QmVuOXR2eFd4b2ZNUQ?oc=5",
+  "description": "منشور عبر كونا — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر كونا — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-7726fd187c6c.json",
+  "source": "google",
+  "keywords": [
+    "min",
+    "al",
+    "omar",
+    "kuwait",
+    "google",
+    "cloud",
+    "partnership",
+    "strategic",
+    "step",
+    "in",
+    "nat",
+    "digital",
+    "infrastructure",
+    "كونا",
+    "news"
+  ],
+  "crawledAt": "2026-12-24T03:51:15.603Z",
+  "host": "news.google.com"
+}
