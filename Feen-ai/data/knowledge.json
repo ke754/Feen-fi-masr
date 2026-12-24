@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-24T02:37:51.419Z",
+  "updatedAt": "2026-12-24T02:41:35.073Z",
   "engine": "Feen-AI YouTube Persona Engine v1",
-  "learnedChannelsCount": 2,
+  "learnedChannelsCount": 3,
   "channels": [
+    {
+      "id": "persona_1a4423efeea1",
+      "channelName": "Aburob",
+      "handle": "@aburob",
+      "topics": [
+        "استكشاف الأماكن المهجورة",
+        "تحليل العلامات التجارية والمنتجات",
+        "تحديات بقاء وتجارب غير تقليدية"
+      ],
+      "videosAnalyzed": 15,
+      "extractedAt": "2026-12-24T02:41:33.941Z"
+    },
     {
       "id": "persona_403dcf9ba838",
       "channelName": "BarryTube",
