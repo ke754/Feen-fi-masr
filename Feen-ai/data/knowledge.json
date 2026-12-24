@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T02:24:10.662Z",
-  "engine": "Feen-AI YouTube Persona Engine v1",
+  "updatedAt": "2026-12-24T02:29:47.609Z",
+  "engine": "Feen-AI Persona & Continuous Web Knowledge Engine",
   "learnedChannelsCount": 1,
   "channels": [
     {
@@ -20,5 +20,9 @@
     "factLock": true,
     "simulationDisclosure": true,
     "encryptedPerUserFolders": true
-  }
+  },
+  "totalLearnedFacts": 12,
+  "totalLearningCycles": 1,
+  "lastLearnedTopic": "الذكاء الاصطناعي",
+  "lastLearnedAt": "2026-12-24T02:29:47.609Z"
 }
