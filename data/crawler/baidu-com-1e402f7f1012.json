@@ -1,0 +1,26 @@
+{
+  "id": "crawl_2d75589f6c9eabc2",
+  "title": "使用百度前必读",
+  "url": "http://www.baidu.com/duty/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.baidu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.baidu.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "baidu-com-1e402f7f1012.json",
+  "source": "crawler",
+  "keywords": [
+    "使用百度前必读",
+    "www",
+    "baidu",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:53:30.922Z",
+  "host": "www.baidu.com"
+}

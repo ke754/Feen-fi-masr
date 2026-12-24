@@ -1,0 +1,37 @@
+{
+  "id": "bing_1c81dcc29e49e52a",
+  "title": "已知矩阵A＝ ，求可逆矩阵P，使P^-1AP＝∧ 请问这个题怎么做啊？",
+  "url": "https://www.zhihu.com/question/392906049",
+  "description": "首先，如果P是一个 可逆矩阵，那么从A变到P^-1AP的过程叫做 相似变换。 特征值特征向量 对角化 三连的最终目标，就是把A用相似 …",
+  "snippet": "首先，如果P是一个 可逆矩阵，那么从A变到P^-1AP的过程叫做 相似变换。 特征值特征向量 对角化 三连的最终目标，就是把A用相似 …",
+  "image": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zhihu-com-1c81dcc29e49.json",
+  "source": "bing",
+  "keywords": [
+    "已知矩阵a",
+    "求可逆矩阵p",
+    "使p",
+    "1ap",
+    "请问这个题怎么做啊",
+    "首先",
+    "如果p是一个",
+    "可逆矩阵",
+    "那么从a变到p",
+    "1ap的过程叫做",
+    "相似变换",
+    "特征值特征向量",
+    "对角化",
+    "三连的最终目标",
+    "就是把a用相似"
+  ],
+  "crawledAt": "2026-12-24T02:53:25.805Z",
+  "host": "www.zhihu.com"
+}

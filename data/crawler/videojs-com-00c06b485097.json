@@ -1,0 +1,25 @@
+{
+  "id": "crawl_3804b430100dd668",
+  "title": "支持HTML5",
+  "url": "http://videojs.com/html5-video-support/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=videojs.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=videojs.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "videojs-com-00c06b485097.json",
+  "source": "crawler",
+  "keywords": [
+    "支持html5",
+    "videojs",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:53:30.922Z",
+  "host": "videojs.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_76d5ad3644f1f45b",
+  "title": "非法信息举报",
+  "url": "https://www.12377.cn/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.12377.cn&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.12377.cn&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "12377-cn-90300153c9c8.json",
+  "source": "crawler",
+  "keywords": [
+    "非法信息举报",
+    "www",
+    "12377",
+    "cn"
+  ],
+  "crawledAt": "2026-12-24T02:53:30.922Z",
+  "host": "www.12377.cn"
+}

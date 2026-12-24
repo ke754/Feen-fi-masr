@@ -1,0 +1,26 @@
+{
+  "id": "crawl_5225dd35aace926d",
+  "title": "下载APP",
+  "url": "https://zhidao.baidu.com/activity/simpleindexact?tplName=nareplace&type=pc",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"zhidao.baidu.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=zhidao.baidu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=zhidao.baidu.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zhidao-baidu-com-ef848ee1663c.json",
+  "source": "crawler",
+  "keywords": [
+    "下载app",
+    "zhidao",
+    "baidu",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:53:30.921Z",
+  "host": "zhidao.baidu.com"
+}

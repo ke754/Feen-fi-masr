@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a8bcd0e4ea1f089a",
+  "title": "Weather",
+  "url": "https://www.bbc.co.uk/weather",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"search.bbc.co.uk\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"search.bbc.co.uk\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-co-uk-a8bcd0e4ea1f.json",
+  "source": "crawler",
+  "keywords": [
+    "weather",
+    "www",
+    "bbc",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-24T02:53:31.838Z",
+  "host": "www.bbc.co.uk"
+}

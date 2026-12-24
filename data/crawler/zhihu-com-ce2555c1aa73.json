@@ -1,0 +1,35 @@
+{
+  "id": "bing_ce2555c1aa73d968",
+  "title": "在电脑上，按下按键'P'没有反应，有什么解决的办法?",
+  "url": "https://www.zhihu.com/question/334145573",
+  "description": "1.按下硬件键盘'P',无任何反应；2.打开软件键盘，按下'P'也没有反应；3.其他按键无问题…",
+  "snippet": "1.按下硬件键盘'P',无任何反应；2.打开软件键盘，按下'P'也没有反应；3.其他按键无问题…",
+  "image": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zhihu-com-ce2555c1aa73.json",
+  "source": "bing",
+  "keywords": [
+    "在电脑上",
+    "按下按键",
+    "没有反应",
+    "有什么解决的办法",
+    "按下硬件键盘",
+    "无任何反应",
+    "打开软件键盘",
+    "按下",
+    "也没有反应",
+    "其他按键无问题",
+    "www",
+    "zhihu",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T02:53:25.805Z",
+  "host": "www.zhihu.com"
+}
