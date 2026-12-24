@@ -1,0 +1,28 @@
+{
+  "id": "crawl_879bf7602abe9c92",
+  "title": "الدعم والأسئلة الشائعة",
+  "url": "https://support.xhamsterlive.com/hc/ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhamsterlive.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhamsterlive.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.xhamsterlive.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.xhamsterlive.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-xhamsterlive-com-879bf7602abe.json",
+  "source": "crawler",
+  "keywords": [
+    "الدعم",
+    "والأسئلة",
+    "الشائعة",
+    "support",
+    "xhamsterlive",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:36:16.850Z",
+  "host": "support.xhamsterlive.com"
+}
