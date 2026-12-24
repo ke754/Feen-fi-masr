@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "alg": "aes-256-gcm",
+  "iv": "KUHCB3wOpqSn+uh+",
+  "tag": "EdMmKSEMqGWuIVm2mx3EVg==",
+  "data": "5luzG5O90Rrq+biQBlCbzbzMJwc9C8sOIUzpoQEho5LT+9n/GjSd+MPr/gsVl9Y8OgSqWeE3I0+UQsm+k7vjeLc0SFnxvcdjn3MoXMMVpirNKEsL1IEZ0iwJ6BiKDeg46S11eJH7nY4xdRDflsrRK5IlQBESwIVg4pXioJWv0Qzyq1IWN0iI+kA1W8Unx04Uh0fnRyZf0sGR7DI0+JaUhhGMzsSl5bGxj/4ygg/o9x4huJPMTNpkGZTo5I+HBHjhRRxKCbIE+Yku5FABnxAFrzOAQnC6A1Cmx7UgPNdWNHWaEoF4xZo96B507BfZ6LDITZgzxeuKZ6vSLxY5V6UtjQIlKcueiL/5w3d6VaDV3JMKEKZ5CcLt2wpIfwA0FdLiHmAQEnjoCjhCi2+gaVCp5qFS2QWIpOThkloMXsfmzi3/S75PrF1fwEPwpfYHMgkA2W9g6Td46jjuWIsfwdFPiCKyd0tKuEuucc3kLgASWJtG07dwwOOGcGEP8h6IOkz2OXVTkkFFJWO8qDc9pUfrIoTPWwWoMv/6PpA2+9i8ni/KyEZnERNdvisJ2zXp",
+  "updatedAt": "2026-12-24T03:06:09.949Z"
+}
