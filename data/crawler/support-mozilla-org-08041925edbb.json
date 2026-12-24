@@ -1,0 +1,26 @@
+{
+  "id": "crawl_08041925edbb0360",
+  "title": "الدعم",
+  "url": "https://support.mozilla.org/?utm_source=www.firefox.com&utm_medium=referral&utm_campaign=nav&utm_content=resources",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.mozilla.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.mozilla.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-mozilla-org-08041925edbb.json",
+  "source": "crawler",
+  "keywords": [
+    "الدعم",
+    "support",
+    "mozilla",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.024Z",
+  "host": "support.mozilla.org"
+}

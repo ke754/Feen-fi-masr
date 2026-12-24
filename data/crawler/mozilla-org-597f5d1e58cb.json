@@ -1,0 +1,26 @@
+{
+  "id": "crawl_2ef58c5f8417963e",
+  "title": "الميزات",
+  "url": "https://www.mozilla.org/ar/features/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.mozilla.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.mozilla.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mozilla-org-597f5d1e58cb.json",
+  "source": "crawler",
+  "keywords": [
+    "الميزات",
+    "www",
+    "mozilla",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.024Z",
+  "host": "www.mozilla.org"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "crawl_6842fb8c8f8d8de2",
+  "title": "تدوين صوتي",
+  "url": "https://www.youtube.com/@firefox/podcasts?utm_source=www.firefox.com&utm_medium=referral&utm_campaign=nav&utm_content=resources",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 70,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "الرابط يحتوي على بيانات دخول أو رمز @ مريب"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-6842fb8c8f8d.json",
+  "source": "crawler",
+  "keywords": [
+    "تدوين",
+    "صوتي",
+    "www",
+    "youtube",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.024Z",
+  "host": "www.youtube.com"
+}

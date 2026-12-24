@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0fe7292be8db9b00",
+  "title": "Cart £0.00 (0)",
+  "url": "https://cbswag.com/cart",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cbswag.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cbswag.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=cbswag.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cbswag.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cbswag-com-0fe7292be8db.json",
+  "source": "crawler",
+  "keywords": [
+    "cart",
+    "00",
+    "cbswag",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T05:06:18.578Z",
+  "host": "cbswag.com"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_f2ddc6125d542fcc",
+  "title": "حجب تسجيل البصمات",
+  "url": "https://www.mozilla.org/ar/features/block-fingerprinting/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.mozilla.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.mozilla.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mozilla-org-e395ee79f935.json",
+  "source": "crawler",
+  "keywords": [
+    "حجب",
+    "تسجيل",
+    "البصمات",
+    "www",
+    "mozilla",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.024Z",
+  "host": "www.mozilla.org"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "crawl_a7c585ff9e920c96",
+  "title": "تنزيل Firefox ESR 32-بت",
+  "url": "https://download.mozilla.org/?product=firefox-esr115-latest-ssl&os=win&lang=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=download.mozilla.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=download.mozilla.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "download-mozilla-org-a7c585ff9e92.json",
+  "source": "crawler",
+  "keywords": [
+    "تنزيل",
+    "firefox",
+    "esr",
+    "32",
+    "بت",
+    "download",
+    "mozilla",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.024Z",
+  "host": "download.mozilla.org"
+}

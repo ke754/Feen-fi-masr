@@ -1,0 +1,26 @@
+{
+  "id": "crawl_26613ddd2c0ab11b",
+  "title": "مدعومًا",
+  "url": "https://support.mozilla.org/kb/firefox-users-macos-1012-1013-1014-moving-to-extended-support",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.mozilla.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.mozilla.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-mozilla-org-26613ddd2c0a.json",
+  "source": "crawler",
+  "keywords": [
+    "مدعوما",
+    "support",
+    "mozilla",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.024Z",
+  "host": "support.mozilla.org"
+}

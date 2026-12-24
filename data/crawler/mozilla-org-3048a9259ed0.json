@@ -1,0 +1,29 @@
+{
+  "id": "crawl_1dffa219ce7ac515",
+  "title": "إعدادات ملفات تعريف الارتباط",
+  "url": "https://www.mozilla.org/ar/privacy/websites/cookie-settings/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.mozilla.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.mozilla.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.mozilla.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "mozilla-org-3048a9259ed0.json",
+  "source": "crawler",
+  "keywords": [
+    "إعدادات",
+    "ملفات",
+    "تعريف",
+    "الارتباط",
+    "www",
+    "mozilla",
+    "org"
+  ],
+  "crawledAt": "2026-12-24T05:06:19.023Z",
+  "host": "www.mozilla.org"
+}
