@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-24T02:36:03.269Z",
-  "engine": "Feen-AI Persona & Continuous Web Knowledge Engine",
-  "learnedChannelsCount": 1,
+  "updatedAt": "2026-12-24T02:37:51.419Z",
+  "engine": "Feen-AI YouTube Persona Engine v1",
+  "learnedChannelsCount": 2,
   "channels": [
+    {
+      "id": "persona_403dcf9ba838",
+      "channelName": "BarryTube",
+      "handle": "@barrytube",
+      "topics": [
+        "أحداث وتحديات سوشيال ميديا",
+        "ألعاب الفيديو وقصص سرقة أو قضايا قانونية",
+        "مقالب ومغامرات غير تقليدية"
+      ],
+      "videosAnalyzed": 15,
+      "extractedAt": "2026-12-24T02:37:50.424Z"
+    },
     {
       "id": "persona_4db254421024",
       "channelName": "Elzero Web School",
@@ -20,9 +32,5 @@
     "factLock": true,
     "simulationDisclosure": true,
     "encryptedPerUserFolders": true
-  },
-  "totalLearnedFacts": 31,
-  "totalLearningCycles": 2,
-  "lastLearnedTopic": "برمجة وتطوير الويب",
-  "lastLearnedAt": "2026-12-24T02:36:03.269Z"
+  }
 }
