@@ -1,0 +1,38 @@
+{
+  "id": "bing_f4bef742aa60473f",
+  "title": "YouTube UK",
+  "url": "https://music.youtube.com/channel/UCULkRHBdLC5ZcEQBaL0oYHQ",
+  "description": "ملف شخصي • ‎@YouTubeUK",
+  "snippet": "Videos Adam Buxton's YouTube Song - YouTube Music Awards, London YouTube UK • 61K views Conor Maynard \"R U Crazy\" - …",
+  "image": "https://yt3.googleusercontent.com/6oqFrn4ZKtU_C12VUdEm3yPP8lbm5S__OHB9n0jRlN95z0h-r-fcIHvd891CUQXwus6MBhcp=w544-c-h544-k-c0x00ffffff-no-l90-rj",
+  "favicon": "https://www.google.com/s2/favicons?domain=music.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "music-youtube-com-961c7521a5de.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "uk",
+    "videos",
+    "adam",
+    "buxton",
+    "song",
+    "music",
+    "awards",
+    "london",
+    "61k",
+    "views",
+    "conor",
+    "maynard",
+    "crazy",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "music.youtube.com"
+}

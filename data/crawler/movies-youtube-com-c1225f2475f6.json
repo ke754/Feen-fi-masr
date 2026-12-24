@@ -1,0 +1,38 @@
+{
+  "id": "bing_4cca3416d8b4f6d4",
+  "title": "Movies & TV - YouTube",
+  "url": "https://movies.youtube.com/",
+  "description": "From award-winning hits to independent releases, watch on any device and from the comfort of your home.",
+  "snippet": "From award-winning hits to independent releases, watch on any device and from the comfort of your home.",
+  "image": "https://www.google.com/s2/favicons?domain=movies.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=movies.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "movies-youtube-com-c1225f2475f6.json",
+  "source": "bing",
+  "keywords": [
+    "movies",
+    "tv",
+    "youtube",
+    "from",
+    "award",
+    "winning",
+    "hits",
+    "to",
+    "independent",
+    "releases",
+    "watch",
+    "on",
+    "any",
+    "device",
+    "and"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "movies.youtube.com"
+}

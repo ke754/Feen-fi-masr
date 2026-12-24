@@ -1,0 +1,38 @@
+{
+  "id": "bing_046a1e99533f9f6e",
+  "title": "YouTube UK",
+  "url": "https://www.youtube.com/youtubeuk",
+  "description": "Welcome to YouTube's UK Spotlight channel, your daily go-to for discovering what's new and trending around in the UK. From music …",
+  "snippet": "Welcome to YouTube's UK Spotlight channel, your daily go-to for discovering what's new and trending around in the UK. From music …",
+  "image": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-046a1e99533f.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "uk",
+    "welcome",
+    "to",
+    "spotlight",
+    "channel",
+    "your",
+    "daily",
+    "go",
+    "for",
+    "discovering",
+    "what",
+    "new",
+    "and",
+    "trending"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "www.youtube.com"
+}

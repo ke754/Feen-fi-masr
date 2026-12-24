@@ -1,0 +1,38 @@
+{
+  "id": "bing_4f792e881b5d72be",
+  "title": "Official Charts - YouTube",
+  "url": "https://www.youtube.com/OfficialCharts",
+  "description": "The home of the UK's Official Charts on YouTube. Visit us at www.OfficialCharts.com for exclusive chart news, interviews and our …",
+  "snippet": "The home of the UK's Official Charts on YouTube. Visit us at www.OfficialCharts.com for exclusive chart news, interviews and our …",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-99129970b698.json",
+  "source": "bing",
+  "keywords": [
+    "official",
+    "charts",
+    "youtube",
+    "the",
+    "home",
+    "of",
+    "uk",
+    "on",
+    "visit",
+    "us",
+    "at",
+    "www",
+    "officialcharts",
+    "com",
+    "for"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "www.youtube.com"
+}

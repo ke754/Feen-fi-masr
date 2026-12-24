@@ -1,0 +1,38 @@
+{
+  "id": "bing_9e40675f6e0879ef",
+  "title": "YouTube",
+  "url": "https://www.youtube.com/feed/uk",
+  "description": "Videos you watch may be added to the TV's watch history and influence TV recommendations. To avoid this, cancel and sign in to …",
+  "snippet": "Videos you watch may be added to the TV's watch history and influence TV recommendations. To avoid this, cancel and sign in to …",
+  "image": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-9e40675f6e08.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "videos",
+    "you",
+    "watch",
+    "may",
+    "be",
+    "added",
+    "to",
+    "the",
+    "tv",
+    "history",
+    "and",
+    "influence",
+    "recommendations",
+    "avoid"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "www.youtube.com"
+}

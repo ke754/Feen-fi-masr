@@ -1,0 +1,38 @@
+{
+  "id": "bing_229a08dc50aa2060",
+  "title": "YouTube Music",
+  "url": "https://music.youtube.com/uk/",
+  "description": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live …",
+  "snippet": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live …",
+  "image": "https://www.google.com/s2/favicons?domain=music.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=music.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "music-youtube-com-76174b9fe33d.json",
+  "source": "bing",
+  "keywords": [
+    "youtube",
+    "music",
+    "with",
+    "the",
+    "app",
+    "enjoy",
+    "over",
+    "100",
+    "million",
+    "songs",
+    "at",
+    "your",
+    "fingertips",
+    "plus",
+    "albums"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "music.youtube.com"
+}

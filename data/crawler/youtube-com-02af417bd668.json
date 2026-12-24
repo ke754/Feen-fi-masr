@@ -1,0 +1,34 @@
+{
+  "id": "bing_02af417bd6682603",
+  "title": "uk - YouTube",
+  "url": "https://www.youtube.com/uk/en-gb",
+  "description": "uk @uk-ow6sz 1.55K More about this channel ...more More about this channel ...more ...more Subscribe",
+  "snippet": "uk @uk-ow6sz 1.55K More about this channel ...more More about this channel ...more ...more Subscribe",
+  "image": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-02af417bd668.json",
+  "source": "bing",
+  "keywords": [
+    "uk",
+    "youtube",
+    "ow6sz",
+    "55k",
+    "more",
+    "about",
+    "this",
+    "channel",
+    "subscribe",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T04:06:15.321Z",
+  "host": "www.youtube.com"
+}
