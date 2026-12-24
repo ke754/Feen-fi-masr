@@ -2,9 +2,9 @@
   "id": "bing_af4031af64b720d3",
   "title": "Home - Open Banking",
   "url": "https://www.openbanking.org.uk/",
-  "description": "Explore the many practical ways that open banking can help you take control of your finances. Open banking is a secure way to help you understand your day-to-day finances, find cost-effective lending, and help tackle debt.",
+  "description": "The trusted financial innovation that connects banks and fintechs to help the UK's consumers and businesses take control of their finances.",
   "snippet": "Explore the many practical ways that open banking can help you take control of your finances. Open banking is a secure way to help you understand your day-to-day finances, find cost-effective lending, and help tackle debt.",
-  "image": "https://www.google.com/s2/favicons?domain=www.openbanking.org.uk&sz=128",
+  "image": "https://www.openbanking.org.uk/wp-content/uploads/OBL_Standard_logotype_white_TM.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.openbanking.org.uk&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "control",
     "of"
   ],
-  "crawledAt": "2026-12-24T03:46:15.229Z",
+  "crawledAt": "2026-12-24T04:41:15.224Z",
   "host": "www.openbanking.org.uk"
 }

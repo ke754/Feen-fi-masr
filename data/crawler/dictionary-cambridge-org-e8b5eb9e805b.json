@@ -2,9 +2,9 @@
   "id": "bing_e8b5eb9e805b2c50",
   "title": "OPEN | English meaning - Cambridge Dictionary",
   "url": "https://dictionary.cambridge.org/dictionary/english/open",
-  "description": "OPEN definition: 1. not closed or fastened: 2. ready to be used or ready to provide a service: 3. not closed in or…. Learn more.",
+  "description": "OPEN definition: 1. not closed or fastened: 2. ready to be used or ready to provide a service: 3. not closed in or&hellip;. Learn more.",
   "snippet": "OPEN definition: 1. not closed or fastened: 2. ready to be used or ready to provide a service: 3. not closed in or…. Learn more.",
-  "image": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "image": "https://dictionary.cambridge.org/external/images/og-image.png",
   "favicon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "used",
     "provide"
   ],
-  "crawledAt": "2026-12-24T03:46:15.229Z",
+  "crawledAt": "2026-12-24T04:41:15.224Z",
   "host": "dictionary.cambridge.org"
 }

@@ -2,7 +2,7 @@
   "id": "local_site_site-1791374245864",
   "title": "CoolVault",
   "url": "https://coolvault.vercel.app",
-  "description": "نظام التخزين السحابي المشفر",
+  "description": "منصة تخزين سحابي احترافية مشفرة بتقنية AES-256-GCM مع ربط مباشر بمستودع GitHub للنسخ الاحتياطي الآمن وخزن الملفات.",
   "snippet": "نظام التخزين السحابي المشفر",
   "image": "https://www.google.com/s2/favicons?domain=coolvault.vercel.app&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=coolvault.vercel.app&sz=128",
@@ -32,7 +32,7 @@
     "في",
     "الاسسيات"
   ],
-  "crawledAt": "2026-12-24T03:51:15.524Z",
+  "crawledAt": "2026-12-24T04:41:15.558Z",
   "category": "منصات رقمية",
   "host": "coolvault.vercel.app"
 }
