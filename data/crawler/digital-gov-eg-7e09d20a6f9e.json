@@ -1,0 +1,38 @@
+{
+  "id": "google_d6c8fc3279fa326b",
+  "title": "مصر الرقمية",
+  "url": "https://digital.gov.eg/gov-services/%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/03",
+  "description": "بوابة الخدمات الحكومية منصة تقدم لكم الخدمات الحكومية الرقمية بشكل مّيسر وشخصى وحديث.",
+  "snippet": "عدالة مصر الرقمية خدمات متعلقة بالنواحي الجنائية والمدنية والاقتصادية والإدارية كل الخدمات الحكومية > عدالة مصر الرقمية > خدمات المحاكم خدمات المحاكم المحكمة الدستورية العليا خدمات القضايا",
+  "image": "https://digital.gov.eg/logoDark.svg",
+  "favicon": "https://www.google.com/s2/favicons?domain=digital.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "digital-gov-eg-7e09d20a6f9e.json",
+  "source": "google",
+  "keywords": [
+    "مصر",
+    "الرقمية",
+    "عدالة",
+    "خدمات",
+    "متعلقة",
+    "بالنواحي",
+    "الجنائية",
+    "والمدنية",
+    "والاقتصادية",
+    "والإدارية",
+    "كل",
+    "الخدمات",
+    "الحكومية",
+    "المحاكم",
+    "المحكمة"
+  ],
+  "crawledAt": "2026-12-24T04:31:15.807Z",
+  "host": "digital.gov.eg"
+}

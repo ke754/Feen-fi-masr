@@ -1,0 +1,30 @@
+{
+  "id": "crawl_53b34178354235e3",
+  "title": "مصلحة الأحوال المدنية",
+  "url": "https://cso.moi.gov.eg/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.khadamatmisr.gov.eg\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.khadamatmisr.gov.eg\".",
+  "image": "https://www.google.com/s2/favicons?domain=cso.moi.gov.eg&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cso.moi.gov.eg&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cso-moi-gov-eg-7f34c5736785.json",
+  "source": "crawler",
+  "keywords": [
+    "مصلحة",
+    "الأحوال",
+    "المدنية",
+    "cso",
+    "moi",
+    "gov",
+    "eg"
+  ],
+  "crawledAt": "2026-12-24T04:31:18.299Z",
+  "host": "cso.moi.gov.eg"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "crawl_1f1d1c5fb6fae31d",
+  "title": "صِحَّة وَلِيَاقَة منظومة العافية والنشاط المتكاملة",
+  "url": "https://elshemy.me/health/index.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elshemy.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"elshemy.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=elshemy.me&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=elshemy.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "elshemy-me-1f1d1c5fb6fa.json",
+  "source": "crawler",
+  "keywords": [
+    "صحة",
+    "ولياقة",
+    "منظومة",
+    "العافية",
+    "والنشاط",
+    "المتكاملة",
+    "elshemy",
+    "me"
+  ],
+  "crawledAt": "2026-12-24T04:31:17.164Z",
+  "host": "elshemy.me"
+}

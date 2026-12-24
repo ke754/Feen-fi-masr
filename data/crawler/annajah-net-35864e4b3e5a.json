@@ -1,0 +1,26 @@
+{
+  "id": "crawl_35864e4b3e5a8564",
+  "title": "الدخول",
+  "url": "https://www.annajah.net/login",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.annajah.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.annajah.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.annajah.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.annajah.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "annajah-net-35864e4b3e5a.json",
+  "source": "crawler",
+  "keywords": [
+    "الدخول",
+    "www",
+    "annajah",
+    "net"
+  ],
+  "crawledAt": "2026-12-24T04:31:17.879Z",
+  "host": "www.annajah.net"
+}
