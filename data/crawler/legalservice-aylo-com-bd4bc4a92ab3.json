@@ -1,0 +1,30 @@
+{
+  "id": "crawl_bd4bc4a92ab31a5b",
+  "title": "إشعار موجه لجهات إنفاذ القانون",
+  "url": "https://legalservice.aylo.com/legal/datarequest",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.youporn.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.youporn.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=legalservice.aylo.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=legalservice.aylo.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "legalservice-aylo-com-bd4bc4a92ab3.json",
+  "source": "crawler",
+  "keywords": [
+    "إشعار",
+    "موجه",
+    "لجهات",
+    "إنفاذ",
+    "القانون",
+    "legalservice",
+    "aylo",
+    "com"
+  ],
+  "crawledAt": "2026-12-24T03:11:16.921Z",
+  "host": "legalservice.aylo.com"
+}
