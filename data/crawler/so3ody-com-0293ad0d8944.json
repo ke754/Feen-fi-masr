@@ -1,0 +1,27 @@
+{
+  "id": "crawl_0293ad0d89443c57",
+  "title": "مركز المباريات",
+  "url": "https://www.so3ody.com/today",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.so3ody.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.so3ody.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.so3ody.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.so3ody.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "so3ody-com-0293ad0d8944.json",
+  "source": "crawler",
+  "keywords": [
+    "مركز",
+    "المباريات",
+    "www",
+    "so3ody",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:54:34.706Z",
+  "host": "www.so3ody.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_3a0dc9824e400aff",
+  "title": "الرئيسية",
+  "url": "https://www.hespress.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hespress.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hespress.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.hespress.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.hespress.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "hespress-com-79b64779bdfc.json",
+  "source": "crawler",
+  "keywords": [
+    "الرئيسية",
+    "www",
+    "hespress",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:54:34.124Z",
+  "host": "www.hespress.com"
+}

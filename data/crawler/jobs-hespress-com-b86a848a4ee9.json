@@ -1,0 +1,27 @@
+{
+  "id": "crawl_67d7561b058acbd4",
+  "title": "وظائف شاغرة",
+  "url": "https://jobs.hespress.com/jobs/Careers",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hespress.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hespress.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=jobs.hespress.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=jobs.hespress.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "jobs-hespress-com-b86a848a4ee9.json",
+  "source": "crawler",
+  "keywords": [
+    "وظائف",
+    "شاغرة",
+    "jobs",
+    "hespress",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:54:34.126Z",
+  "host": "jobs.hespress.com"
+}

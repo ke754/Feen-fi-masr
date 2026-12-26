@@ -1,0 +1,28 @@
+{
+  "id": "crawl_e24ca188d7dbd259",
+  "title": "نتائج انتخابات 2026",
+  "url": "https://elections.hespress.com/ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hespress.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.hespress.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=elections.hespress.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=elections.hespress.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "elections-hespress-com-e24ca188d7db.json",
+  "source": "crawler",
+  "keywords": [
+    "نتائج",
+    "انتخابات",
+    "2026",
+    "elections",
+    "hespress",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:54:34.124Z",
+  "host": "elections.hespress.com"
+}

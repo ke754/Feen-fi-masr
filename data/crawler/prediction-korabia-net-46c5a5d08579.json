@@ -1,0 +1,27 @@
+{
+  "id": "crawl_69d1af7b5a185c3b",
+  "title": "مسابقه التوقعات",
+  "url": "https://prediction.korabia.net/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.korabia.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.korabia.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=prediction.korabia.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=prediction.korabia.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "prediction-korabia-net-46c5a5d08579.json",
+  "source": "crawler",
+  "keywords": [
+    "مسابقه",
+    "التوقعات",
+    "prediction",
+    "korabia",
+    "net"
+  ],
+  "crawledAt": "2026-12-26T02:54:35.194Z",
+  "host": "prediction.korabia.net"
+}
