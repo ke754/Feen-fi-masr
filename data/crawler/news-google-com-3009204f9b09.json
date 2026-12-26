@@ -1,0 +1,30 @@
+{
+  "id": "gnews_58ad0d808f8364a1",
+  "title": "مشكلة رائدات الأعمال - Wamda",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1SVpEczB5R1lVejYzLWJpTkt3Ykc5RUtGNDdtb29tQTVWRU83RGRXSzQxZHRIZ0V6TGVyeTEzRXdGbDJ1QjFKM3FtakpuSnhvSEdNUGQ2YnZtUWxBQnc0YmdPcU4wMEpHeWRGWFRDQnRUWEpCdFE?oc=5",
+  "description": "منشور عبر Wamda — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر Wamda — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-3009204f9b09.json",
+  "source": "google",
+  "keywords": [
+    "مشكلة",
+    "رائدات",
+    "الأعمال",
+    "wamda",
+    "news",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:24:32.319Z",
+  "host": "news.google.com"
+}
