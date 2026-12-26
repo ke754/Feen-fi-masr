@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:35:35.997Z",
+  "updatedAt": "2026-12-26T02:41:35.099Z",
   "engine": "Feen-AI Persona & Continuous Web Knowledge Engine",
   "learnedChannelsCount": 3,
   "channels": [
@@ -45,8 +45,8 @@
     "simulationDisclosure": true,
     "encryptedPerUserFolders": true
   },
-  "totalLearnedFacts": 337,
-  "totalLearningCycles": 7,
-  "lastLearnedTopic": "أساسيات الكهرباء والسباكة المنزلية",
-  "lastLearnedAt": "2026-12-26T02:35:35.997Z"
+  "totalLearnedFacts": 344,
+  "totalLearningCycles": 8,
+  "lastLearnedTopic": "الصحة والتغذية السليمة",
+  "lastLearnedAt": "2026-12-26T02:41:35.099Z"
 }
