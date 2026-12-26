@@ -1,0 +1,26 @@
+{
+  "id": "crawl_fe84ca9cc856881c",
+  "title": "Collaboration",
+  "url": "https://devforum.roblox.com/c/collaboration/81",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=devforum.roblox.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=devforum.roblox.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "devforum-roblox-com-fe84ca9cc856.json",
+  "source": "crawler",
+  "keywords": [
+    "collaboration",
+    "devforum",
+    "roblox",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:29:34.401Z",
+  "host": "devforum.roblox.com"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "crawl_e48ece24bb9ef260",
+  "title": "About the Find and Hire Talent category",
+  "url": "https://devforum.roblox.com/t/about-the-find-and-hire-talent-category/153748",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=devforum.roblox.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=devforum.roblox.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "devforum-roblox-com-e48ece24bb9e.json",
+  "source": "crawler",
+  "keywords": [
+    "about",
+    "the",
+    "find",
+    "and",
+    "hire",
+    "talent",
+    "category",
+    "devforum",
+    "roblox",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:29:34.401Z",
+  "host": "devforum.roblox.com"
+}

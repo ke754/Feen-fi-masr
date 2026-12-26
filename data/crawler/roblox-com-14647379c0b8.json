@@ -2,9 +2,9 @@
   "id": "bing_f21cf567240dff62",
   "title": "Roblox",
   "url": "https://www.roblox.com/",
-  "description": "Roblox is the world's largest social platform for play. We help power the imaginations of people around the world.",
+  "description": "Roblox عالم افتراضي يتيح لك تصميم التجارب ومشاركة مرحها مع الأصدقاء بشخصيات افتراضية كما تتخيلها. انضم إلى الملايين من الناس واكتشف مجموعة متنامية من التجارب الغامرة التي أنشأها أشخاص من مجتمع عالمي!",
   "snippet": "Roblox is the world's largest social platform for play. We help power the imaginations of people around the world.",
-  "image": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "image": "https://images.rbxcdn.com/5348266ea6c5e67b19d6a814cbbb70f6.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "of",
     "people"
   ],
-  "crawledAt": "2026-12-26T01:59:43.981Z",
+  "crawledAt": "2026-12-26T02:29:32.135Z",
   "host": "www.roblox.com"
 }
