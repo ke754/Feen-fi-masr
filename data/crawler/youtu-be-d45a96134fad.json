@@ -1,0 +1,30 @@
+{
+  "id": "crawl_2deb82885bd03b30",
+  "title": "https://youtu.be/_830GI4lJIM?si=n-7bJ4O-ha-x8wwC",
+  "url": "https://youtu.be/_830GI4lJIM?si=n-7bJ4O-ha-x8wwC",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=youtu.be&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=youtu.be&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "youtu-be-d45a96134fad.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "youtu",
+    "be",
+    "830gi4ljim",
+    "si",
+    "7bj4o",
+    "ha",
+    "x8wwc"
+  ],
+  "crawledAt": "2026-12-26T02:04:34.575Z",
+  "host": "youtu.be"
+}

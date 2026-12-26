@@ -1,0 +1,27 @@
+{
+  "id": "crawl_2c7d0d07881cb841",
+  "title": "v3 Playground",
+  "url": "https://www.roblox.com/games/117501901079852/TopbarPlus",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "roblox-com-d4b9473cefaf.json",
+  "source": "crawler",
+  "keywords": [
+    "v3",
+    "playground",
+    "www",
+    "roblox",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:04:34.450Z",
+  "host": "www.roblox.com"
+}

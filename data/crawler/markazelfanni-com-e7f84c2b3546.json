@@ -1,0 +1,25 @@
+{
+  "id": "crawl_063b2224c5364fc2",
+  "title": "الخدمات",
+  "url": "https://markazelfanni.com/services/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"markazelfanni.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"markazelfanni.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=markazelfanni.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=markazelfanni.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "markazelfanni-com-e7f84c2b3546.json",
+  "source": "crawler",
+  "keywords": [
+    "الخدمات",
+    "markazelfanni",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:04:35.250Z",
+  "host": "markazelfanni.com"
+}

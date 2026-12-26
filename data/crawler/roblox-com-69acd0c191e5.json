@@ -1,0 +1,27 @@
+{
+  "id": "crawl_69acd0c191e5a76d",
+  "title": "شروط الخدمة",
+  "url": "http://www.roblox.com/info/terms",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "roblox-com-69acd0c191e5.json",
+  "source": "crawler",
+  "keywords": [
+    "شروط",
+    "الخدمة",
+    "www",
+    "roblox",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:04:34.397Z",
+  "host": "www.roblox.com"
+}

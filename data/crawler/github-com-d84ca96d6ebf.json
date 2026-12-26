@@ -1,0 +1,26 @@
+{
+  "id": "crawl_d68767201053532e",
+  "title": "Releases",
+  "url": "https://github.com/smartbone-org/SmartBone-2/releases",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "github-com-d84ca96d6ebf.json",
+  "source": "crawler",
+  "keywords": [
+    "releases",
+    "github",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:04:34.396Z",
+  "host": "github.com"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "crawl_0eec0818c2dcc8e2",
+  "title": "Discourse",
+  "url": "http://www.discourse.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.discourse.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.discourse.org&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "discourse-org-d8586cabab3d.json",
+  "source": "crawler",
+  "keywords": [
+    "discourse",
+    "www",
+    "org"
+  ],
+  "crawledAt": "2026-12-26T02:04:34.575Z",
+  "host": "www.discourse.org"
+}

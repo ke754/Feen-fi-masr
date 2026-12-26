@@ -1,0 +1,25 @@
+{
+  "id": "crawl_bed999dbb74f7bec",
+  "title": "واتساب",
+  "url": "https://wa.me/201108188288",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"markazelfanni.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"markazelfanni.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wa-me-bed999dbb74f.json",
+  "source": "crawler",
+  "keywords": [
+    "واتساب",
+    "wa",
+    "me"
+  ],
+  "crawledAt": "2026-12-26T02:04:35.251Z",
+  "host": "wa.me"
+}

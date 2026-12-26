@@ -1,0 +1,27 @@
+{
+  "id": "crawl_ba46fdf561633c26",
+  "title": "SmartBone Editor",
+  "url": "https://www.roblox.com/games/18416388492/SmartBone-Editor",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"devforum.roblox.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.roblox.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "roblox-com-bd16635940b5.json",
+  "source": "crawler",
+  "keywords": [
+    "smartbone",
+    "editor",
+    "www",
+    "roblox",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:04:34.396Z",
+  "host": "www.roblox.com"
+}
