@@ -3,7 +3,7 @@
   "title": "Instagram - Official Site",
   "url": "https://www.instagram.com/",
   "description": "يمكنك إنشاء حساب أو تسجيل الدخول إلى Instagram - شارك ما يهمك مع الأشخاص الذين يفهمونك.",
-  "snippet": "Create an account or log in to Instagram - A simple, fun & creative way to capture, edit & share photos, videos & messages with …قراءة المزيد",
+  "snippet": "Create an account or log in to Instagram - A simple, fun & creative way to capture, edit & share photos, videos & messages with …",
   "image": "https://static.cdninstagram.com/rsrc.php/v4/yD/r/R0fBIMurK8v.png",
   "favicon": "https://www.google.com/s2/favicons?domain=instagram.com&sz=128",
   "isSafe": true,
@@ -32,7 +32,7 @@
     "official",
     "site"
   ],
-  "crawledAt": "2026-12-24T03:06:15.314Z",
+  "crawledAt": "2026-12-26T02:14:32.194Z",
   "category": "تواصل اجتماعي",
   "host": "instagram.com"
 }
