@@ -1,0 +1,27 @@
+{
+  "id": "crawl_9d8d71d156987374",
+  "title": "Hausa",
+  "url": "https://ha.wikipedia.org/wiki/Manzoor_Mengal",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ha.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ha.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ha-wikipedia-org-b287225c2b6f.json",
+  "source": "crawler",
+  "keywords": [
+    "hausa",
+    "ha",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-26T02:15:02.617Z",
+  "host": "ha.wikipedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_ddf02f3b5d38d162",
+  "title": "Cebuano",
+  "url": "https://ceb.wikipedia.org/wiki/Dr._Neo_Cortex",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ceb.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ceb.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ceb-wikipedia-org-65664a6ab299.json",
+  "source": "crawler",
+  "keywords": [
+    "cebuano",
+    "ceb",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-26T02:15:02.584Z",
+  "host": "ceb.wikipedia.org"
+}

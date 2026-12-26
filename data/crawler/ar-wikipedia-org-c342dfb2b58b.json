@@ -1,0 +1,27 @@
+{
+  "id": "bing_wiki_e1b7cf734ac635c9",
+  "title": "دكتور نيو كورتيكس — ويكيبيديا",
+  "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%83%D8%AA%D9%88%D8%B1_%D9%86%D9%8A%D9%88_%D9%83%D9%88%D8%B1%D8%AA%D9%8A%D9%83%D8%B3",
+  "description": "مقالة ومعلومات موثوقة حول دكتور نيو كورتيكس.",
+  "snippet": "مقالة ومعلومات موثوقة حول دكتور نيو كورتيكس.",
+  "image": "https://upload.wikimedia.org/wikipedia/ar/3/32/Neo_Cortex_CTR.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-c342dfb2b58b.json",
+  "source": "bing",
+  "keywords": [
+    "دكتور",
+    "نيو",
+    "كورتيكس",
+    "ويكيبيديا"
+  ],
+  "crawledAt": "2026-12-26T02:15:01.320Z",
+  "host": "ar.wikipedia.org"
+}

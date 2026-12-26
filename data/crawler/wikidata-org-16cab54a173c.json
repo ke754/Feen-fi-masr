@@ -1,0 +1,28 @@
+{
+  "id": "crawl_9d1cff8bc0f12b2f",
+  "title": "عنصر ويكي بيانات",
+  "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q74482551",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.wikidata.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.wikidata.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wikidata-org-16cab54a173c.json",
+  "source": "crawler",
+  "keywords": [
+    "عنصر",
+    "ويكي",
+    "بيانات",
+    "www",
+    "wikidata",
+    "org"
+  ],
+  "crawledAt": "2026-12-26T02:15:02.618Z",
+  "host": "www.wikidata.org"
+}

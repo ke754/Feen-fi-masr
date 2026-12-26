@@ -1,0 +1,27 @@
+{
+  "id": "crawl_da7a74e78724381e",
+  "title": "Ελληνικά",
+  "url": "https://el.wikipedia.org/wiki/Doctor_Neo_Cortex",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=el.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=el.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "el-wikipedia-org-108437f78373.json",
+  "source": "crawler",
+  "keywords": [
+    "ελληνικά",
+    "el",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-26T02:15:02.584Z",
+  "host": "el.wikipedia.org"
+}
