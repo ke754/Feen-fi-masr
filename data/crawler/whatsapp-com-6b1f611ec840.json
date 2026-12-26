@@ -1,0 +1,26 @@
+{
+  "id": "crawl_6b1f611ec8409e2e",
+  "title": "المراسلة",
+  "url": "https://www.whatsapp.com/messaging",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-6b1f611ec840.json",
+  "source": "crawler",
+  "keywords": [
+    "المراسلة",
+    "www",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:09:47.921Z",
+  "host": "www.whatsapp.com"
+}

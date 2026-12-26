@@ -1,0 +1,26 @@
+{
+  "id": "crawl_31c306ffaba963e6",
+  "title": "الحالة",
+  "url": "https://www.whatsapp.com/status",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-31c306ffaba9.json",
+  "source": "crawler",
+  "keywords": [
+    "الحالة",
+    "www",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-26T02:09:47.921Z",
+  "host": "www.whatsapp.com"
+}
