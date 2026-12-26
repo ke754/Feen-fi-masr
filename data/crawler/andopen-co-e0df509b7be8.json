@@ -1,0 +1,25 @@
+{
+  "id": "crawl_e0df509b7be8e1f5",
+  "title": "Overview",
+  "url": "https://andopen.co/product/platform",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"andopen.co\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"andopen.co\".",
+  "image": "https://www.google.com/s2/favicons?domain=andopen.co&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=andopen.co&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "andopen-co-e0df509b7be8.json",
+  "source": "crawler",
+  "keywords": [
+    "overview",
+    "andopen",
+    "co"
+  ],
+  "crawledAt": "2026-12-26T02:44:34.327Z",
+  "host": "andopen.co"
+}

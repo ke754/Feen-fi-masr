@@ -1,0 +1,26 @@
+{
+  "id": "crawl_4a7152f695019476",
+  "title": "Request a demo",
+  "url": "https://andopen.co/get-started",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"andopen.co\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"andopen.co\".",
+  "image": "https://www.google.com/s2/favicons?domain=andopen.co&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=andopen.co&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "andopen-co-4a7152f69501.json",
+  "source": "crawler",
+  "keywords": [
+    "request",
+    "demo",
+    "andopen",
+    "co"
+  ],
+  "crawledAt": "2026-12-26T02:44:34.327Z",
+  "host": "andopen.co"
+}

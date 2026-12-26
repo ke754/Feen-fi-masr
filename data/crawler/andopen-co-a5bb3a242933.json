@@ -4,7 +4,7 @@
   "url": "https://andopen.co/",
   "description": "&Open is redefining business gifting by curating relationships from better gifting experiences. With solutions for employees, customers and more.",
   "snippet": "&Open is redefining business gifting by curating relationships from better gifting experiences. With solutions for employees, customers and more.",
-  "image": "https://www.google.com/s2/favicons?domain=andopen.co&sz=128",
+  "image": "https://cdn.sanity.io/images/oghxjkqh/production/5aea83e1a7081f0b3652340b1c6227e27bd88afb-1200x675.png?rect=0,23,1200,630&w=1200&h=630",
   "favicon": "https://www.google.com/s2/favicons?domain=andopen.co&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "solutions",
     "for"
   ],
-  "crawledAt": "2026-12-21T20:22:50.097Z",
+  "crawledAt": "2026-12-26T02:44:31.877Z",
   "host": "andopen.co"
 }

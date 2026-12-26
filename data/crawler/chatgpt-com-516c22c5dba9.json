@@ -1,16 +1,16 @@
 {
   "id": "popular_5d9354f7cb0e",
-  "title": "ChatGPT — شات جي بي تي (OpenAI)",
+  "title": "Try ChatGPT(opens in a new window)",
   "url": "https://chatgpt.com/",
-  "description": "مساعد الذكاء الاصطناعي من OpenAI للمحادثة والكتابة والبرمجة وتلخيص المعلومات.",
-  "snippet": "مساعد الذكاء الاصطناعي من OpenAI للمحادثة والكتابة والبرمجة وتلخيص المعلومات.",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openai.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"openai.com\".",
   "image": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
-  "safetyScore": 100,
+  "safetyScore": 90,
   "safetyReasons": [
-    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+    "اتصال مشفّر وآمن (HTTPS)"
   ],
   "usesHttps": true,
   "fileName": "chatgpt-com-516c22c5dba9.json",
@@ -25,9 +25,14 @@
     "شات",
     "جي بي تي",
     "chatgpt.com",
-    "ذكاء اصطناعي وتقنية"
+    "ذكاء اصطناعي وتقنية",
+    "try",
+    "opens",
+    "in",
+    "new",
+    "window"
   ],
-  "crawledAt": "2026-12-21T19:22:02.579Z",
+  "crawledAt": "2026-12-26T02:44:33.996Z",
   "category": "ذكاء اصطناعي وتقنية",
   "host": "chatgpt.com"
 }
