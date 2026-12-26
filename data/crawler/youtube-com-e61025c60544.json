@@ -1,0 +1,38 @@
+{
+  "id": "bing_e2d2f2e3331766e6",
+  "title": "Microsoft Clipchamp - YouTube",
+  "url": "https://www.youtube.com/channel/UCA70RtjDixpexyodrgHnFMA",
+  "description": "At Microsoft Clipchamp, create amazing videos using a pro video maker with easy recording tools, video templates, and AI-powered …",
+  "snippet": "At Microsoft Clipchamp, create amazing videos using a pro video maker with easy recording tools, video templates, and AI-powered …",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-e61025c60544.json",
+  "source": "bing",
+  "keywords": [
+    "microsoft",
+    "clipchamp",
+    "youtube",
+    "at",
+    "create",
+    "amazing",
+    "videos",
+    "using",
+    "pro",
+    "video",
+    "maker",
+    "with",
+    "easy",
+    "recording",
+    "tools"
+  ],
+  "crawledAt": "2026-12-26T02:49:31.952Z",
+  "host": "www.youtube.com"
+}

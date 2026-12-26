@@ -1,0 +1,38 @@
+{
+  "id": "bing_2b6a4301c4027a0b",
+  "title": "Microsoft Clipchamp | Microsoft Windows",
+  "url": "https://www.microsoft.com/en-gb/windows/tips/clipchamp?msockid=30c009111dfe628712c5112a1c796396",
+  "description": "Clipchamp is a video editor designed to make video creation easy for everyone, even for those with no prior editing experience. It …",
+  "snippet": "Clipchamp is a video editor designed to make video creation easy for everyone, even for those with no prior editing experience. It …",
+  "image": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-2b6a4301c402.json",
+  "source": "bing",
+  "keywords": [
+    "microsoft",
+    "clipchamp",
+    "windows",
+    "is",
+    "video",
+    "editor",
+    "designed",
+    "to",
+    "make",
+    "creation",
+    "easy",
+    "for",
+    "everyone",
+    "even",
+    "those"
+  ],
+  "crawledAt": "2026-12-26T02:49:31.951Z",
+  "host": "www.microsoft.com"
+}
