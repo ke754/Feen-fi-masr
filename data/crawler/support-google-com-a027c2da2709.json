@@ -3,7 +3,7 @@
   "title": "YouTube にアクセスできない",
   "url": "https://support.google.com/youtube/answer/6159254?hl=ja",
   "description": "youtube.com に移動しても YouTube ではなくエラーページが表示される場合、次のような原因が考えられます。 接続に問題がある可能性があります。その他のウェブサイトに通常どおりアクセスできるかをご確認ください。 Google Apps のドメインを利用している場合、そのドメインの管理者が YouTube を有効にしていない可能性があります。詳しくは、",
-  "snippet": "YouTube にアクセスできない youtube.com に移動しても YouTube ではなくエラーページが表示される場合、次のような原因が考 …",
+  "snippet": "YouTube にアクセスできない youtube.com に移動しても YouTube ではなくエラーページが表示される場合、次のような原因が考えられます。 接続に問題がある可能性があります。 その他のウェブサイトに通常どおりアクセスできるかをご確認ください。",
   "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "isSafe": true,
@@ -24,8 +24,11 @@
     "ではなくエラーページが表示される場合",
     "次のような原因が考",
     "support",
-    "google"
+    "google",
+    "次のような原因が考えられます",
+    "接続に問題がある可能性があります",
+    "その他のウェブサイトに通常どおりアクセスできるかをご確認ください"
   ],
-  "crawledAt": "2026-12-21T01:55:23.845Z",
+  "crawledAt": "2026-12-26T02:59:31.890Z",
   "host": "support.google.com"
 }

@@ -3,7 +3,7 @@
   "title": "Manage your home area or current location for YouTube TV",
   "url": "https://support.google.com/youtubetv/answer/7129768?hl=en&co=GENIE.Platform%3DDesktop",
   "description": "When you sign up for YouTube TV, we’ll ask you to share your home zip code. We may also ask you to verify your area location via your device location permissions. This requirement is to make sure you get the right networks in your location.",
-  "snippet": "YouTube TV outside of your home area While outside of your home area, you can watch programming local to where you are, but …",
+  "snippet": "YouTube TV outside of your home area While outside of your home area, you can watch programming local to where you are, but you can’t record or watch networks local to your home area.",
   "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "you",
     "can"
   ],
-  "crawledAt": "2026-12-21T01:55:23.845Z",
+  "crawledAt": "2026-12-26T02:59:31.890Z",
   "host": "support.google.com"
 }
