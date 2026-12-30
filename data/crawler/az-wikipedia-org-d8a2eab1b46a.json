@@ -1,0 +1,27 @@
+{
+  "id": "crawl_137d7307f33261bc",
+  "title": "Azərbaycanca",
+  "url": "https://az.wikipedia.org/wiki/Vikipediya:Biziml%C9%99_%C9%99laq%C9%99",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=az.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=az.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "az-wikipedia-org-d8a2eab1b46a.json",
+  "source": "crawler",
+  "keywords": [
+    "azərbaycanca",
+    "az",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T09:50:38.551Z",
+  "host": "az.wikipedia.org"
+}

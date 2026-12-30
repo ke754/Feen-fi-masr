@@ -2,8 +2,8 @@
   "id": "crawl_d5d5eb561a42c52f",
   "title": "Donate",
   "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.m.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.m.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
   "image": "https://donate.wikimedia.org/static/favicon/wmf.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
   "isSafe": true,
@@ -21,6 +21,6 @@
     "org",
     "youtube"
   ],
-  "crawledAt": "2026-12-30T09:45:37.809Z",
+  "crawledAt": "2026-12-30T09:50:38.550Z",
   "host": "donate.wikimedia.org"
 }

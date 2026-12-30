@@ -2,8 +2,8 @@
   "id": "crawl_fe7c86bd0f459964",
   "title": "Беларуская",
   "url": "https://be.wikipedia.org/wiki/.xxx",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.m.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.m.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=be.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=be.wikipedia.org&sz=128",
   "isSafe": false,
@@ -23,6 +23,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-30T09:45:37.809Z",
+  "crawledAt": "2026-12-30T09:50:38.554Z",
   "host": "be.wikipedia.org"
 }
