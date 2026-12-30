@@ -1,0 +1,39 @@
+{
+  "id": "bing_e15d720bacc0c5b9",
+  "title": ".xxx - Wikipedia",
+  "url": "https://en.m.wikipedia.org/wiki/.xxx",
+  "description": ".xxx is a sponsored top-level domain (sTLD) intended as a voluntary option for pornographic websites on the Internet. This option enables website operators to establish a web address like example.xxx instead of example.com. The sponsoring organization for .xxx is the International Foundation for Online Responsibility (",
+  "snippet": ".xxx is a sponsored top-level domain (sTLD) intended as a voluntary option for pornographic websites on the Internet. This option enables website operators to establish a web address like example.xxx instead of example.com. The sponsoring organization for .xxx",
+  "image": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 60,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق",
+    "يحتوي الرابط على كلمات مشبوهة أو عالية المخاطر"
+  ],
+  "usesHttps": true,
+  "fileName": "en-m-wikipedia-org-e15d720bacc0.json",
+  "source": "bing",
+  "keywords": [
+    "xxx",
+    "wikipedia",
+    "is",
+    "sponsored",
+    "top",
+    "level",
+    "domain",
+    "stld",
+    "intended",
+    "as",
+    "voluntary",
+    "option",
+    "for",
+    "pornographic",
+    "websites"
+  ],
+  "crawledAt": "2026-12-30T09:36:20.410Z",
+  "host": "en.m.wikipedia.org"
+}
