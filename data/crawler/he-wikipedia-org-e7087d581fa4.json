@@ -1,0 +1,27 @@
+{
+  "id": "crawl_ad945bc37517cd18",
+  "title": "עברית",
+  "url": "https://he.wikipedia.org/wiki/Artificial",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=he.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=he.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "he-wikipedia-org-e7087d581fa4.json",
+  "source": "crawler",
+  "keywords": [
+    "עברית",
+    "he",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:30:38.066Z",
+  "host": "he.wikipedia.org"
+}

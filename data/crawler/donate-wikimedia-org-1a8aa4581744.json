@@ -1,0 +1,29 @@
+{
+  "id": "crawl_382d3cab5d0b2f62",
+  "title": "https://donate.wikimedia.org/wiki/Special:LandingPage",
+  "url": "https://donate.wikimedia.org/wiki/Special:LandingPage",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-1a8aa4581744.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "donate",
+    "wikimedia",
+    "org",
+    "wiki",
+    "special",
+    "landingpage"
+  ],
+  "crawledAt": "2026-12-30T10:30:38.087Z",
+  "host": "donate.wikimedia.org"
+}

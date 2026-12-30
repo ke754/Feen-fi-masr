@@ -1,0 +1,27 @@
+{
+  "id": "crawl_00e80c326504849c",
+  "title": "Log in",
+  "url": "https://donate.wikimedia.org/w/index.php?title=Special:UserLogin&returnto=Special%3ALandingPage&returntoquery=country%3DXX%26uselang%3Den%26wmf_campaign%3Den.wikipedia.org%26wmf_medium%3Dsidebar%26wmf_source%3Ddonate",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-dec62b13b4a4.json",
+  "source": "crawler",
+  "keywords": [
+    "log",
+    "in",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:30:38.087Z",
+  "host": "donate.wikimedia.org"
+}

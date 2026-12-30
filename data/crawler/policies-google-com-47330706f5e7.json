@@ -1,0 +1,28 @@
+{
+  "id": "crawl_47330706f5e77b8d",
+  "title": "Privacy Policy",
+  "url": "https://policies.google.com/privacy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=policies.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=policies.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "policies-google-com-47330706f5e7.json",
+  "source": "crawler",
+  "keywords": [
+    "privacy",
+    "policy",
+    "policies",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:30:37.863Z",
+  "host": "policies.google.com"
+}

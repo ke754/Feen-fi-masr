@@ -4,7 +4,7 @@
   "url": "https://dictionary.cambridge.org/assistant",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "image": "http://localhost:3000/en/opengraph-image-1kimag.png?opengraph-image.882af4de.png",
   "favicon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "cambridge",
     "org"
   ],
-  "crawledAt": "2026-12-30T10:25:38.311Z",
+  "crawledAt": "2026-12-30T10:30:37.819Z",
   "host": "dictionary.cambridge.org"
 }

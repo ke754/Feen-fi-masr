@@ -4,7 +4,7 @@
   "url": "https://dictionary.cambridge.org/translate/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"dictionary.cambridge.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "image": "https://dictionary.cambridge.org/external/images/og-image.png",
   "favicon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "cambridge",
     "org"
   ],
-  "crawledAt": "2026-12-24T03:51:17.913Z",
+  "crawledAt": "2026-12-30T10:30:37.819Z",
   "host": "dictionary.cambridge.org"
 }

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_35419ea75451b423",
+  "title": "Magyar",
+  "url": "https://hu.wikipedia.org/wiki/Artificial_%E2%80%93_Mesters%C3%A9ges_hatalom",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=hu.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=hu.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "hu-wikipedia-org-6a53fa652fbb.json",
+  "source": "crawler",
+  "keywords": [
+    "magyar",
+    "hu",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:30:38.066Z",
+  "host": "hu.wikipedia.org"
+}
