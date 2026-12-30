@@ -1,0 +1,28 @@
+{
+  "id": "crawl_5da72385c0af1fb4",
+  "title": "Contact Us",
+  "url": "https://commonsense.my.site.com/membersupport/s/contactsupport",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=commonsense.my.site.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=commonsense.my.site.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsense-my-site-com-5da72385c0af.json",
+  "source": "crawler",
+  "keywords": [
+    "contact",
+    "us",
+    "commonsense",
+    "my",
+    "site",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.265Z",
+  "host": "commonsense.my.site.com"
+}

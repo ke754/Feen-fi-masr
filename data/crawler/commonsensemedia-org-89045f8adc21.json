@@ -1,0 +1,27 @@
+{
+  "id": "crawl_89045f8adc211a0b",
+  "title": "We Advocate",
+  "url": "https://www.commonsensemedia.org/what-we-stand-for/tech-accountability",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-org-89045f8adc21.json",
+  "source": "crawler",
+  "keywords": [
+    "we",
+    "advocate",
+    "www",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.264Z",
+  "host": "www.commonsensemedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_c816d29bb2995a77",
+  "title": "Privacy Notice",
+  "url": "https://www.commonsensemedia.org/privacy",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-org-c816d29bb299.json",
+  "source": "crawler",
+  "keywords": [
+    "privacy",
+    "notice",
+    "www",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.210Z",
+  "host": "www.commonsensemedia.org"
+}

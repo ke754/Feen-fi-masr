@@ -1,9 +1,9 @@
 {
   "id": "crawl_1217c5de6301cbde",
-  "title": "Classroom Resources Lesson plans and activities for the classroom",
+  "title": "Digital Literacy & Well-Being Curriculum",
   "url": "https://www.commonsense.org/education/digital-literacy",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsense.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsense.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
   "image": "https://www.commonsense.org/sites/default/files/styles/social_share_og/public/png/2026-08/digital-literacy-k-8-1.png.jpeg",
   "favicon": "https://www.google.com/s2/favicons?domain=www.commonsense.org&sz=128",
   "isSafe": true,
@@ -26,8 +26,12 @@
     "the",
     "www",
     "commonsense",
-    "org"
+    "org",
+    "digital",
+    "literacy",
+    "well",
+    "being"
   ],
-  "crawledAt": "2026-12-30T10:55:38.683Z",
+  "crawledAt": "2026-12-30T11:00:38.363Z",
   "host": "www.commonsense.org"
 }

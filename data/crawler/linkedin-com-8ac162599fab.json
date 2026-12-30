@@ -1,0 +1,25 @@
+{
+  "id": "crawl_8ac162599fab91a0",
+  "title": "LinkedIn",
+  "url": "https://www.linkedin.com/company/common-sense-media",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.linkedin.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.linkedin.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "linkedin-com-8ac162599fab.json",
+  "source": "crawler",
+  "keywords": [
+    "linkedin",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T11:00:38.369Z",
+  "host": "www.linkedin.com"
+}

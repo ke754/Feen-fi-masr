@@ -1,0 +1,24 @@
+{
+  "id": "crawl_3007045338ab5fd6",
+  "title": "Character.ai",
+  "url": "http://character.ai/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=character.ai&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=character.ai&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "character-ai-b756dc2cbe6a.json",
+  "source": "crawler",
+  "keywords": [
+    "character",
+    "ai"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.265Z",
+  "host": "character.ai"
+}

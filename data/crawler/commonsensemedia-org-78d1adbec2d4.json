@@ -1,0 +1,26 @@
+{
+  "id": "crawl_78d1adbec2d4d64f",
+  "title": "About",
+  "url": "https://www.commonsensemedia.org/about",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-org-78d1adbec2d4.json",
+  "source": "crawler",
+  "keywords": [
+    "about",
+    "www",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.528Z",
+  "host": "www.commonsensemedia.org"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_880fca9f508a6924",
+  "title": "Terms of Service",
+  "url": "https://www.commonsensemedia.org/terms",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-org-880fca9f508a.json",
+  "source": "crawler",
+  "keywords": [
+    "terms",
+    "of",
+    "service",
+    "www",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.210Z",
+  "host": "www.commonsensemedia.org"
+}

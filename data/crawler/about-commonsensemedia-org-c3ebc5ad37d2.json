@@ -1,0 +1,27 @@
+{
+  "id": "crawl_c3ebc5ad37d2ae6c",
+  "title": "Learn more",
+  "url": "https://about.commonsensemedia.org/research/articles/what-parents-think-about-ai-toys-2026",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=about.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=about.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "about-commonsensemedia-org-c3ebc5ad37d2.json",
+  "source": "crawler",
+  "keywords": [
+    "learn",
+    "more",
+    "about",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T11:00:39.264Z",
+  "host": "about.commonsensemedia.org"
+}
