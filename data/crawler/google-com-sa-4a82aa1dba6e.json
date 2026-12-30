@@ -1,0 +1,27 @@
+{
+  "id": "crawl_18f723c6f96e7078",
+  "title": "English",
+  "url": "https://www.google.com.sa/setprefs?sig=0_Esdsc7X8PCccyFWVacHfPuF4wDE%3D&hl=en&source=homepage&sa=X&ved=2ahUKEwiYgdPP-PqYAxXpWkEAHZ2OMJ0Q2ZgBegQIARAE",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.sa\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.google.com.sa\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com.sa&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com.sa&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-sa-4a82aa1dba6e.json",
+  "source": "crawler",
+  "keywords": [
+    "english",
+    "www",
+    "google",
+    "com",
+    "sa"
+  ],
+  "crawledAt": "2026-12-30T10:40:43.988Z",
+  "host": "www.google.com.sa"
+}

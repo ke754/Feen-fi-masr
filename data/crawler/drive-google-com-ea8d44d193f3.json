@@ -1,6 +1,6 @@
 {
   "id": "bing_ea8d44d193f3a75c",
-  "title": "تسجيل الدخول - Google Drive",
+  "title": "Google Drive: تسجيل الدخول",
   "url": "https://drive.google.com/drive/my-drive?hl=ar",
   "description": "يمكنك الوصول إلى Google Drive باستخدام حساب على Google (للاستخدام الشخصي) أو حساب على Google Workspace (للاستخدام التجاري).",
   "snippet": "يمكنك الوصول إلى Google Drive باستخدام حساب على Google (للاستخدام الشخصي) أو حساب على Google Workspace (للاستخدام التجاري).",
@@ -33,6 +33,6 @@
     "workspace",
     "التجاري"
   ],
-  "crawledAt": "2026-12-21T01:25:14.322Z",
+  "crawledAt": "2026-12-30T10:40:35.338Z",
   "host": "drive.google.com"
 }
