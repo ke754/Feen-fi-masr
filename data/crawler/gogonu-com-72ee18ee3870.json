@@ -1,9 +1,9 @@
 {
   "id": "crawl_72ee18ee38700de4",
-  "title": "gogonu.com",
+  "title": "الأساسية",
   "url": "https://www.gogonu.com/?hl=ar",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.teentuber.xxx\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.teentuber.xxx\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
   "image": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
   "isSafe": true,
@@ -18,8 +18,9 @@
   "keywords": [
     "gogonu",
     "com",
-    "www"
+    "www",
+    "الأساسية"
   ],
-  "crawledAt": "2026-12-30T10:00:38.056Z",
+  "crawledAt": "2026-12-30T10:10:55.796Z",
   "host": "www.gogonu.com"
 }

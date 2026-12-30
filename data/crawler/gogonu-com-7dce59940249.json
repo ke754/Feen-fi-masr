@@ -4,7 +4,7 @@
   "url": "https://www.gogonu.com/categories?hl=ar",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
+  "image": "https://www.gogonu.com/static/img/gogonu-poster.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "gogonu",
     "com"
   ],
-  "crawledAt": "2026-12-30T10:05:37.921Z",
+  "crawledAt": "2026-12-30T10:10:55.797Z",
   "host": "www.gogonu.com"
 }
