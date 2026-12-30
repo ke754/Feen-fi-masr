@@ -1,0 +1,29 @@
+{
+  "id": "crawl_49a4fc8bf6485028",
+  "title": "الأكثر شعبية",
+  "url": "https://www.xn--94qy09a6nz5ui.com/videos?hl=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.xn--94qy09a6nz5ui.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.xn--94qy09a6nz5ui.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.xn--94qy09a6nz5ui.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.xn--94qy09a6nz5ui.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 65,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق يحتوي على ترميز punycode قد يُستخدم للتشابه"
+  ],
+  "usesHttps": true,
+  "fileName": "xn-94qy09a6nz5ui-com-49a4fc8bf648.json",
+  "source": "crawler",
+  "keywords": [
+    "الأكثر",
+    "شعبية",
+    "www",
+    "xn",
+    "94qy09a6nz5ui",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:05:37.810Z",
+  "host": "www.xn--94qy09a6nz5ui.com"
+}

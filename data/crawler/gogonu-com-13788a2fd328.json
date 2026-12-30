@@ -1,0 +1,27 @@
+{
+  "id": "crawl_13788a2fd32802ef",
+  "title": "الأكثر شعبية",
+  "url": "https://www.gogonu.com/videos?hl=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gogonu-com-13788a2fd328.json",
+  "source": "crawler",
+  "keywords": [
+    "الأكثر",
+    "شعبية",
+    "www",
+    "gogonu",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:05:37.921Z",
+  "host": "www.gogonu.com"
+}

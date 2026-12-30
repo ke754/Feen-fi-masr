@@ -1,0 +1,26 @@
+{
+  "id": "crawl_7dce599402491d5a",
+  "title": "الاقسام",
+  "url": "https://www.gogonu.com/categories?hl=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.gogonu.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.gogonu.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gogonu-com-7dce59940249.json",
+  "source": "crawler",
+  "keywords": [
+    "الاقسام",
+    "www",
+    "gogonu",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:05:37.921Z",
+  "host": "www.gogonu.com"
+}
