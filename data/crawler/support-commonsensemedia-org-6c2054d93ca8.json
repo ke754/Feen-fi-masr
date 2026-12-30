@@ -1,0 +1,27 @@
+{
+  "id": "crawl_6c2054d93ca8be31",
+  "title": "Banner Link",
+  "url": "https://support.commonsensemedia.org/campaign/865482/donate?c_src=web&c_src2=families_website_top_banner",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "support-commonsensemedia-org-6c2054d93ca8.json",
+  "source": "crawler",
+  "keywords": [
+    "banner",
+    "link",
+    "support",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T09:45:37.798Z",
+  "host": "support.commonsensemedia.org"
+}

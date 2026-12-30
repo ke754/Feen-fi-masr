@@ -1,0 +1,28 @@
+{
+  "id": "crawl_82ebb135d2e24324",
+  "title": "Our Mission & Story",
+  "url": "https://www.commonsense.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commonsense.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsense.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsense-org-f3b221a8c374.json",
+  "source": "crawler",
+  "keywords": [
+    "our",
+    "mission",
+    "story",
+    "www",
+    "commonsense",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T09:45:37.805Z",
+  "host": "www.commonsense.org"
+}

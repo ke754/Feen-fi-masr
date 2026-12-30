@@ -1,0 +1,28 @@
+{
+  "id": "crawl_99eb06c703e62e8c",
+  "title": "Download the app",
+  "url": "https://commonsensemedia.onelink.me/wy5U/mgp7u7u6",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=commonsensemedia.onelink.me&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=commonsensemedia.onelink.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-onelink-me-2237a43dec06.json",
+  "source": "crawler",
+  "keywords": [
+    "download",
+    "the",
+    "app",
+    "commonsensemedia",
+    "onelink",
+    "me"
+  ],
+  "crawledAt": "2026-12-30T09:45:37.801Z",
+  "host": "commonsensemedia.onelink.me"
+}

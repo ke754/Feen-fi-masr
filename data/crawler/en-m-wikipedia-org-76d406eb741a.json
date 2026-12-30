@@ -2,9 +2,9 @@
   "id": "bing_2910f0be5ef6578e",
   "title": "XXX (2002 film) - Wikipedia",
   "url": "https://en.m.wikipedia.org/wiki/XXX_(2002_film)",
-  "description": "XXX (stylized as xXx and pronounced Triple X) is a 2002 American action thriller film starring Vin Diesel as Xander Cage, a thrill-seeking extreme sports enthusiast, stuntman, and rebellious athlete-turned-reluctant spy for the National Security Agency who is sent on a dangerous mission to infiltrate a group of potenti",
-  "snippet": "XXX (stylized as xXx and pronounced Triple X) is a 2002 American action thriller film starring Vin Diesel as Xander Cage, a thrill-seeking extreme sports enthusiast, stuntman, and rebellious athlete-turned-reluctant spy for the National Security Agency who is",
-  "image": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
+  "description": "XXX (stylized as xXx and pronounced Triple X) is a 2002 American action thriller film starring Vin Diesel as Xander Cage, a thrill …",
+  "snippet": "XXX (stylized as xXx and pronounced Triple X) is a 2002 American action thriller film starring Vin Diesel as Xander Cage, a thrill …",
+  "image": "https://upload.wikimedia.org/wikipedia/en/0/09/Xxx_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "favicon": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
   "isSafe": false,
   "safetyStatus": "caution",
@@ -34,6 +34,6 @@
     "starring",
     "vin"
   ],
-  "crawledAt": "2026-12-30T09:36:20.411Z",
+  "crawledAt": "2026-12-30T09:45:35.405Z",
   "host": "en.m.wikipedia.org"
 }

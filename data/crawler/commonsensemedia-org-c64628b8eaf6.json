@@ -1,0 +1,26 @@
+{
+  "id": "crawl_c64628b8eaf61669",
+  "title": "Movies",
+  "url": "https://www.commonsensemedia.org/movie-reviews",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-org-c64628b8eaf6.json",
+  "source": "crawler",
+  "keywords": [
+    "movies",
+    "www",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T09:45:37.799Z",
+  "host": "www.commonsensemedia.org"
+}

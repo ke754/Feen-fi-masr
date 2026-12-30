@@ -2,9 +2,9 @@
   "id": "bing_189c39cfda77538a",
   "title": "XXX (film series) - Wikipedia",
   "url": "https://en.m.wikipedia.org/wiki/XXX_(film_series)",
-  "description": "XXX (stylized as xXx and pronounced Triple X) is an American action spy film series created by Rich Wilkes. It consists of three full-length feature films: XXX (2002), XXX: State of the Union (2005) and XXX: Return of Xander Cage (2017), and a short film: The Final Chapter: The Death of Xander Cage. The series has gros",
-  "snippet": "XXX (stylized as xXx and pronounced Triple X) is an American action spy film series created by Rich Wilkes. It consists of three full-length feature films: XXX (2002), XXX: State of the Union (2005) and XXX: Return of Xander Cage (2017), and a short film: The",
-  "image": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
+  "description": "XXX (stylized as xXx and pronounced Triple X) is an American action spy film series created by Rich Wilkes. It consists of three full …",
+  "snippet": "XXX (stylized as xXx and pronounced Triple X) is an American action spy film series created by Rich Wilkes. It consists of three full …",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Xxx-movie-logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "favicon": "https://www.google.com/s2/favicons?domain=en.m.wikipedia.org&sz=128",
   "isSafe": false,
   "safetyStatus": "caution",
@@ -34,6 +34,6 @@
     "spy",
     "created"
   ],
-  "crawledAt": "2026-12-30T09:36:20.411Z",
+  "crawledAt": "2026-12-30T09:45:35.405Z",
   "host": "en.m.wikipedia.org"
 }

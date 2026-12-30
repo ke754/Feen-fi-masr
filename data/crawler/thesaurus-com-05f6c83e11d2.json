@@ -1,0 +1,27 @@
+{
+  "id": "crawl_05f6c83e11d263a5",
+  "title": "Writing tips",
+  "url": "https://www.thesaurus.com/articles",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.dictionary.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.dictionary.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.thesaurus.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.thesaurus.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "thesaurus-com-05f6c83e11d2.json",
+  "source": "crawler",
+  "keywords": [
+    "writing",
+    "tips",
+    "www",
+    "thesaurus",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T09:45:37.740Z",
+  "host": "www.thesaurus.com"
+}
