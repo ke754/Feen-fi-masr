@@ -1,0 +1,26 @@
+{
+  "id": "crawl_5bc221b6918d8ff6",
+  "title": "Privacy Evaluations",
+  "url": "https://privacy.commonsense.org/evaluations/1",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsense.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsense.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=privacy.commonsense.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=privacy.commonsense.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "privacy-commonsense-org-5bc221b6918d.json",
+  "source": "crawler",
+  "keywords": [
+    "privacy",
+    "evaluations",
+    "commonsense",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:55:38.684Z",
+  "host": "privacy.commonsense.org"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_033266d1d9f522f6",
+  "title": "About the Privacy Program",
+  "url": "https://privacy.commonsense.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsense.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsense.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=privacy.commonsense.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=privacy.commonsense.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "privacy-commonsense-org-2d3b045a82d3.json",
+  "source": "crawler",
+  "keywords": [
+    "about",
+    "the",
+    "privacy",
+    "program",
+    "commonsense",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:55:38.684Z",
+  "host": "privacy.commonsense.org"
+}
