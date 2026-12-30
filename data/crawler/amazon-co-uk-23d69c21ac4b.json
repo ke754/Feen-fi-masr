@@ -1,0 +1,29 @@
+{
+  "id": "crawl_23d69c21ac4bfb8f",
+  "title": "الحصول على مساعدة",
+  "url": "https://www.amazon.co.uk/help/video?ref_=atv_dp_fb_need_help",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.primevideo.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.primevideo.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.amazon.co.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.amazon.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "amazon-co-uk-23d69c21ac4b.json",
+  "source": "crawler",
+  "keywords": [
+    "الحصول",
+    "على",
+    "مساعدة",
+    "www",
+    "amazon",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.702Z",
+  "host": "www.amazon.co.uk"
+}

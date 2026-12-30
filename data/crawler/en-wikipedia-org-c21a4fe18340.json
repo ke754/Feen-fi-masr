@@ -1,0 +1,38 @@
+{
+  "id": "bing_69b4cd85d261a9c7",
+  "title": "40 Days and 40 Nights - Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/40_Days_and_40_Nights",
+  "description": "40 Days and 40 Nights is a 2002 romantic comedy film directed by Michael Lehmann, written by Rob Perez, and starring Josh …",
+  "snippet": "40 Days and 40 Nights is a 2002 romantic comedy film directed by Michael Lehmann, written by Rob Perez, and starring Josh …",
+  "image": "https://upload.wikimedia.org/wikipedia/en/7/79/40_Days_%26_40_Nights_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "en-wikipedia-org-c21a4fe18340.json",
+  "source": "bing",
+  "keywords": [
+    "40",
+    "days",
+    "and",
+    "nights",
+    "wikipedia",
+    "is",
+    "2002",
+    "romantic",
+    "comedy",
+    "film",
+    "directed",
+    "by",
+    "michael",
+    "lehmann",
+    "written"
+  ],
+  "crawledAt": "2026-12-30T10:45:35.381Z",
+  "host": "en.wikipedia.org"
+}

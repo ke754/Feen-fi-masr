@@ -1,0 +1,27 @@
+{
+  "id": "crawl_b611d5fdd1aa5788",
+  "title": "مساعدة",
+  "url": "https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201376320&ie=UTF8&ref_=atv_ftr_hp",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.primevideo.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.primevideo.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.amazon.co.uk&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.amazon.co.uk&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "amazon-co-uk-b54f0020e08e.json",
+  "source": "crawler",
+  "keywords": [
+    "مساعدة",
+    "www",
+    "amazon",
+    "co",
+    "uk"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.702Z",
+  "host": "www.amazon.co.uk"
+}

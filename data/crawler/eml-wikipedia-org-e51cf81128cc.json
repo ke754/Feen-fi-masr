@@ -1,0 +1,28 @@
+{
+  "id": "crawl_e51cf81128ccdee4",
+  "title": "Emiliàn e rumagnòl",
+  "url": "https://eml.wikipedia.org/wiki/40_giorni_%26_40_notti",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=eml.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=eml.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "eml-wikipedia-org-e51cf81128cc.json",
+  "source": "crawler",
+  "keywords": [
+    "emiliàn",
+    "rumagnòl",
+    "eml",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.269Z",
+  "host": "eml.wikipedia.org"
+}

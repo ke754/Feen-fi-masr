@@ -1,0 +1,27 @@
+{
+  "id": "crawl_4ca9d246a2d7db1b",
+  "title": "Български",
+  "url": "https://bg.wikipedia.org/wiki/40_%D0%B4%D0%BD%D0%B8_%D0%B8_40_%D0%BD%D0%BE%D1%89%D0%B8",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=bg.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=bg.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "bg-wikipedia-org-b078338e9cc4.json",
+  "source": "crawler",
+  "keywords": [
+    "български",
+    "bg",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.269Z",
+  "host": "bg.wikipedia.org"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_ddac9aae26025987",
+  "title": "Search",
+  "url": "https://www.miramax.com/search",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.miramax.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.miramax.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.miramax.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.miramax.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "miramax-com-ddac9aae2602.json",
+  "source": "crawler",
+  "keywords": [
+    "search",
+    "www",
+    "miramax",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:45:45.049Z",
+  "host": "www.miramax.com"
+}

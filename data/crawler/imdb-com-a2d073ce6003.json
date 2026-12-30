@@ -1,0 +1,37 @@
+{
+  "id": "bing_a2d073ce6003428d",
+  "title": "40 Days and 40 Nights (2002) - IMDb",
+  "url": "https://www.imdb.com/title/tt0243736",
+  "description": "40 Days and 40 Nights: Directed by Michael Lehmann. With Josh Hartnett, Shannyn Sossamon, Paulo Costanzo, Adam Trese. After …",
+  "snippet": "40 Days and 40 Nights: Directed by Michael Lehmann. With Josh Hartnett, Shannyn Sossamon, Paulo Costanzo, Adam Trese. After …",
+  "image": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "imdb-com-a2d073ce6003.json",
+  "source": "bing",
+  "keywords": [
+    "40",
+    "days",
+    "and",
+    "nights",
+    "2002",
+    "imdb",
+    "directed",
+    "by",
+    "michael",
+    "lehmann",
+    "with",
+    "josh",
+    "hartnett",
+    "shannyn",
+    "sossamon"
+  ],
+  "crawledAt": "2026-12-30T10:45:35.380Z",
+  "host": "www.imdb.com"
+}

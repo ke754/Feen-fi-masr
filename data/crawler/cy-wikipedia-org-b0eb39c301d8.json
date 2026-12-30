@@ -1,0 +1,27 @@
+{
+  "id": "crawl_06a0348c65b25beb",
+  "title": "Cymraeg",
+  "url": "https://cy.wikipedia.org/wiki/40_Days_and_40_Nights",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=cy.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cy.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cy-wikipedia-org-b0eb39c301d8.json",
+  "source": "crawler",
+  "keywords": [
+    "cymraeg",
+    "cy",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.269Z",
+  "host": "cy.wikipedia.org"
+}

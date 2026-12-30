@@ -1,0 +1,27 @@
+{
+  "id": "crawl_e93ee48b7bc494ee",
+  "title": "Deutsch",
+  "url": "https://de.wikipedia.org/wiki/40_Tage_und_40_N%C3%A4chte",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=de.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=de.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "de-wikipedia-org-bafb9fdabfe3.json",
+  "source": "crawler",
+  "keywords": [
+    "deutsch",
+    "de",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.269Z",
+  "host": "de.wikipedia.org"
+}

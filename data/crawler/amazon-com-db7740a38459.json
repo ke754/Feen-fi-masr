@@ -1,0 +1,25 @@
+{
+  "id": "crawl_d6953b4bd7b44eec",
+  "title": "Amazon",
+  "url": "http://www.amazon.com/gp/product/B0056IZ58I/ref=as_li_tf_tl?ie=UTF8&tag=miramax00-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=B0056IZ58I",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.miramax.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.miramax.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.amazon.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.amazon.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "amazon-com-db7740a38459.json",
+  "source": "crawler",
+  "keywords": [
+    "amazon",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:45:45.049Z",
+  "host": "www.amazon.com"
+}

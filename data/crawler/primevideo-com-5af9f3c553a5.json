@@ -1,0 +1,27 @@
+{
+  "id": "crawl_5af9f3c553a59b91",
+  "title": "مجانًا لي",
+  "url": "https://www.primevideo.com/-/ar/collection/streamfree",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.primevideo.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.primevideo.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.primevideo.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.primevideo.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "primevideo-com-5af9f3c553a5.json",
+  "source": "crawler",
+  "keywords": [
+    "مجانا",
+    "لي",
+    "www",
+    "primevideo",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.701Z",
+  "host": "www.primevideo.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_dc37b6ce475c13db",
+  "title": "Čeština",
+  "url": "https://cs.wikipedia.org/wiki/40_dn%C5%AF_a_40_noc%C3%AD",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "cs-wikipedia-org-780d110fd49e.json",
+  "source": "crawler",
+  "keywords": [
+    "čeština",
+    "cs",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:45:44.269Z",
+  "host": "cs.wikipedia.org"
+}
