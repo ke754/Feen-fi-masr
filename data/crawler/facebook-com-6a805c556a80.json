@@ -1,0 +1,25 @@
+{
+  "id": "crawl_6a805c556a80ef92",
+  "title": "Facebook",
+  "url": "https://www.facebook.com/commonsensemedia",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-6a805c556a80.json",
+  "source": "crawler",
+  "keywords": [
+    "facebook",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-30T10:50:38.542Z",
+  "host": "www.facebook.com"
+}

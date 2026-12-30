@@ -1,0 +1,26 @@
+{
+  "id": "crawl_36889683abe86a9d",
+  "title": "Books",
+  "url": "https://www.commonsensemedia.org/book-reviews",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
+  "image": "https://www.commonsensemedia.org/themes/custom/common_sense_media_theme/images/share/logo-commonsense-share-012021.jpg",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.commonsensemedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "commonsensemedia-org-36889683abe8.json",
+  "source": "crawler",
+  "keywords": [
+    "books",
+    "www",
+    "commonsensemedia",
+    "org"
+  ],
+  "crawledAt": "2026-12-30T10:50:38.541Z",
+  "host": "www.commonsensemedia.org"
+}

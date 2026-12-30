@@ -4,7 +4,7 @@
   "url": "https://institute.commonsensemedia.org/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.commonsensemedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=institute.commonsensemedia.org&sz=128",
+  "image": "https://institute.commonsensemedia.org/themes/custom/aiinstitute_theme/images/social_default.png",
   "favicon": "https://www.google.com/s2/favicons?domain=institute.commonsensemedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -23,6 +23,6 @@
     "commonsensemedia",
     "org"
   ],
-  "crawledAt": "2026-12-30T09:45:37.799Z",
+  "crawledAt": "2026-12-30T10:50:38.523Z",
   "host": "institute.commonsensemedia.org"
 }
