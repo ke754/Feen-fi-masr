@@ -1,0 +1,38 @@
+{
+  "id": "gnews_3030da3d572ebd34",
+  "title": "NVIDIA Launches Open Secure AI Alliance to Advance AI Safety and Cybersecurity - بوابة التكنولوجيا المالية",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kTjhJYmVjWjE1RmdIS3k1cUh6bUdHSTY1T3A2a3RoYzZWVFBwSThxWFE0R3Z2MUxCekZzREROUGZ2dkVG?oc=5",
+  "description": "منشور عبر بوابة التكنولوجيا المالية — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر بوابة التكنولوجيا المالية — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-271bdef6246e.json",
+  "source": "google",
+  "keywords": [
+    "nvidia",
+    "launches",
+    "open",
+    "secure",
+    "ai",
+    "alliance",
+    "to",
+    "advance",
+    "safety",
+    "and",
+    "cybersecurity",
+    "بوابة",
+    "التكنولوجيا",
+    "المالية",
+    "news"
+  ],
+  "crawledAt": "2026-12-30T10:25:35.774Z",
+  "host": "news.google.com"
+}
