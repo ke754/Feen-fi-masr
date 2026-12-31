@@ -4,7 +4,7 @@
   "url": "https://help.pdf24.org/ar/pdf24-guides/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=help.pdf24.org&sz=128",
+  "image": "https://help.pdf24.org/ar/wp-content/uploads/sites/18/2026/12/ar-pdf24-guides.jpg",
   "favicon": "https://www.google.com/s2/favicons?domain=help.pdf24.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "pdf24",
     "org"
   ],
-  "crawledAt": "2026-12-31T15:31:13.432Z",
+  "crawledAt": "2026-12-31T15:36:13.557Z",
   "host": "help.pdf24.org"
 }

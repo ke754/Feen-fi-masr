@@ -1,0 +1,31 @@
+{
+  "id": "crawl_c270fce8d7c16225",
+  "title": "التعرف على النص في PDF (OCR)",
+  "url": "https://tools.pdf24.org/ar/ocr-pdf",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "tools-pdf24-org-c270fce8d7c1.json",
+  "source": "crawler",
+  "keywords": [
+    "التعرف",
+    "على",
+    "النص",
+    "في",
+    "pdf",
+    "ocr",
+    "tools",
+    "pdf24",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:36:13.555Z",
+  "host": "tools.pdf24.org"
+}
