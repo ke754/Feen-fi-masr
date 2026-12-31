@@ -1,0 +1,25 @@
+{
+  "id": "crawl_879aac11eca8b6f2",
+  "title": "🇮🇳हिन्दी",
+  "url": "https://www.vaidam.com/hi/consult-online",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.vaidam.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.vaidam.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "vaidam-com-879aac11eca8.json",
+  "source": "crawler",
+  "keywords": [
+    "www",
+    "vaidam",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:21:20.039Z",
+  "host": "www.vaidam.com"
+}

@@ -2,8 +2,8 @@
   "id": "crawl_8ed174eb044b34b1",
   "title": "勇者福利社",
   "url": "https://fuli.gamer.com.tw/",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"home.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"home.gamer.com.tw\".",
   "image": "https://www.google.com/s2/favicons?domain=fuli.gamer.com.tw&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=fuli.gamer.com.tw&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "com",
     "tw"
   ],
-  "crawledAt": "2026-12-31T15:16:21.308Z",
+  "crawledAt": "2026-12-31T15:21:20.802Z",
   "host": "fuli.gamer.com.tw"
 }

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_2acb7729b32d2628",
+  "title": "Vaidam Health on instagram",
+  "url": "https://instagram.com/vaidamhealth",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=instagram.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=instagram.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "instagram-com-2acb7729b32d.json",
+  "source": "crawler",
+  "keywords": [
+    "vaidam",
+    "health",
+    "on",
+    "instagram",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:21:20.042Z",
+  "host": "instagram.com"
+}

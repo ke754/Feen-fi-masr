@@ -2,8 +2,8 @@
   "id": "crawl_40a2dadcd8eac620",
   "title": "創作者後台",
   "url": "https://home.gamer.com.tw/creation/dashboard.php",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"home.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"home.gamer.com.tw\".",
   "image": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "com",
     "tw"
   ],
-  "crawledAt": "2026-12-31T15:16:21.307Z",
+  "crawledAt": "2026-12-31T15:21:20.801Z",
   "host": "home.gamer.com.tw"
 }

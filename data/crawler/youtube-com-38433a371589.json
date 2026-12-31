@@ -1,0 +1,29 @@
+{
+  "id": "crawl_38433a371589a4b4",
+  "title": "Vaidam Health on youtube",
+  "url": "https://www.youtube.com/vaidam",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-38433a371589.json",
+  "source": "crawler",
+  "keywords": [
+    "vaidam",
+    "health",
+    "on",
+    "youtube",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:21:20.041Z",
+  "host": "www.youtube.com"
+}

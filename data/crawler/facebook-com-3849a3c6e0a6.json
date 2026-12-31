@@ -1,0 +1,27 @@
+{
+  "id": "crawl_3849a3c6e0a64c16",
+  "title": "Vaidam Health on facebook",
+  "url": "https://facebook.com/vaidamhealth",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.vaidam.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-3849a3c6e0a6.json",
+  "source": "crawler",
+  "keywords": [
+    "vaidam",
+    "health",
+    "on",
+    "facebook",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:21:20.042Z",
+  "host": "facebook.com"
+}
