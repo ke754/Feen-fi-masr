@@ -1,0 +1,28 @@
+{
+  "id": "crawl_9c9b75f4831f338d",
+  "title": "iLoveAPI أتمتة المستندات للمطورين",
+  "url": "https://www.iloveapi.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.ilovepdf.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.ilovepdf.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.iloveapi.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.iloveapi.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "iloveapi-com-34e36f091b0a.json",
+  "source": "crawler",
+  "keywords": [
+    "iloveapi",
+    "أتمتة",
+    "المستندات",
+    "للمطورين",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:26:19.454Z",
+  "host": "www.iloveapi.com"
+}

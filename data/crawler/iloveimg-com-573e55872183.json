@@ -1,0 +1,28 @@
+{
+  "id": "crawl_573e558721832340",
+  "title": "iLoveIMG تعديل الصور بسهولة",
+  "url": "https://www.iloveimg.com/ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.ilovepdf.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.ilovepdf.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.iloveimg.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.iloveimg.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "iloveimg-com-573e55872183.json",
+  "source": "crawler",
+  "keywords": [
+    "iloveimg",
+    "تعديل",
+    "الصور",
+    "بسهولة",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:26:19.454Z",
+  "host": "www.iloveimg.com"
+}
