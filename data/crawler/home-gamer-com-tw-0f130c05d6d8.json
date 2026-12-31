@@ -1,0 +1,27 @@
+{
+  "id": "crawl_0f130c05d6d88fe6",
+  "title": "LITTLEWHITE",
+  "url": "https://home.gamer.com.tw/littlewhite",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "home-gamer-com-tw-0f130c05d6d8.json",
+  "source": "crawler",
+  "keywords": [
+    "littlewhite",
+    "home",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.410Z",
+  "host": "home.gamer.com.tw"
+}

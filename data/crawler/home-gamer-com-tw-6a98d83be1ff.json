@@ -1,0 +1,27 @@
+{
+  "id": "crawl_6a98d83be1ffea65",
+  "title": "銀(量子模式）",
+  "url": "https://home.gamer.com.tw/memory0702",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "home-gamer-com-tw-6a98d83be1ff.json",
+  "source": "crawler",
+  "keywords": [
+    "量子模式",
+    "home",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.411Z",
+  "host": "home.gamer.com.tw"
+}

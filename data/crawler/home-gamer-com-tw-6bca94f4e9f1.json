@@ -1,0 +1,27 @@
+{
+  "id": "crawl_6bca94f4e9f18fd8",
+  "title": "貓咪也87",
+  "url": "https://home.gamer.com.tw/a701030",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "home-gamer-com-tw-6bca94f4e9f1.json",
+  "source": "crawler",
+  "keywords": [
+    "貓咪也87",
+    "home",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.398Z",
+  "host": "home.gamer.com.tw"
+}

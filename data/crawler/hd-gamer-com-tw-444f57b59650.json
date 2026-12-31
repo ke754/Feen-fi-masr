@@ -1,0 +1,27 @@
+{
+  "id": "crawl_963baaae72139f86",
+  "title": "巴哈電硬館",
+  "url": "https://hd.gamer.com.tw/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=hd.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=hd.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "hd-gamer-com-tw-444f57b59650.json",
+  "source": "crawler",
+  "keywords": [
+    "巴哈電硬館",
+    "hd",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.308Z",
+  "host": "hd.gamer.com.tw"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_4604fe9756661c0e",
+  "title": "Sign in",
+  "url": "https://store.steampowered.com/login/?redir=&redir_ssl=1&snr=1_4_seasonalsale__global-header",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"store.steampowered.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"store.steampowered.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "store-steampowered-com-4604fe975666.json",
+  "source": "crawler",
+  "keywords": [
+    "sign",
+    "in",
+    "store",
+    "steampowered",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.128Z",
+  "host": "store.steampowered.com"
+}

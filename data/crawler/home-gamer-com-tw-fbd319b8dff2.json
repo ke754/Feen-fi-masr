@@ -1,0 +1,27 @@
+{
+  "id": "crawl_fbd319b8dff2f607",
+  "title": "1234567890",
+  "url": "https://home.gamer.com.tw/ggggg444444",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "home-gamer-com-tw-fbd319b8dff2.json",
+  "source": "crawler",
+  "keywords": [
+    "1234567890",
+    "home",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.399Z",
+  "host": "home.gamer.com.tw"
+}

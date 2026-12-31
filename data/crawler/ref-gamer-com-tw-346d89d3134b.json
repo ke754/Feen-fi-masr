@@ -1,0 +1,34 @@
+{
+  "id": "crawl_9285ae9976b6d117",
+  "title": "https://help.steampowered.com/zh-tw/wizard/HelpWithSteamIssue/?issueid=707",
+  "url": "https://ref.gamer.com.tw/redir.php?url=https%3A%2F%2Fhelp.steampowered.com%2Fzh-tw%2Fwizard%2FHelpWithSteamIssue%2F%3Fissueid%3D707",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=ref.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ref.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ref-gamer-com-tw-346d89d3134b.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "help",
+    "steampowered",
+    "com",
+    "zh",
+    "tw",
+    "wizard",
+    "helpwithsteamissue",
+    "issueid",
+    "707",
+    "ref",
+    "gamer"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.398Z",
+  "host": "ref.gamer.com.tw"
+}

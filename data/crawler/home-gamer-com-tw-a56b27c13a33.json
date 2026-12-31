@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a56b27c13a333238",
+  "title": "ganhong",
+  "url": "https://home.gamer.com.tw/ganhong",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=home.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "home-gamer-com-tw-a56b27c13a33.json",
+  "source": "crawler",
+  "keywords": [
+    "ganhong",
+    "home",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.398Z",
+  "host": "home.gamer.com.tw"
+}

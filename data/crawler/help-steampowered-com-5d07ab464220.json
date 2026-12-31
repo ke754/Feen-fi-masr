@@ -1,0 +1,26 @@
+{
+  "id": "crawl_a3f1e34bbf287d41",
+  "title": "Support",
+  "url": "https://help.steampowered.com/en/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"store.steampowered.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"store.steampowered.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=help.steampowered.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=help.steampowered.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "help-steampowered-com-5d07ab464220.json",
+  "source": "crawler",
+  "keywords": [
+    "support",
+    "help",
+    "steampowered",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.129Z",
+  "host": "help.steampowered.com"
+}

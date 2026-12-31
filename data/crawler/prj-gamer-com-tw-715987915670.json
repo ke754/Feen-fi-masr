@@ -1,0 +1,27 @@
+{
+  "id": "crawl_98c1155e3911d6a5",
+  "title": "ACG創作大賽",
+  "url": "https://prj.gamer.com.tw/acgaward/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=prj.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=prj.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "prj-gamer-com-tw-715987915670.json",
+  "source": "crawler",
+  "keywords": [
+    "acg創作大賽",
+    "prj",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.308Z",
+  "host": "prj.gamer.com.tw"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_d7de4326feabd416",
+  "title": "Steam",
+  "url": "https://forum.gamer.com.tw/search.php?bsn=60599&type=tag&q=Steam",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=forum.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=forum.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "forum-gamer-com-tw-8721f1b395af.json",
+  "source": "crawler",
+  "keywords": [
+    "steam",
+    "forum",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.308Z",
+  "host": "forum.gamer.com.tw"
+}

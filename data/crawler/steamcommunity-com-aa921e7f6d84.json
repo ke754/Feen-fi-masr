@@ -1,0 +1,25 @@
+{
+  "id": "crawl_853fc4ad45aa9ee6",
+  "title": "Discussions",
+  "url": "https://steamcommunity.com/discussions/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"store.steampowered.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"store.steampowered.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=steamcommunity.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=steamcommunity.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "steamcommunity-com-aa921e7f6d84.json",
+  "source": "crawler",
+  "keywords": [
+    "discussions",
+    "steamcommunity",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.129Z",
+  "host": "steamcommunity.com"
+}

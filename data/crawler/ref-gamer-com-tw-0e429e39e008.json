@@ -1,0 +1,28 @@
+{
+  "id": "crawl_6fe98465673a3ec6",
+  "title": "https://kagurafan.com/",
+  "url": "https://ref.gamer.com.tw/redir.php?url=https%3A%2F%2Fkagurafan.com%2F",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=ref.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ref.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ref-gamer-com-tw-0e429e39e008.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "kagurafan",
+    "com",
+    "ref",
+    "gamer",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.410Z",
+  "host": "ref.gamer.com.tw"
+}

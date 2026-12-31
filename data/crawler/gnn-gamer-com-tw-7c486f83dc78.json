@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a76fee897023a899",
+  "title": "GNN新聞",
+  "url": "https://gnn.gamer.com.tw/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=gnn.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=gnn.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "gnn-gamer-com-tw-7c486f83dc78.json",
+  "source": "crawler",
+  "keywords": [
+    "gnn新聞",
+    "gnn",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.307Z",
+  "host": "gnn.gamer.com.tw"
+}

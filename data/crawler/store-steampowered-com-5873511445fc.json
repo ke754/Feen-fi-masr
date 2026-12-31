@@ -1,0 +1,37 @@
+{
+  "id": "bing_882fd7527ef0e2d8",
+  "title": "Welcome to Steam",
+  "url": "https://store.steampowered.com/",
+  "description": "The Steam Winter Sale is on now — find great deals on thousands of games!",
+  "snippet": "Steam featured items sales page. Search our site for the best deals on games and software. We offer free demos on new arrivals so you can review the item before purchase.",
+  "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956",
+  "favicon": "https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "store-steampowered-com-5873511445fc.json",
+  "source": "bing",
+  "keywords": [
+    "welcome",
+    "to",
+    "steam",
+    "featured",
+    "items",
+    "sales",
+    "page",
+    "search",
+    "our",
+    "site",
+    "for",
+    "the",
+    "best",
+    "deals",
+    "on"
+  ],
+  "crawledAt": "2026-12-31T15:16:11.263Z",
+  "host": "store.steampowered.com"
+}

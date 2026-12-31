@@ -1,0 +1,29 @@
+{
+  "id": "crawl_fc038f0e931baf02",
+  "title": "《2026 年 STEAM 大獎》",
+  "url": "https://ref.gamer.com.tw/redir.php?url=https%3A%2F%2Fstore.steampowered.com%2Fsteamawards%2Fnominations%2F2026%2F",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forum.gamer.com.tw\".",
+  "image": "https://www.google.com/s2/favicons?domain=ref.gamer.com.tw&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ref.gamer.com.tw&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ref-gamer-com-tw-a586e62a9fae.json",
+  "source": "crawler",
+  "keywords": [
+    "2026",
+    "steam",
+    "大獎",
+    "ref",
+    "gamer",
+    "com",
+    "tw"
+  ],
+  "crawledAt": "2026-12-31T15:16:21.308Z",
+  "host": "ref.gamer.com.tw"
+}
