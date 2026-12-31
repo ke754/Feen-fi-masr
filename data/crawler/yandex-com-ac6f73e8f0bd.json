@@ -1,0 +1,28 @@
+{
+  "id": "crawl_ac6f73e8f0bd8250",
+  "title": "Why might this happen?",
+  "url": "https://yandex.com/support/smart-captcha/problems.html?form-unique_key=10030254325671544879&form-fb-hint=2.1.88d620f4c1e28a1e319dd447fa40d3e62a431181cb6e8a0aada46cffd01ea0b127d9a0d94097e90787149c713893d3c365daa74023f3cf705558b18e5a",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wap.yandex.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wap.yandex.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=yandex.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=yandex.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "yandex-com-ac6f73e8f0bd.json",
+  "source": "crawler",
+  "keywords": [
+    "why",
+    "might",
+    "this",
+    "happen",
+    "yandex",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:11:19.000Z",
+  "host": "yandex.com"
+}

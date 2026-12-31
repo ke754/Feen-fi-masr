@@ -1,0 +1,25 @@
+{
+  "id": "crawl_050e2230cd57a683",
+  "title": "justworks.com",
+  "url": "https://justworks.com.siteindices.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"laroza1.lol.siteindices.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"laroza1.lol.siteindices.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=justworks.com.siteindices.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=justworks.com.siteindices.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "justworks-com-siteindices-com-662be2051e1e.json",
+  "source": "crawler",
+  "keywords": [
+    "justworks",
+    "com",
+    "siteindices"
+  ],
+  "crawledAt": "2026-12-31T15:11:18.044Z",
+  "host": "justworks.com.siteindices.com"
+}

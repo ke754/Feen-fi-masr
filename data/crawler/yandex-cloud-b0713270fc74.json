@@ -1,0 +1,25 @@
+{
+  "id": "crawl_b0713270fc74fc53",
+  "title": "Yandex SmartCaptcha",
+  "url": "https://yandex.cloud/en/services/smartcaptcha?utm_source=captcha&utm_medium=chbx&utm_campaign=security",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wap.yandex.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wap.yandex.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=yandex.cloud&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=yandex.cloud&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "yandex-cloud-b0713270fc74.json",
+  "source": "crawler",
+  "keywords": [
+    "yandex",
+    "smartcaptcha",
+    "cloud"
+  ],
+  "crawledAt": "2026-12-31T15:11:18.706Z",
+  "host": "yandex.cloud"
+}

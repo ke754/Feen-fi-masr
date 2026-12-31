@@ -1,0 +1,26 @@
+{
+  "id": "crawl_55c1de325e0fffbe",
+  "title": "toronto.edu",
+  "url": "https://toronto.edu.siteindices.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"laroza1.lol.siteindices.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"laroza1.lol.siteindices.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=toronto.edu.siteindices.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=toronto.edu.siteindices.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "toronto-edu-siteindices-com-d20f453e6b51.json",
+  "source": "crawler",
+  "keywords": [
+    "toronto",
+    "edu",
+    "siteindices",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:11:18.044Z",
+  "host": "toronto.edu.siteindices.com"
+}

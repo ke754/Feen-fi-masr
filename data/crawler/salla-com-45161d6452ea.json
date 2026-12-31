@@ -1,0 +1,26 @@
+{
+  "id": "crawl_45161d6452eaa33f",
+  "title": "منصة سلة",
+  "url": "https://salla.com/?utm_source=store&utm_medium=footer&utm_campaign=larosa9",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"larooza.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"larooza.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=salla.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=salla.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "salla-com-45161d6452ea.json",
+  "source": "crawler",
+  "keywords": [
+    "منصة",
+    "سلة",
+    "salla",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:11:18.975Z",
+  "host": "salla.com"
+}
