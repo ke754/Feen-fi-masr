@@ -2,8 +2,8 @@
   "id": "crawl_917934c6b704dd73",
   "title": "PDF24 Tools",
   "url": "https://tools.pdf24.org/ar/",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
   "image": "https://tools.pdf24.org/static/img/share/v3/home.png?v=62bef007",
   "favicon": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
   "isSafe": true,
@@ -20,6 +20,6 @@
     "tools",
     "org"
   ],
-  "crawledAt": "2026-12-31T15:36:13.540Z",
+  "crawledAt": "2026-12-31T15:41:27.756Z",
   "host": "tools.pdf24.org"
 }

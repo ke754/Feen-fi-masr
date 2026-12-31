@@ -4,7 +4,7 @@
   "url": "https://tools.pdf24.org/ar/rotate-pdf-pages",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "image": "https://tools.pdf24.org/static/img/share/v3/ar/rotatePdfPages.png?v=6abe1ded",
   "favicon": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -23,6 +23,6 @@
     "pdf24",
     "org"
   ],
-  "crawledAt": "2026-12-31T15:36:13.556Z",
+  "crawledAt": "2026-12-31T15:41:27.882Z",
   "host": "tools.pdf24.org"
 }
