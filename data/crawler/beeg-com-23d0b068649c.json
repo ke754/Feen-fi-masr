@@ -1,0 +1,28 @@
+{
+  "id": "bing_7c3ca78126723d48",
+  "title": "Mira Nouri | Beeg",
+  "url": "https://beeg.com/MiraNouri",
+  "description": "Mira Nouri’s Info & Content.",
+  "snippet": "Mira Nouri’s Info & Content.",
+  "image": "https://beeg.com/assets/180.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=beeg.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "beeg-com-23d0b068649c.json",
+  "source": "bing",
+  "keywords": [
+    "mira",
+    "nouri",
+    "beeg",
+    "info",
+    "content",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:01:11.298Z",
+  "host": "beeg.com"
+}

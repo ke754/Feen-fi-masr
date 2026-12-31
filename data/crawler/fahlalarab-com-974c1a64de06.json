@@ -1,0 +1,26 @@
+{
+  "id": "crawl_14281fd5ff519266",
+  "title": "Log in",
+  "url": "https://fahlalarab.com/login/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=fahlalarab.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fahlalarab.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "fahlalarab-com-974c1a64de06.json",
+  "source": "crawler",
+  "keywords": [
+    "log",
+    "in",
+    "fahlalarab",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:01:31.449Z",
+  "host": "fahlalarab.com"
+}

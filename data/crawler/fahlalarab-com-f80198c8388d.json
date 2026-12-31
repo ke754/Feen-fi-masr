@@ -1,0 +1,26 @@
+{
+  "id": "crawl_d127793f60bad8ac",
+  "title": "Sign up",
+  "url": "https://fahlalarab.com/signup/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=fahlalarab.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fahlalarab.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "fahlalarab-com-f80198c8388d.json",
+  "source": "crawler",
+  "keywords": [
+    "sign",
+    "up",
+    "fahlalarab",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:01:31.449Z",
+  "host": "fahlalarab.com"
+}
