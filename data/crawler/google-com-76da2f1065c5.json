@@ -1,0 +1,27 @@
+{
+  "id": "crawl_23e912e2f92c4275",
+  "title": "Google Chrome",
+  "url": "http://www.google.com/chrome/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 55,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": false,
+  "fileName": "google-com-76da2f1065c5.json",
+  "source": "crawler",
+  "keywords": [
+    "google",
+    "chrome",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:30.919Z",
+  "host": "www.google.com"
+}

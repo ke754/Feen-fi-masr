@@ -1,0 +1,26 @@
+{
+  "id": "crawl_c007d2140ffc3595",
+  "title": "الوظائف",
+  "url": "https://www.metacareers.com/jobs?divisions[0]=WhatsApp",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.metacareers.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.metacareers.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "metacareers-com-ab1a9c07435b.json",
+  "source": "crawler",
+  "keywords": [
+    "الوظائف",
+    "www",
+    "metacareers",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:31.176Z",
+  "host": "www.metacareers.com"
+}

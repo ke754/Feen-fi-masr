@@ -1,0 +1,32 @@
+{
+  "id": "bing_5ce9ab60755534ac",
+  "title": "HOUSAB - WhatsApp",
+  "url": "https://wa.me/",
+  "description": "واتساب: هنالك أكثر من مليارَي شخص في أكثر من 180 بلدًا يستخدمون واتساب للبقاء على اتصال مع أصدقائهم وأفراد أسرهم في كل مكان وزمان. إن واتساب مجاني ويوفر اتصالات ومراسلات بسيطة وآمنة وموثوق بها على الهواتف الخلوية في كافة أنحاء العالم.",
+  "snippet": "Hosted by WhatsApp 2026 © WhatsApp LLC Privacy & Terms",
+  "image": "https://static.whatsapp.net/rsrc.php/v4/yO/r/rukeqTVNJDY.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=wa.me&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "wa-me-0202f22adda2.json",
+  "source": "bing",
+  "keywords": [
+    "housab",
+    "whatsapp",
+    "hosted",
+    "by",
+    "2026",
+    "llc",
+    "privacy",
+    "terms",
+    "wa",
+    "me"
+  ],
+  "crawledAt": "2026-12-31T16:11:11.380Z",
+  "host": "wa.me"
+}

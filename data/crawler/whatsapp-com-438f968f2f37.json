@@ -1,0 +1,27 @@
+{
+  "id": "crawl_438f968f2f3769b5",
+  "title": "معلومات عنا",
+  "url": "https://www.whatsapp.com/about",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-438f968f2f37.json",
+  "source": "crawler",
+  "keywords": [
+    "معلومات",
+    "عنا",
+    "www",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:31.176Z",
+  "host": "www.whatsapp.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_5e1bb8e4e590b48f",
+  "title": "المدونة",
+  "url": "https://blog.whatsapp.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=blog.whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=blog.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "blog-whatsapp-com-a9fbbaf2f0b2.json",
+  "source": "crawler",
+  "keywords": [
+    "المدونة",
+    "blog",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:31.082Z",
+  "host": "blog.whatsapp.com"
+}

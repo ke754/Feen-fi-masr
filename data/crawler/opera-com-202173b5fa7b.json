@@ -1,0 +1,25 @@
+{
+  "id": "crawl_e86723fc0a4176fd",
+  "title": "Opera",
+  "url": "https://www.opera.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.opera.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.opera.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "opera-com-202173b5fa7b.json",
+  "source": "crawler",
+  "keywords": [
+    "opera",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:30.919Z",
+  "host": "www.opera.com"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bing_4bd9e3b26ef32f7d",
+  "title": "واتساب مسنجر - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=ar",
+  "description": "يعمل واتساب على الهواتف المحمولة وأجهزة الكمبيوتر حتى عندما يكون الاتصال بالإنترنت بطيئًا، دون رسوم اشتراك*. تخضع رسائلك الشخصية ومكالماتك مع الأصدقاء والعائلة إلى التشفير التام بين …",
+  "snippet": "يعمل واتساب على الهواتف المحمولة وأجهزة الكمبيوتر حتى عندما يكون الاتصال بالإنترنت بطيئًا، دون رسوم اشتراك*. تخضع رسائلك الشخصية ومكالماتك مع الأصدقاء والعائلة إلى التشفير التام بين …",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-4bd9e3b26ef3.json",
+  "source": "bing",
+  "keywords": [
+    "واتساب",
+    "مسنجر",
+    "التطبيقات",
+    "على",
+    "google",
+    "play",
+    "يعمل",
+    "الهواتف",
+    "المحمولة",
+    "وأجهزة",
+    "الكمبيوتر",
+    "حتى",
+    "عندما",
+    "يكون",
+    "الاتصال"
+  ],
+  "crawledAt": "2026-12-31T16:11:11.380Z",
+  "host": "play.google.com"
+}

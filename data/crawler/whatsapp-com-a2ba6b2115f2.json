@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a2ba6b2115f24c8f",
+  "title": "تنبيهات الأمان",
+  "url": "https://www.whatsapp.com/security/advisories",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"blog.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-a2ba6b2115f2.json",
+  "source": "crawler",
+  "keywords": [
+    "تنبيهات",
+    "الأمان",
+    "www",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:32.359Z",
+  "host": "www.whatsapp.com"
+}

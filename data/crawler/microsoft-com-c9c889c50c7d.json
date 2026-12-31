@@ -1,0 +1,27 @@
+{
+  "id": "crawl_c9c889c50c7d2dd3",
+  "title": "Microsoft Edge",
+  "url": "https://www.microsoft.com/edge",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "microsoft-com-c9c889c50c7d.json",
+  "source": "crawler",
+  "keywords": [
+    "microsoft",
+    "edge",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:30.919Z",
+  "host": "www.microsoft.com"
+}

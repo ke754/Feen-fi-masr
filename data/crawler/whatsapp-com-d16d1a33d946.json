@@ -1,0 +1,37 @@
+{
+  "id": "bing_dedb370f971c528e",
+  "title": "WhatsApp | Secure and Reliable Free Private Messaging and Calling",
+  "url": "https://www.whatsapp.com/",
+  "description": "استخدم واتساب Messenger للبقاء على تواصل مع الأصدقاء والعائلة. واتساب هو تطبيق مجاني يمكنك من خلاله إجراء المراسلات والمكالمات بطريقة بسيطة وآمنة وموثوقة، وهو متاح على الهواتف في جميع أنحاء العالم.",
+  "snippet": "Use WhatsApp Messenger to stay in touch with friends and family. WhatsApp is free and offers simple, secure, reliable messaging …",
+  "image": "https://static.whatsapp.net/rsrc.php/v4/yO/r/rukeqTVNJDY.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-d16d1a33d946.json",
+  "source": "bing",
+  "keywords": [
+    "whatsapp",
+    "secure",
+    "and",
+    "reliable",
+    "free",
+    "private",
+    "messaging",
+    "calling",
+    "use",
+    "messenger",
+    "to",
+    "stay",
+    "in",
+    "touch",
+    "with"
+  ],
+  "crawledAt": "2026-12-31T16:11:11.380Z",
+  "host": "www.whatsapp.com"
+}

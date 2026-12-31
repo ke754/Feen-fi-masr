@@ -1,0 +1,37 @@
+{
+  "id": "bing_d57f7ffd745e1944",
+  "title": "WhatsApp Help Center",
+  "url": "https://faq.whatsapp.com/",
+  "description": "تعرف على كيفية استخدام واتساب وإصلاح المشكلات والحصول على إجابات عن أسئلتك.",
+  "snippet": "Learn how to use WhatsApp, fix a problem, and get answers to your questions.",
+  "image": "https://static.whatsapp.net/rsrc.php/y0/r/LJ0WLlFSCD3.webp",
+  "favicon": "https://www.google.com/s2/favicons?domain=faq.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "faq-whatsapp-com-8d8c6af421d4.json",
+  "source": "bing",
+  "keywords": [
+    "whatsapp",
+    "help",
+    "center",
+    "learn",
+    "how",
+    "to",
+    "use",
+    "fix",
+    "problem",
+    "and",
+    "get",
+    "answers",
+    "your",
+    "questions",
+    "faq"
+  ],
+  "crawledAt": "2026-12-31T16:11:11.380Z",
+  "host": "faq.whatsapp.com"
+}

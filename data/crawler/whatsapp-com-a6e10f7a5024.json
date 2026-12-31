@@ -1,0 +1,26 @@
+{
+  "id": "crawl_a6e10f7a50243308",
+  "title": "التطبيقات",
+  "url": "https://www.whatsapp.com/download",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"wa.me\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "whatsapp-com-a6e10f7a5024.json",
+  "source": "crawler",
+  "keywords": [
+    "التطبيقات",
+    "www",
+    "whatsapp",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:31.176Z",
+  "host": "www.whatsapp.com"
+}

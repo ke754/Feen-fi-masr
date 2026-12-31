@@ -1,0 +1,37 @@
+{
+  "id": "bing_a17012f8e82e3283",
+  "title": "WhatsApp Web - WhatsApp Blog",
+  "url": "https://blog.whatsapp.com/whats-app-web",
+  "description": "اليوم، وللمرة الأولى، سيتمكن الملايين من المستخدمين من استعمال واتساب على متصفح الويب على أجهزة الكمبيوتر. إن واتساب ويب عبارة عن امتداد يتيح لك استخدام حساب واتساب الخاص بهاتفك على جهاز الكمبيوتر: من شأن متصفح الويب أن يعرض نفس المحادثات والرسائل الموجودة على هاتفك -- هذا يعني أن كافة رسائلك موجودة",
+  "snippet": "Today, for the first time, millions of you will have the ability to use WhatsApp on your web browser. Our web client is simply an …",
+  "image": "https://static.whatsapp.net/rsrc.php/v4/yO/r/rukeqTVNJDY.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=blog.whatsapp.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "blog-whatsapp-com-a17012f8e82e.json",
+  "source": "bing",
+  "keywords": [
+    "whatsapp",
+    "web",
+    "blog",
+    "today",
+    "for",
+    "the",
+    "first",
+    "time",
+    "millions",
+    "of",
+    "you",
+    "will",
+    "have",
+    "ability",
+    "to"
+  ],
+  "crawledAt": "2026-12-31T16:11:11.380Z",
+  "host": "blog.whatsapp.com"
+}

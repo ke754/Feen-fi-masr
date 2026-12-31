@@ -1,0 +1,26 @@
+{
+  "id": "crawl_d92a3e3c8bc4525b",
+  "title": "Mozilla Firefox",
+  "url": "http://www.firefox.com/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"web.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.firefox.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.firefox.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "firefox-com-af6dd4cb98bf.json",
+  "source": "crawler",
+  "keywords": [
+    "mozilla",
+    "firefox",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:11:30.919Z",
+  "host": "www.firefox.com"
+}

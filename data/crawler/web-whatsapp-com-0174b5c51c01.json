@@ -1,16 +1,16 @@
 {
   "id": "popular_3310cc9a54e3",
-  "title": "WhatsApp — واتساب الرسمي",
+  "title": "WhatsApp Web",
   "url": "https://web.whatsapp.com/",
-  "description": "تطبيق المراسلة الفورية والمكالمات المشفّرة وواتساب ويب للاستخدام على الكمبيوتر والهاتف.",
-  "snippet": "تطبيق المراسلة الفورية والمكالمات المشفّرة وواتساب ويب للاستخدام على الكمبيوتر والهاتف.",
-  "image": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
+  "description": "سجّل دخولك إلى واتساب ويب لمراسلة سهلة وموثوقة وخاصة على جهاز الكمبيوتر. أرسل واستقبل الرسائل والملفات بسهولة، كل ذلك مجانًا.",
+  "snippet": "Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with …",
+  "image": "https://static.whatsapp.net/rsrc.php/v4/yY/r/N3wx3_N3oMg.png",
   "favicon": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
-  "safetyScore": 100,
+  "safetyScore": 90,
   "safetyReasons": [
-    "موقع رسمي ومشهور وموثّق في دليل فين في مصر"
+    "اتصال مشفّر وآمن (HTTPS)"
   ],
   "usesHttps": true,
   "fileName": "web-whatsapp-com-0174b5c51c01.json",
@@ -27,9 +27,12 @@
     "وتس",
     "وتساب",
     "whatsapp.com",
-    "تواصل اجتماعي"
+    "تواصل اجتماعي",
+    "web",
+    "log",
+    "in"
   ],
-  "crawledAt": "2026-12-21T19:22:02.578Z",
+  "crawledAt": "2026-12-31T16:11:11.380Z",
   "category": "تواصل اجتماعي",
   "host": "whatsapp.com"
 }
