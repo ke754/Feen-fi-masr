@@ -1,0 +1,29 @@
+{
+  "id": "crawl_b373cdc422f47311",
+  "title": "PDF24 Fax حل الفاكس عبر الإنترنت",
+  "url": "https://fax.pdf24.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=fax.pdf24.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fax.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "fax-pdf24-org-d1277685e062.json",
+  "source": "crawler",
+  "keywords": [
+    "pdf24",
+    "fax",
+    "حل",
+    "الفاكس",
+    "عبر",
+    "الإنترنت",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.322Z",
+  "host": "fax.pdf24.org"
+}

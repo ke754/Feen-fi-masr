@@ -1,0 +1,29 @@
+{
+  "id": "crawl_c8612b4ba01d1463",
+  "title": "PDF24 Tools حل PDF عبر الإنترنت",
+  "url": "https://tools.pdf24.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "tools-pdf24-org-c8a8fa3ee0e2.json",
+  "source": "crawler",
+  "keywords": [
+    "pdf24",
+    "tools",
+    "حل",
+    "pdf",
+    "عبر",
+    "الإنترنت",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.322Z",
+  "host": "tools.pdf24.org"
+}

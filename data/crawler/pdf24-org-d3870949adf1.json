@@ -1,0 +1,27 @@
+{
+  "id": "crawl_d3870949adf140c0",
+  "title": "نبذة عنا",
+  "url": "https://www.pdf24.org/ar/about-us",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "image": "https://www.pdf24.org/static/img/pdf24.png?v=67988dc3",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "pdf24-org-d3870949adf1.json",
+  "source": "crawler",
+  "keywords": [
+    "نبذة",
+    "عنا",
+    "www",
+    "pdf24",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.291Z",
+  "host": "www.pdf24.org"
+}

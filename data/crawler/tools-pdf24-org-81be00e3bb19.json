@@ -1,0 +1,27 @@
+{
+  "id": "crawl_81be00e3bb195dc0",
+  "title": "جميع الأدوات",
+  "url": "https://tools.pdf24.org/ar/all-tools",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "image": "https://tools.pdf24.org/static/img/share/v3/allTools.png?v=62beefee",
+  "favicon": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "tools-pdf24-org-81be00e3bb19.json",
+  "source": "crawler",
+  "keywords": [
+    "جميع",
+    "الأدوات",
+    "tools",
+    "pdf24",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.298Z",
+  "host": "tools.pdf24.org"
+}

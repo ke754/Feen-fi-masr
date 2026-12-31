@@ -1,0 +1,28 @@
+{
+  "id": "crawl_900dc839e8810921",
+  "title": "إضافة Chrome",
+  "url": "https://chromewebstore.google.com/detail/pdf24-tools/eoinpcbakedlpilhibkbejdgkifenhfb?hl=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=chromewebstore.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=chromewebstore.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "chromewebstore-google-com-900dc839e881.json",
+  "source": "crawler",
+  "keywords": [
+    "إضافة",
+    "chrome",
+    "chromewebstore",
+    "google",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.291Z",
+  "host": "chromewebstore.google.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_569c0d952771ad54",
+  "title": "المنتدى",
+  "url": "https://help.pdf24.org/ar/forum/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"help.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=help.pdf24.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=help.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "help-pdf24-org-2752034b0cae.json",
+  "source": "crawler",
+  "keywords": [
+    "المنتدى",
+    "help",
+    "pdf24",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.432Z",
+  "host": "help.pdf24.org"
+}

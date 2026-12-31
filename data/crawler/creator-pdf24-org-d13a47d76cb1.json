@@ -1,0 +1,27 @@
+{
+  "id": "crawl_37b27b9374e89847",
+  "title": "ملاحظات الإصدار",
+  "url": "https://creator.pdf24.org/changelog/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=creator.pdf24.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=creator.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "creator-pdf24-org-d13a47d76cb1.json",
+  "source": "crawler",
+  "keywords": [
+    "ملاحظات",
+    "الإصدار",
+    "creator",
+    "pdf24",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.392Z",
+  "host": "creator.pdf24.org"
+}

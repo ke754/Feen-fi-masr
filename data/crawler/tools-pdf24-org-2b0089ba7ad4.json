@@ -1,0 +1,26 @@
+{
+  "id": "crawl_2b0089ba7ad4a05c",
+  "title": "PDF24 Creator",
+  "url": "https://tools.pdf24.org/ar/creator",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"tools.pdf24.org\".",
+  "image": "https://tools.pdf24.org/static/img/share/v3/creator.png?v=62beeffc",
+  "favicon": "https://www.google.com/s2/favicons?domain=tools.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "tools-pdf24-org-2b0089ba7ad4.json",
+  "source": "crawler",
+  "keywords": [
+    "pdf24",
+    "creator",
+    "tools",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.288Z",
+  "host": "tools.pdf24.org"
+}

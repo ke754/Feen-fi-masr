@@ -1,0 +1,25 @@
+{
+  "id": "crawl_48ef603153354549",
+  "title": "PDF24 Fax",
+  "url": "https://fax.pdf24.org/ar/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pdf24.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.pdf24.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=fax.pdf24.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fax.pdf24.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "fax-pdf24-org-dd761bbc4917.json",
+  "source": "crawler",
+  "keywords": [
+    "pdf24",
+    "fax",
+    "org"
+  ],
+  "crawledAt": "2026-12-31T15:31:13.322Z",
+  "host": "fax.pdf24.org"
+}
