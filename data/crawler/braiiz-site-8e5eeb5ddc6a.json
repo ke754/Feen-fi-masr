@@ -1,0 +1,25 @@
+{
+  "id": "crawl_12be2eb94493c059",
+  "title": "التصنيفات",
+  "url": "https://braiiz.site/categories/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"braiiz.site\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"braiiz.site\".",
+  "image": "https://www.google.com/s2/favicons?domain=braiiz.site&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=braiiz.site&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "braiiz-site-8e5eeb5ddc6a.json",
+  "source": "crawler",
+  "keywords": [
+    "التصنيفات",
+    "braiiz",
+    "site"
+  ],
+  "crawledAt": "2026-12-31T16:06:13.706Z",
+  "host": "braiiz.site"
+}

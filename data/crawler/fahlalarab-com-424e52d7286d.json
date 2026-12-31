@@ -1,0 +1,26 @@
+{
+  "id": "crawl_d37e387db1af76d6",
+  "title": "Forgot password?",
+  "url": "https://fahlalarab.com/reset-password/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=fahlalarab.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fahlalarab.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "fahlalarab-com-424e52d7286d.json",
+  "source": "crawler",
+  "keywords": [
+    "forgot",
+    "password",
+    "fahlalarab",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:06:13.130Z",
+  "host": "fahlalarab.com"
+}

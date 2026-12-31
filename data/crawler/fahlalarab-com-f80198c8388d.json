@@ -1,6 +1,6 @@
 {
   "id": "crawl_d127793f60bad8ac",
-  "title": "Sign up",
+  "title": "Not a member yet? Sign up now for free!",
   "url": "https://fahlalarab.com/signup/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fahlalarab.com\".",
@@ -19,8 +19,14 @@
     "sign",
     "up",
     "fahlalarab",
-    "com"
+    "com",
+    "not",
+    "member",
+    "yet",
+    "now",
+    "for",
+    "free"
   ],
-  "crawledAt": "2026-12-31T16:01:31.449Z",
+  "crawledAt": "2026-12-31T16:06:13.130Z",
   "host": "fahlalarab.com"
 }
