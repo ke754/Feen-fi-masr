@@ -1,0 +1,37 @@
+{
+  "id": "bing_228bba7d823860ab",
+  "title": "使用yfinance获取美股数据的时候，为什么会报错（错误看简介）？",
+  "url": "https://www.zhihu.com/question/510027393",
+  "description": "No data found for this date range, symbol may be delisted",
+  "snippet": "No data found for this date range, symbol may be delisted",
+  "image": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zhihu-com-228bba7d8238.json",
+  "source": "bing",
+  "keywords": [
+    "使用yfinance获取美股数据的时候",
+    "为什么会报错",
+    "错误看简介",
+    "no",
+    "data",
+    "found",
+    "for",
+    "this",
+    "date",
+    "range",
+    "symbol",
+    "may",
+    "be",
+    "delisted",
+    "www"
+  ],
+  "crawledAt": "2026-12-31T15:06:23.363Z",
+  "host": "www.zhihu.com"
+}
