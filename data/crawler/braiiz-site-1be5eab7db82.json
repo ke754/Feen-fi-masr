@@ -2,8 +2,8 @@
   "id": "crawl_3f9b33071f25f3a4",
   "title": "الرئيسية",
   "url": "https://braiiz.site/",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"braiiz.com\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"braiiz.com\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"braiiz.site\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"braiiz.site\".",
   "image": "https://braiiz.site/contents/ccadepgpwolh/theme/logo.png",
   "favicon": "https://www.google.com/s2/favicons?domain=braiiz.site&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "site",
     "الرئيسية"
   ],
-  "crawledAt": "2026-12-31T16:16:18.138Z",
+  "crawledAt": "2026-12-31T16:21:15.011Z",
   "host": "braiiz.site"
 }
