@@ -1,9 +1,9 @@
 {
   "id": "popular_3310cc9a54e3",
-  "title": "WhatsApp Web",
+  "title": "تسجيل الدخول",
   "url": "https://web.whatsapp.com/",
-  "description": "سجّل دخولك إلى واتساب ويب لمراسلة سهلة وموثوقة وخاصة على جهاز الكمبيوتر. أرسل واستقبل الرسائل والملفات بسهولة، كل ذلك مجانًا.",
-  "snippet": "Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with …",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.whatsapp.com\".",
   "image": "https://static.whatsapp.net/rsrc.php/v4/yY/r/N3wx3_N3oMg.png",
   "favicon": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128",
   "isSafe": true,
@@ -32,7 +32,7 @@
     "log",
     "in"
   ],
-  "crawledAt": "2026-12-31T16:11:11.380Z",
+  "crawledAt": "2026-12-31T16:16:17.553Z",
   "category": "تواصل اجتماعي",
   "host": "whatsapp.com"
 }

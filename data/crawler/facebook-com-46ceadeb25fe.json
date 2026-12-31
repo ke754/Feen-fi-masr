@@ -1,0 +1,26 @@
+{
+  "id": "crawl_46ceadeb25fe0a88",
+  "title": "الاستبيان",
+  "url": "https://www.facebook.com/business/m/whatsapp/business-api",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.whatsapp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.whatsapp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.facebook.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "facebook-com-46ceadeb25fe.json",
+  "source": "crawler",
+  "keywords": [
+    "الاستبيان",
+    "www",
+    "facebook",
+    "com"
+  ],
+  "crawledAt": "2026-12-31T16:16:17.553Z",
+  "host": "www.facebook.com"
+}
