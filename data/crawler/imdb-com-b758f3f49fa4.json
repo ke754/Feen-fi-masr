@@ -2,8 +2,8 @@
   "id": "bing_93fdf09d3a3f40e6",
   "title": "Artificial (2026) - IMDb",
   "url": "https://www.imdb.com/title/tt37171180/",
-  "description": "Artificial: Directed by Luca Guadagnino. With Andrew Garfield, Yura Borisov, Monica Barbaro, Cooper Hoffman. When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may",
-  "snippet": "Artificial: Directed by Luca Guadagnino. With Andrew Garfield, Yura Borisov, Monica Barbaro, Cooper Hoffman. When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powe",
+  "description": "Artificial: Directed by Luca Guadagnino. With Jason Schwartzman, Andrew Garfield, Monica Barbaro, Laura Dern. When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that ma",
+  "snippet": "Artificial: Directed by Luca Guadagnino. With Jason Schwartzman, Andrew Garfield, Monica Barbaro, Laura Dern. When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more pow",
   "image": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
   "isSafe": true,
@@ -32,6 +32,6 @@
     "in",
     "silicon"
   ],
-  "crawledAt": "2026-12-30T10:25:35.318Z",
+  "crawledAt": "2026-12-31T15:51:11.255Z",
   "host": "www.imdb.com"
 }

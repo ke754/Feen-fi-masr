@@ -1,0 +1,34 @@
+{
+  "id": "gnews_81a4aefab020fb25",
+  "title": "Wall Street stocks strive to rebound, again - AFP.com",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQMGJ2d0VZaFptX3hIYTRRTnBoT3JBMUNiWWI1QWNiQXhvUU1vYUcxdDhzT3pudkFnUEZZQTh0WWRxam5rRnotNGlwdw?oc=5",
+  "description": "منشور عبر AFP.com — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "snippet": "منشور عبر AFP.com — نتائج البحث المباشر في أخبار جوجل مصر.",
+  "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=news.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "news-google-com-eb24aca4a908.json",
+  "source": "google",
+  "keywords": [
+    "wall",
+    "street",
+    "stocks",
+    "strive",
+    "to",
+    "rebound",
+    "again",
+    "afp",
+    "com",
+    "news",
+    "google"
+  ],
+  "crawledAt": "2026-12-31T15:51:11.680Z",
+  "host": "news.google.com"
+}
