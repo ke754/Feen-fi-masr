@@ -1,0 +1,28 @@
+{
+  "id": "crawl_1dc25422ce358fcd",
+  "title": "الرسالة الملكية",
+  "url": "https://www.bau.edu.jo/bauar/About/Royal_Message.aspx",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bau.edu.jo\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bau.edu.jo\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bau.edu.jo&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bau.edu.jo&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bau-edu-jo-c03f9bcaef6c.json",
+  "source": "crawler",
+  "keywords": [
+    "الرسالة",
+    "الملكية",
+    "www",
+    "bau",
+    "edu",
+    "jo"
+  ],
+  "crawledAt": "2027-01-01T13:06:20.521Z",
+  "host": "www.bau.edu.jo"
+}

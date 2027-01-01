@@ -1,0 +1,36 @@
+{
+  "id": "bing_09af326005b1155e",
+  "title": "تسجيل دخول الطالب - بوابة الطالب",
+  "url": "https://maia.edu.jo/Portals/Students/StudentLogin.aspx",
+  "description": "العام الدراسي الحالي هو 2026/2027 الرئيسية",
+  "snippet": "العام الدراسي الحالي هو 2026/2027 الرئيسية",
+  "image": "https://maia.edu.jo/Assets/icon/logo_maia.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=maia.edu.jo&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "maia-edu-jo-d901a76781ec.json",
+  "source": "bing",
+  "keywords": [
+    "تسجيل",
+    "دخول",
+    "الطالب",
+    "بوابة",
+    "العام",
+    "الدراسي",
+    "الحالي",
+    "هو",
+    "2026",
+    "2027",
+    "الرئيسية",
+    "maia",
+    "edu",
+    "jo"
+  ],
+  "crawledAt": "2027-01-01T13:06:05.542Z",
+  "host": "maia.edu.jo"
+}

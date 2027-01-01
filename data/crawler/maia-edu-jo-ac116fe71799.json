@@ -1,0 +1,28 @@
+{
+  "id": "crawl_c8e431e381c3c010",
+  "title": "استعادة كلمة المرور",
+  "url": "https://maia.edu.jo/Portals/Students/StudentPasswordRecovery.aspx",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"maia.edu.jo\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"maia.edu.jo\".",
+  "image": "https://www.google.com/s2/favicons?domain=maia.edu.jo&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=maia.edu.jo&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "maia-edu-jo-ac116fe71799.json",
+  "source": "crawler",
+  "keywords": [
+    "استعادة",
+    "كلمة",
+    "المرور",
+    "maia",
+    "edu",
+    "jo"
+  ],
+  "crawledAt": "2027-01-01T13:06:20.238Z",
+  "host": "maia.edu.jo"
+}

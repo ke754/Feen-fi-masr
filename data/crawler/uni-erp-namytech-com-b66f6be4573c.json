@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a4401648cf5b3026",
+  "title": "دخول ERP",
+  "url": "https://uni-erp.namytech.com/Account/Login",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"uni-erp.namytech.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"uni-erp.namytech.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=uni-erp.namytech.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=uni-erp.namytech.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "uni-erp-namytech-com-b66f6be4573c.json",
+  "source": "crawler",
+  "keywords": [
+    "دخول",
+    "erp",
+    "uni",
+    "namytech",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T13:06:20.034Z",
+  "host": "uni-erp.namytech.com"
+}

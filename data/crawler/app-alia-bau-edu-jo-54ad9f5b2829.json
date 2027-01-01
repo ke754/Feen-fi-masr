@@ -1,0 +1,38 @@
+{
+  "id": "bing_54ad9f5b282901df",
+  "title": "جامعة البلقاء التطبيقية",
+  "url": "http://app.alia.bau.edu.jo/courses/index.jsp",
+  "description": "العلوم الاجتماعيه والتطبيقيه العلوم الاساسية الانسانية العلوم التربوية اللغة الانجليزية وآدابها اللغة العربية وآدابها المكتبات والمعلومات علم النفس،التربية الخاصة",
+  "snippet": "العلوم الاجتماعيه والتطبيقيه العلوم الاساسية الانسانية العلوم التربوية اللغة الانجليزية وآدابها اللغة العربية وآدابها المكتبات والمعلومات علم النفس،التربية الخاصة",
+  "image": "https://www.google.com/s2/favicons?domain=app.alia.bau.edu.jo&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=app.alia.bau.edu.jo&sz=128",
+  "isSafe": false,
+  "safetyStatus": "unsafe",
+  "safetyScore": 25,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)",
+    "عدد كبير من النطاقات الفرعية"
+  ],
+  "usesHttps": false,
+  "fileName": "app-alia-bau-edu-jo-54ad9f5b2829.json",
+  "source": "bing",
+  "keywords": [
+    "جامعة",
+    "البلقاء",
+    "التطبيقية",
+    "العلوم",
+    "الاجتماعيه",
+    "والتطبيقيه",
+    "الاساسية",
+    "الانسانية",
+    "التربوية",
+    "اللغة",
+    "الانجليزية",
+    "وآدابها",
+    "العربية",
+    "المكتبات",
+    "والمعلومات"
+  ],
+  "crawledAt": "2027-01-01T13:06:05.542Z",
+  "host": "app.alia.bau.edu.jo"
+}

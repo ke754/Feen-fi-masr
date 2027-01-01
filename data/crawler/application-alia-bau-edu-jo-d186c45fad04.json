@@ -1,0 +1,38 @@
+{
+  "id": "bing_12554af0bfe882ff",
+  "title": "الدخول إلى بوابة المسجل",
+  "url": "http://application.alia.bau.edu.jo/newLogin.aspx",
+  "description": "© All rights reserved 2026 | Evaluation and examinations Unit - Balqa Applied University",
+  "snippet": "© All rights reserved 2026 | Evaluation and examinations Unit - Balqa Applied University",
+  "image": "https://www.google.com/s2/favicons?domain=application.alia.bau.edu.jo&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=application.alia.bau.edu.jo&sz=128",
+  "isSafe": false,
+  "safetyStatus": "unsafe",
+  "safetyScore": 25,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)",
+    "عدد كبير من النطاقات الفرعية"
+  ],
+  "usesHttps": false,
+  "fileName": "application-alia-bau-edu-jo-d186c45fad04.json",
+  "source": "bing",
+  "keywords": [
+    "الدخول",
+    "إلى",
+    "بوابة",
+    "المسجل",
+    "all",
+    "rights",
+    "reserved",
+    "2026",
+    "evaluation",
+    "and",
+    "examinations",
+    "unit",
+    "balqa",
+    "applied",
+    "university"
+  ],
+  "crawledAt": "2027-01-01T13:06:05.542Z",
+  "host": "application.alia.bau.edu.jo"
+}

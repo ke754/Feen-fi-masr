@@ -1,0 +1,32 @@
+{
+  "id": "crawl_7bb048996ff4136d",
+  "title": "بوابة الطالب الدخول إلى الخدمات الذاتية",
+  "url": "https://uni-erp.namytech.com/Student",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"uni-erp.namytech.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"uni-erp.namytech.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=uni-erp.namytech.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=uni-erp.namytech.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "uni-erp-namytech-com-89b3e636dbb1.json",
+  "source": "crawler",
+  "keywords": [
+    "بوابة",
+    "الطالب",
+    "الدخول",
+    "إلى",
+    "الخدمات",
+    "الذاتية",
+    "uni",
+    "erp",
+    "namytech",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T13:06:20.034Z",
+  "host": "uni-erp.namytech.com"
+}

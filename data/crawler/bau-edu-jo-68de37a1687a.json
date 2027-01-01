@@ -1,0 +1,28 @@
+{
+  "id": "crawl_71100cf48290c1b7",
+  "title": "الرؤية والرسالة",
+  "url": "https://www.bau.edu.jo/bauar/About/Mission_and_Vision.aspx",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bau.edu.jo\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.bau.edu.jo\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.bau.edu.jo&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bau.edu.jo&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bau-edu-jo-68de37a1687a.json",
+  "source": "crawler",
+  "keywords": [
+    "الرؤية",
+    "والرسالة",
+    "www",
+    "bau",
+    "edu",
+    "jo"
+  ],
+  "crawledAt": "2027-01-01T13:06:20.520Z",
+  "host": "www.bau.edu.jo"
+}

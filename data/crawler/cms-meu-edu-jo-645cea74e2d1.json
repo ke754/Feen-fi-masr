@@ -1,0 +1,31 @@
+{
+  "id": "bing_c97ce8d2c3f301cc",
+  "title": "شاشة الدخول",
+  "url": "https://cms.meu.edu.jo/faces/",
+  "description": "تسجيل الدخول English (الإنجليزية)",
+  "snippet": "تسجيل الدخول English (الإنجليزية)",
+  "image": "https://www.google.com/s2/favicons?domain=cms.meu.edu.jo&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cms.meu.edu.jo&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cms-meu-edu-jo-645cea74e2d1.json",
+  "source": "bing",
+  "keywords": [
+    "شاشة",
+    "الدخول",
+    "تسجيل",
+    "english",
+    "الإنجليزية",
+    "cms",
+    "meu",
+    "edu",
+    "jo"
+  ],
+  "crawledAt": "2027-01-01T13:06:05.542Z",
+  "host": "cms.meu.edu.jo"
+}
