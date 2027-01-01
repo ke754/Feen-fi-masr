@@ -4,7 +4,7 @@
   "url": "https://xhaccess.com/best/weekly",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhaccess.com\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhaccess.com\".",
-  "image": "https://www.google.com/s2/favicons?domain=xhaccess.com&sz=128",
+  "image": "https://static-ah.xhcdn.com/xh-desktop/images/favicon/apple-touch-icon-v2.png?v=1",
   "favicon": "https://www.google.com/s2/favicons?domain=xhaccess.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -21,6 +21,6 @@
     "xhaccess",
     "com"
   ],
-  "crawledAt": "2027-01-01T13:26:20.873Z",
+  "crawledAt": "2027-01-01T13:31:20.526Z",
   "host": "xhaccess.com"
 }

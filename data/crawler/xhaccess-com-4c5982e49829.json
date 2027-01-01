@@ -1,0 +1,26 @@
+{
+  "id": "crawl_4c5982e49829c5b5",
+  "title": "Short Videos",
+  "url": "https://xhaccess.com/shorts",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhaccess.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhaccess.com\".",
+  "image": "https://static-ah.xhcdn.com/xh-desktop/images/favicon/apple-touch-icon-v2.png?v=1",
+  "favicon": "https://www.google.com/s2/favicons?domain=xhaccess.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "xhaccess-com-4c5982e49829.json",
+  "source": "crawler",
+  "keywords": [
+    "short",
+    "videos",
+    "xhaccess",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T13:31:20.510Z",
+  "host": "xhaccess.com"
+}
