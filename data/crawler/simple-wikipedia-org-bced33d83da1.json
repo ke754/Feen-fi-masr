@@ -1,0 +1,38 @@
+{
+  "id": "bing_88539db84dcb9ea0",
+  "title": "Artificial - Simple English Wikipedia, the free encyclopedia",
+  "url": "https://simple.wikipedia.org/wiki/Artificial",
+  "description": "When something is artificial, or man-made, it has been made by humans, not nature. For example, an artificial satellite is one made by humans, while a natural satellite is a satellite that was not made by humans. Many artificial things imitate or copy things found in nature.",
+  "snippet": "When something is artificial, or man-made, it has been made by humans, not nature. For example, an artificial satellite is one made by humans, while a natural satellite is a satellite that was not made by humans. Many artificial things imitate or copy things f",
+  "image": "https://www.google.com/s2/favicons?domain=simple.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=simple.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "simple-wikipedia-org-bced33d83da1.json",
+  "source": "bing",
+  "keywords": [
+    "artificial",
+    "simple",
+    "english",
+    "wikipedia",
+    "the",
+    "free",
+    "encyclopedia",
+    "when",
+    "something",
+    "is",
+    "or",
+    "man",
+    "made",
+    "it",
+    "has"
+  ],
+  "crawledAt": "2027-01-01T12:51:05.587Z",
+  "host": "simple.wikipedia.org"
+}

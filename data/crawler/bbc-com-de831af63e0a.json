@@ -1,0 +1,37 @@
+{
+  "id": "bing_de831af63e0a4ed8",
+  "title": "Egypt - BBC",
+  "url": "https://www.bbc.com/travel/destinations/egypt",
+  "description": "From Devon and London to the Nile and Petra, Agatha Christie's travels shaped some of the world's most famous mysteries – and travellers can still follow her trail today. As global travel rebounds,...",
+  "snippet": "From Devon and London to the Nile and Petra, Agatha Christie's travels shaped some of the world's most famous mysteries – and travellers can still follow her trail today. As global travel rebounds,...",
+  "image": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "bbc-com-de831af63e0a.json",
+  "source": "bing",
+  "keywords": [
+    "egypt",
+    "bbc",
+    "from",
+    "devon",
+    "and",
+    "london",
+    "to",
+    "the",
+    "nile",
+    "petra",
+    "agatha",
+    "christie",
+    "travels",
+    "shaped",
+    "some"
+  ],
+  "crawledAt": "2027-01-01T12:51:05.562Z",
+  "host": "www.bbc.com"
+}
