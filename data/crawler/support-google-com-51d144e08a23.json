@@ -1,9 +1,9 @@
 {
   "id": "bing_51d144e08a23a6f3",
-  "title": "مساعدة YouTube - Google Help",
+  "title": "مساعدة YouTube",
   "url": "https://support.google.com/youtube/?hl=ar",
   "description": "مركز مساعدة YouTube الرسمي حيث يمكنك العثور على نصائح وبرامج تعليمية حول استخدام المنتج وأجوبة أخرى للأسئلة الشائعة.",
-  "snippet": "مركز مساعدة YouTube الرسمي حيث يمكنك العثور على نصائح وبرامج تعليمية حول استخدام المنتج وأجوبة أخرى للأسئلة الشائعة.",
+  "snippet": "مزيد من المعلومات عن YouTube مقاطع فيديو للمساعدة من YouTube تصفح مكتبة الفيديو للحصول على نصائح مفيدة، ولمحات عامة مميزة، وبرامج تعليمية خطوة بخطوة.",
   "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "isSafe": true,
@@ -33,6 +33,6 @@
     "على",
     "نصائح"
   ],
-  "crawledAt": "2027-01-01T11:30:43.342Z",
+  "crawledAt": "2027-01-01T12:11:05.643Z",
   "host": "support.google.com"
 }
