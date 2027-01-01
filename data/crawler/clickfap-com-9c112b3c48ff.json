@@ -1,0 +1,27 @@
+{
+  "id": "crawl_9c112b3c48ffddf1",
+  "title": "الأكثر شعبية",
+  "url": "https://www.clickfap.com/videos?hl=ar",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.clickfap.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.clickfap.com\".",
+  "image": "https://www.clickfap.com/static/img/clickfap-poster.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.clickfap.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "clickfap-com-9c112b3c48ff.json",
+  "source": "crawler",
+  "keywords": [
+    "الأكثر",
+    "شعبية",
+    "www",
+    "clickfap",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:16:09.553Z",
+  "host": "www.clickfap.com"
+}
