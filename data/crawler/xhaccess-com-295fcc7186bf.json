@@ -1,0 +1,26 @@
+{
+  "id": "crawl_295fcc7186bf6a63",
+  "title": "Best Videos",
+  "url": "https://xhaccess.com/best/weekly",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhaccess.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"xhaccess.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=xhaccess.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=xhaccess.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "xhaccess-com-295fcc7186bf.json",
+  "source": "crawler",
+  "keywords": [
+    "best",
+    "videos",
+    "xhaccess",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T13:26:20.873Z",
+  "host": "xhaccess.com"
+}
