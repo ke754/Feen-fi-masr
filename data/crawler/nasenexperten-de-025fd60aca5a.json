@@ -1,0 +1,28 @@
+{
+  "id": "bing_add979c4e662de53",
+  "title": "Dr. Sebastian Haack",
+  "url": "https://nasenexperten.de/dr-sebastian-haack/",
+  "description": "Dr. Sebastian Haack ImpressumDatenschutz",
+  "snippet": "Dr. Sebastian Haack ImpressumDatenschutz",
+  "image": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "nasenexperten-de-025fd60aca5a.json",
+  "source": "bing",
+  "keywords": [
+    "dr",
+    "sebastian",
+    "haack",
+    "impressumdatenschutz",
+    "nasenexperten",
+    "de"
+  ],
+  "crawledAt": "2027-01-01T11:10:45.945Z",
+  "host": "nasenexperten.de"
+}
