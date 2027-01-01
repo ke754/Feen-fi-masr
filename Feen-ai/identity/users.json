@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "domain": "ffm.feen",
-  "updated_at": "2027-01-01T11:34:33.095Z",
+  "updated_at": "2027-01-01T11:34:34.639Z",
   "accounts": [
     {
       "id": "3d4575fc-a86e-4a3d-bb52-6892eb93c981",
@@ -12,12 +12,13 @@
       "recovery_contact_enc": "v1:52adede20ae6cfec9747e3ce:3a0bcac821b5a372ec2f6bf3fddb7031:72a4f5a8a922b3b0a47db5",
       "trust_badge": false,
       "connected_services": [
-        "feen-directory"
+        "feen-directory",
+        "feen-chat"
       ],
       "status": "active",
       "token_version": 1,
       "created_at": "2027-01-01T11:34:32.822Z",
-      "updated_at": "2027-01-01T11:34:32.822Z"
+      "updated_at": "2027-01-01T11:34:34.441Z"
     }
   ]
 }
