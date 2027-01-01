@@ -1,0 +1,37 @@
+{
+  "id": "bing_82cbed81cbb179cd",
+  "title": "Chess.com - Play Chess Online - Free Games",
+  "url": "https://www.chess.com/",
+  "description": "منذ 2 من الأيام · Play chess online for free on Chess.com with over 300 million members from around the world. Have fun playing with …",
+  "snippet": "منذ 2 من الأيام · Play chess online for free on Chess.com with over 300 million members from around the world. Have fun playing with …",
+  "image": "https://www.google.com/s2/favicons?domain=www.chess.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.chess.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "chess-com-1e76d9acdaa1.json",
+  "source": "bing",
+  "keywords": [
+    "chess",
+    "com",
+    "play",
+    "online",
+    "free",
+    "games",
+    "منذ",
+    "من",
+    "الأيام",
+    "for",
+    "on",
+    "with",
+    "over",
+    "300",
+    "million"
+  ],
+  "crawledAt": "2027-01-01T13:21:05.655Z",
+  "host": "www.chess.com"
+}
