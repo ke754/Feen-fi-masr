@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a422837207cb653f",
+  "title": "Azərbaycanca",
+  "url": "https://az.wikipedia.org/wiki/Qara%C5%9F%C9%99ngikimil%C9%99r",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=az.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=az.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "az-wikipedia-org-5ad498ca6b2f.json",
+  "source": "crawler",
+  "keywords": [
+    "azərbaycanca",
+    "az",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.709Z",
+  "host": "az.wikipedia.org"
+}

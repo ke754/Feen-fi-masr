@@ -4,7 +4,7 @@
   "url": "https://fr.wikipedia.org/wiki/Portail:Accueil",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "image": "https://fr.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -26,6 +26,6 @@
     "tech",
     "startups"
   ],
-  "crawledAt": "2027-01-01T12:56:29.762Z",
+  "crawledAt": "2027-01-01T13:01:20.708Z",
   "host": "fr.wikipedia.org"
 }

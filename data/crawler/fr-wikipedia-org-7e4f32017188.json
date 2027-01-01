@@ -2,9 +2,9 @@
   "id": "crawl_32e33fa2dfd68207",
   "title": "Article au hasard",
   "url": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Page_au_hasard",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
-  "image": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%28MHNT%29_Scrophularia_peregrina_-_Inflorescence.jpg/1280px-%28MHNT%29_Scrophularia_peregrina_-_Inflorescence.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -27,6 +27,6 @@
     "tech",
     "startups"
   ],
-  "crawledAt": "2026-12-21T01:23:52.409Z",
+  "crawledAt": "2027-01-01T13:01:20.181Z",
   "host": "fr.wikipedia.org"
 }

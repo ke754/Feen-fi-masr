@@ -1,0 +1,27 @@
+{
+  "id": "crawl_03cbac227db44b39",
+  "title": "Беларуская",
+  "url": "https://be.wikipedia.org/wiki/%D0%97%D0%B0%D0%BB%D0%BE%D0%B7%D0%BD%D1%96%D0%BA%D0%B0%D0%B2%D1%8B%D1%8F",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=be.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=be.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "be-wikipedia-org-b7dcdbd4d9e5.json",
+  "source": "crawler",
+  "keywords": [
+    "беларуская",
+    "be",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.709Z",
+  "host": "be.wikipedia.org"
+}

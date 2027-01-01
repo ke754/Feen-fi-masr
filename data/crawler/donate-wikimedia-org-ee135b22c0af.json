@@ -2,9 +2,9 @@
   "id": "crawl_ee135b22c0afd6d5",
   "title": "Faire un don",
   "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=fr.wikipedia.org&uselang=fr",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\" (egypt tech startups).",
-  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "image": "https://donate.wikimedia.org/static/favicon/wmf.ico",
   "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -26,6 +26,6 @@
     "tech",
     "startups"
   ],
-  "crawledAt": "2026-12-21T01:23:52.409Z",
+  "crawledAt": "2027-01-01T13:01:20.182Z",
   "host": "donate.wikimedia.org"
 }

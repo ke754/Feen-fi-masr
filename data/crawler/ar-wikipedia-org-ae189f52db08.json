@@ -2,8 +2,8 @@
   "id": "crawl_797bfc705c5204fe",
   "title": "العربية",
   "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A_(%D9%81%D9%8A%D9%84%D9%85)",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ru.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ru.wikipedia.org\".",
   "image": "https://ar.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2027-01-01T12:56:29.554Z",
+  "crawledAt": "2027-01-01T13:01:20.587Z",
   "host": "ar.wikipedia.org"
 }

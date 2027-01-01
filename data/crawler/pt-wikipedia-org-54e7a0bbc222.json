@@ -1,0 +1,28 @@
+{
+  "id": "crawl_64323dc70a0a7c71",
+  "title": "Conteúdo destacado",
+  "url": "https://pt.wikipedia.org/wiki/Portal:Conte%C3%BAdo_destacado",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=pt.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=pt.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "pt-wikipedia-org-54e7a0bbc222.json",
+  "source": "crawler",
+  "keywords": [
+    "conteúdo",
+    "destacado",
+    "pt",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.950Z",
+  "host": "pt.wikipedia.org"
+}

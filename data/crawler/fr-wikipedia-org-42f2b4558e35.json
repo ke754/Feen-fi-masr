@@ -1,0 +1,27 @@
+{
+  "id": "crawl_cd54084a2712e6ed",
+  "title": "Contact",
+  "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Contact",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "fr-wikipedia-org-42f2b4558e35.json",
+  "source": "crawler",
+  "keywords": [
+    "contact",
+    "fr",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.181Z",
+  "host": "fr.wikipedia.org"
+}

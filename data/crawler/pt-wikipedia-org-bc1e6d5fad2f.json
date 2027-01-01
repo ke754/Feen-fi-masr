@@ -1,0 +1,28 @@
+{
+  "id": "crawl_aa67bc57622b656a",
+  "title": "Eventos atuais",
+  "url": "https://pt.wikipedia.org/wiki/Portal:Eventos_atuais",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=pt.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=pt.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "pt-wikipedia-org-bc1e6d5fad2f.json",
+  "source": "crawler",
+  "keywords": [
+    "eventos",
+    "atuais",
+    "pt",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.950Z",
+  "host": "pt.wikipedia.org"
+}

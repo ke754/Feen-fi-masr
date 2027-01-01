@@ -1,0 +1,27 @@
+{
+  "id": "crawl_8c82ad9c54d976a1",
+  "title": "Nederlands",
+  "url": "https://nl.wikipedia.org/wiki/Artificial_(film)",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "image": "https://nl.wikipedia.org/static/apple-touch/wikipedia.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=nl.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "nl-wikipedia-org-80f45c5e9528.json",
+  "source": "crawler",
+  "keywords": [
+    "nederlands",
+    "nl",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.951Z",
+  "host": "nl.wikipedia.org"
+}

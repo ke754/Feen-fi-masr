@@ -1,0 +1,27 @@
+{
+  "id": "crawl_f9013bcea726a92b",
+  "title": "العربية",
+  "url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%AF%D8%A8%D9%8A%D8%A9",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"fr.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ar.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "ar-wikipedia-org-6d4af8feeeaf.json",
+  "source": "crawler",
+  "keywords": [
+    "العربية",
+    "ar",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.708Z",
+  "host": "ar.wikipedia.org"
+}

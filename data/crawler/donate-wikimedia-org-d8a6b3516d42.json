@@ -1,0 +1,26 @@
+{
+  "id": "crawl_0302db535b596304",
+  "title": "modifier",
+  "url": "https://donate.wikimedia.org/w/index.php?title=Template:Appeal/default/fr&action=edit&section=T-1",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-d8a6b3516d42.json",
+  "source": "crawler",
+  "keywords": [
+    "modifier",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.767Z",
+  "host": "donate.wikimedia.org"
+}

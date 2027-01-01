@@ -1,0 +1,28 @@
+{
+  "id": "crawl_2e668205101ee93d",
+  "title": "Página principal",
+  "url": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_principal",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"pt.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=pt.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=pt.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "pt-wikipedia-org-b20d61d03695.json",
+  "source": "crawler",
+  "keywords": [
+    "página",
+    "principal",
+    "pt",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.950Z",
+  "host": "pt.wikipedia.org"
+}

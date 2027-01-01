@@ -1,0 +1,27 @@
+{
+  "id": "crawl_03b129d74598a21e",
+  "title": "Se connecter",
+  "url": "https://donate.wikimedia.org/w/index.php?title=Special:UserLogin&returnto=Special%3ALandingPage&returntoquery=country%3DXX%26uselang%3Dfr%26wmf_campaign%3Dfr.wikipedia.org%26wmf_medium%3Dsidebar%26wmf_source%3Ddonate",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"donate.wikimedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=donate.wikimedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "donate-wikimedia-org-87e90d935c2e.json",
+  "source": "crawler",
+  "keywords": [
+    "se",
+    "connecter",
+    "donate",
+    "wikimedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T13:01:20.767Z",
+  "host": "donate.wikimedia.org"
+}
