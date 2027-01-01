@@ -1,0 +1,28 @@
+{
+  "id": "crawl_1147a728a46cf867",
+  "title": "EU Standard Contractual Clauses",
+  "url": "https://ec.europa.eu/info/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=ec.europa.eu&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=ec.europa.eu&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "ec-europa-eu-1147a728a46c.json",
+  "source": "crawler",
+  "keywords": [
+    "eu",
+    "standard",
+    "contractual",
+    "clauses",
+    "ec",
+    "europa"
+  ],
+  "crawledAt": "2027-01-01T12:31:08.369Z",
+  "host": "ec.europa.eu"
+}
