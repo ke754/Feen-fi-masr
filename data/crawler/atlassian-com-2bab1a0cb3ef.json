@@ -1,0 +1,26 @@
+{
+  "id": "crawl_2bab1a0cb3ef0489",
+  "title": "Atlassian Confluence",
+  "url": "https://www.atlassian.com/software/confluence",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"docs.homeseer.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"docs.homeseer.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.atlassian.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.atlassian.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "atlassian-com-2bab1a0cb3ef.json",
+  "source": "crawler",
+  "keywords": [
+    "atlassian",
+    "confluence",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:41:07.107Z",
+  "host": "www.atlassian.com"
+}

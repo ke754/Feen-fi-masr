@@ -1,0 +1,31 @@
+{
+  "id": "crawl_69a6bbf2c9a99f91",
+  "title": "Add as a preferred source on Google",
+  "url": "https://www.google.com/preferences/source?q=www.zdnet.com",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zdnet.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zdnet.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "google-com-69a6bbf2c9a9.json",
+  "source": "crawler",
+  "keywords": [
+    "add",
+    "as",
+    "preferred",
+    "source",
+    "on",
+    "google",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:41:06.956Z",
+  "host": "www.google.com"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "crawl_285fb79226595068",
+  "title": "Business",
+  "url": "https://www.zdnet.com/topic/business/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zdnet.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zdnet.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.zdnet.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.zdnet.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zdnet-com-084db0d18468.json",
+  "source": "crawler",
+  "keywords": [
+    "business",
+    "www",
+    "zdnet",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:41:06.957Z",
+  "host": "www.zdnet.com"
+}

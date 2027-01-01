@@ -1,0 +1,38 @@
+{
+  "id": "bing_32dc8130e097c16a",
+  "title": "Z-Net - التطبيقات على Google Play",
+  "url": "https://play.google.com/store/apps/details?id=nl.welder.zeelandia&hl=ar",
+  "description": "تطبيق زي نت؛ منصة على الإنترنت تتيح لك مشاركة المعرفة والأفكار والنجاحات الجديدة بسهولة وسرعة مع زملائك. بفضل الميزات المفيدة مثل الجدول الزمني وتقويم الأحداث والمجموعات والعروض الترويجية...",
+  "snippet": "تطبيق زي نت؛ منصة على الإنترنت تتيح لك مشاركة المعرفة والأفكار والنجاحات الجديدة بسهولة وسرعة مع زملائك. بفضل الميزات المفيدة مثل الجدول الزمني وتقويم الأحداث والمجموعات والعروض الترويجية...",
+  "image": "https://www.gstatic.com/android/market_images/web/favicon_v3.ico",
+  "favicon": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "play-google-com-32dc8130e097.json",
+  "source": "bing",
+  "keywords": [
+    "net",
+    "التطبيقات",
+    "على",
+    "google",
+    "play",
+    "تطبيق",
+    "زي",
+    "نت",
+    "منصة",
+    "الإنترنت",
+    "تتيح",
+    "لك",
+    "مشاركة",
+    "المعرفة",
+    "والأفكار"
+  ],
+  "crawledAt": "2027-01-01T12:41:05.523Z",
+  "host": "play.google.com"
+}

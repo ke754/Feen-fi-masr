@@ -1,0 +1,37 @@
+{
+  "id": "bing_1f6da38de54cc6a6",
+  "title": "shopping.zettnet.jp",
+  "url": "https://shopping.zettnet.jp/",
+  "description": "We would like to show you a description here but the site won’t allow us.",
+  "snippet": "We would like to show you a description here but the site won’t allow us.",
+  "image": "https://shopping.zettnet.jp/apple-touch-icon.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=shopping.zettnet.jp&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "shopping-zettnet-jp-9c87bf4231bb.json",
+  "source": "bing",
+  "keywords": [
+    "shopping",
+    "zettnet",
+    "jp",
+    "we",
+    "would",
+    "like",
+    "to",
+    "show",
+    "you",
+    "description",
+    "here",
+    "but",
+    "the",
+    "site",
+    "won"
+  ],
+  "crawledAt": "2027-01-01T12:41:05.523Z",
+  "host": "shopping.zettnet.jp"
+}

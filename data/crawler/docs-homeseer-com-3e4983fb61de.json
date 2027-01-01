@@ -1,0 +1,37 @@
+{
+  "id": "bing_3e4983fb61dee9c9",
+  "title": "Z-NET | Products | HomeSeer Docs",
+  "url": "https://docs.homeseer.com/products/z-net",
+  "description": "Documentation for the HomeSeer network connected Z-NET controller.",
+  "snippet": "Step by step guide for setting up Home Assistant to work with Z-NET. Use this guide to upgrade any Z-Wave 500 or 700 series Z-NET to 800 series. Documentation for the HomeSeer network connected Z-NET controller.",
+  "image": "https://docs.homeseer.com/__attachments/a_54a34b83d40adfc063b605243c5ddcdf5fec22263bc7ba5ffc83fed36b562b05/Z-NET-2023-Shadow-300.png?cb=edb44452dcd0d16a14f1b2437857cb9f",
+  "favicon": "https://www.google.com/s2/favicons?domain=docs.homeseer.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "docs-homeseer-com-3e4983fb61de.json",
+  "source": "bing",
+  "keywords": [
+    "net",
+    "products",
+    "homeseer",
+    "docs",
+    "step",
+    "by",
+    "guide",
+    "for",
+    "setting",
+    "up",
+    "home",
+    "assistant",
+    "to",
+    "work",
+    "with"
+  ],
+  "crawledAt": "2027-01-01T12:41:05.523Z",
+  "host": "docs.homeseer.com"
+}

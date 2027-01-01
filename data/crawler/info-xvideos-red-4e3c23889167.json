@@ -1,10 +1,10 @@
 {
   "id": "crawl_4e3c23889167e654",
-  "title": "سياسة الخصوصية",
+  "title": "https://info.xvideos.red/legal/privacy",
   "url": "https://info.xvideos.red/legal/privacy",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.xvideos.red\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.xvideos.red\".",
-  "image": "https://www.google.com/s2/favicons?domain=info.xvideos.red&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.red\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.red\".",
+  "image": "https://info.xvideos.red/apple-touch-icon.png",
   "favicon": "https://www.google.com/s2/favicons?domain=info.xvideos.red&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -20,8 +20,11 @@
     "الخصوصية",
     "info",
     "xvideos",
-    "red"
+    "red",
+    "https",
+    "legal",
+    "privacy"
   ],
-  "crawledAt": "2027-01-01T12:31:08.451Z",
+  "crawledAt": "2027-01-01T12:41:08.227Z",
   "host": "info.xvideos.red"
 }

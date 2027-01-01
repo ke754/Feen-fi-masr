@@ -1,0 +1,26 @@
+{
+  "id": "crawl_1f63ec26d530ea9a",
+  "title": "Svijet",
+  "url": "https://www.znet.hr/category/svijet/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.znet.hr\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.znet.hr\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.znet.hr&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.znet.hr&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "znet-hr-d625498ca85f.json",
+  "source": "crawler",
+  "keywords": [
+    "svijet",
+    "www",
+    "znet",
+    "hr"
+  ],
+  "crawledAt": "2027-01-01T12:41:07.082Z",
+  "host": "www.znet.hr"
+}

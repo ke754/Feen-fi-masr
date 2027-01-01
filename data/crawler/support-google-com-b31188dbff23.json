@@ -1,0 +1,32 @@
+{
+  "id": "crawl_b31188dbff23f069",
+  "title": "https://support.google.com/chrome/answer/95647?hl=en",
+  "url": "https://support.google.com/chrome/answer/95647?hl=en",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.red\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.red\".",
+  "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "support-google-com-b31188dbff23.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "support",
+    "google",
+    "com",
+    "chrome",
+    "answer",
+    "95647",
+    "hl",
+    "en"
+  ],
+  "crawledAt": "2027-01-01T12:41:08.227Z",
+  "host": "support.google.com"
+}

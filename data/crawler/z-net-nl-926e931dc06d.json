@@ -1,0 +1,28 @@
+{
+  "id": "crawl_0d3fa57f4a61efd3",
+  "title": "Wachtwoord (opnieuw) instellen",
+  "url": "https://www.z-net.nl/login/login.do;jsessionid=DB6F6F9DAB5CF0EC3B5340F258C75901?changeLocale=nl&requestPassword=Y",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.z-net.nl\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.z-net.nl\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.z-net.nl&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.z-net.nl&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "z-net-nl-926e931dc06d.json",
+  "source": "crawler",
+  "keywords": [
+    "wachtwoord",
+    "opnieuw",
+    "instellen",
+    "www",
+    "net",
+    "nl"
+  ],
+  "crawledAt": "2027-01-01T12:41:07.004Z",
+  "host": "www.z-net.nl"
+}

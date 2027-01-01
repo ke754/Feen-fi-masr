@@ -1,0 +1,37 @@
+{
+  "id": "bing_aba62af2e7485911",
+  "title": "ZDNET: Tech news and advice for power users and business - ZDNET",
+  "url": "https://www.zdnet.com/",
+  "description": "see all latest",
+  "snippet": "By tracking down the source of the drain and tweaking certain power settings, you can wring more life out of your battery. © 2027 ZDNET, a Ziff Davis company. All rights reserved.",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/cropped-ZDNET-512Yellow.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.zdnet.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zdnet-com-f2bc502ffa22.json",
+  "source": "bing",
+  "keywords": [
+    "zdnet",
+    "tech",
+    "news",
+    "and",
+    "advice",
+    "for",
+    "power",
+    "users",
+    "business",
+    "by",
+    "tracking",
+    "down",
+    "the",
+    "source",
+    "of"
+  ],
+  "crawledAt": "2027-01-01T12:41:05.523Z",
+  "host": "www.zdnet.com"
+}

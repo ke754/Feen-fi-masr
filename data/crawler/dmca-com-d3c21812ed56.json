@@ -1,0 +1,26 @@
+{
+  "id": "crawl_480f5cac641979d0",
+  "title": "Logout",
+  "url": "https://www.dmca.com/Users/Logout.aspx",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.dmca.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.dmca.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.dmca.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.dmca.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dmca-com-d3c21812ed56.json",
+  "source": "crawler",
+  "keywords": [
+    "logout",
+    "www",
+    "dmca",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:41:09.519Z",
+  "host": "www.dmca.com"
+}

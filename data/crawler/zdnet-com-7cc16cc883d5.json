@@ -1,0 +1,26 @@
+{
+  "id": "crawl_951019064b5d9794",
+  "title": "Phones",
+  "url": "https://www.zdnet.com/topic/smartphones/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zdnet.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.zdnet.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.zdnet.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.zdnet.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "zdnet-com-7cc16cc883d5.json",
+  "source": "crawler",
+  "keywords": [
+    "phones",
+    "www",
+    "zdnet",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:41:06.957Z",
+  "host": "www.zdnet.com"
+}

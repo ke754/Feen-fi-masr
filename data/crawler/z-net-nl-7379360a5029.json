@@ -1,0 +1,32 @@
+{
+  "id": "bing_7379360a50297e43",
+  "title": "Z-net Bedrijven Informatie Systeem",
+  "url": "https://www.z-net.nl/login/asklogin.do",
+  "description": "Inloggegevens bewaren Info / Help",
+  "snippet": "Inloggegevens bewaren Info / Help",
+  "image": "https://www.google.com/s2/favicons?domain=www.z-net.nl&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.z-net.nl&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "z-net-nl-7379360a5029.json",
+  "source": "bing",
+  "keywords": [
+    "net",
+    "bedrijven",
+    "informatie",
+    "systeem",
+    "inloggegevens",
+    "bewaren",
+    "info",
+    "help",
+    "www",
+    "nl"
+  ],
+  "crawledAt": "2027-01-01T12:41:05.523Z",
+  "host": "www.z-net.nl"
+}

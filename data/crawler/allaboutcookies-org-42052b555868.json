@@ -1,0 +1,25 @@
+{
+  "id": "crawl_d355b87b207c5ef2",
+  "title": "www.allaboutcookies.org",
+  "url": "https://www.allaboutcookies.org/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.red\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"info.xvideos.red\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.allaboutcookies.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.allaboutcookies.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "allaboutcookies-org-42052b555868.json",
+  "source": "crawler",
+  "keywords": [
+    "www",
+    "allaboutcookies",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T12:41:08.227Z",
+  "host": "www.allaboutcookies.org"
+}

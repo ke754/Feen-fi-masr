@@ -1,0 +1,26 @@
+{
+  "id": "crawl_a6f3b2ac218a9a96",
+  "title": "サインイン",
+  "url": "https://shopping.zettnet.jp/MicrosoftIdentity/Account/SignIn",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"shopping.zettnet.jp\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"shopping.zettnet.jp\".",
+  "image": "https://www.google.com/s2/favicons?domain=shopping.zettnet.jp&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=shopping.zettnet.jp&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "shopping-zettnet-jp-3d3c0d85fdb7.json",
+  "source": "crawler",
+  "keywords": [
+    "サインイン",
+    "shopping",
+    "zettnet",
+    "jp"
+  ],
+  "crawledAt": "2027-01-01T12:41:07.791Z",
+  "host": "shopping.zettnet.jp"
+}
