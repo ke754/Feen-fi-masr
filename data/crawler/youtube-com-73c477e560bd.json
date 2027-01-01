@@ -1,0 +1,30 @@
+{
+  "id": "crawl_84f3544ce1bcd71f",
+  "title": "بطولة تكن العالمية 2019",
+  "url": "https://www.youtube.com/watch?v=1d4hZErRtuE",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"true-gaming.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"true-gaming.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "youtube-com-73c477e560bd.json",
+  "source": "crawler",
+  "keywords": [
+    "بطولة",
+    "تكن",
+    "العالمية",
+    "2019",
+    "www",
+    "youtube",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T11:46:20.036Z",
+  "host": "www.youtube.com"
+}

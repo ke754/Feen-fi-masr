@@ -4,7 +4,7 @@
   "url": "https://www.true-gaming.net/home/category/esports/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.true-gaming.net\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.true-gaming.net\".",
-  "image": "https://www.google.com/s2/favicons?domain=www.true-gaming.net&sz=128",
+  "image": "https://www.true-gaming.net/home/wp-content/themes/TrueGaming25/style/img/truegaming-newv2.png",
   "favicon": "https://www.google.com/s2/favicons?domain=www.true-gaming.net&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -23,6 +23,6 @@
     "gaming",
     "net"
   ],
-  "crawledAt": "2027-01-01T11:30:45.208Z",
+  "crawledAt": "2027-01-01T11:46:19.979Z",
   "host": "www.true-gaming.net"
 }

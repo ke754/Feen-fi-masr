@@ -1,0 +1,27 @@
+{
+  "id": "crawl_cb3c24d807ba01ac",
+  "title": "[email protected]",
+  "url": "https://true-gaming.net/cdn-cgi/l/email-protection",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"true-gaming.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"true-gaming.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=true-gaming.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=true-gaming.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "true-gaming-net-cb3c24d807ba.json",
+  "source": "crawler",
+  "keywords": [
+    "email",
+    "protected",
+    "true",
+    "gaming",
+    "net"
+  ],
+  "crawledAt": "2027-01-01T11:46:20.065Z",
+  "host": "true-gaming.net"
+}

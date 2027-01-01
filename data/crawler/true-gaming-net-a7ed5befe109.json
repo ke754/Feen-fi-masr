@@ -4,7 +4,7 @@
   "url": "https://true-gaming.net/corporate/",
   "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.true-gaming.net\".",
   "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.true-gaming.net\".",
-  "image": "https://www.google.com/s2/favicons?domain=true-gaming.net&sz=128",
+  "image": "https://true-gaming.net/corporate/wp-content/themes/corporate_theme/style/img/truegaming-newv2.png",
   "favicon": "https://www.google.com/s2/favicons?domain=true-gaming.net&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "gaming",
     "net"
   ],
-  "crawledAt": "2027-01-01T11:30:45.208Z",
+  "crawledAt": "2027-01-01T11:46:19.979Z",
   "host": "true-gaming.net"
 }

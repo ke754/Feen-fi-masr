@@ -1,0 +1,27 @@
+{
+  "id": "crawl_5238e2d3a700993c",
+  "title": "الصفحة الرئيسية",
+  "url": "https://true-gaming.net/corporate/corporate/ar/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"true-gaming.net\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"true-gaming.net\".",
+  "image": "https://www.google.com/s2/favicons?domain=true-gaming.net&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=true-gaming.net&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "true-gaming-net-03753b82754c.json",
+  "source": "crawler",
+  "keywords": [
+    "الصفحة",
+    "الرئيسية",
+    "true",
+    "gaming",
+    "net"
+  ],
+  "crawledAt": "2027-01-01T11:46:20.036Z",
+  "host": "true-gaming.net"
+}
