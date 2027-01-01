@@ -1,0 +1,38 @@
+{
+  "id": "bing_da81041057d91209",
+  "title": "Hi (Greeting) - Simple English Wikipedia, the free encyclopedia",
+  "url": "https://simple.wikipedia.org/wiki/Hi_%28Greeting%29",
+  "description": "There are also many other ways of saying \"hi\", for example, a wave of the hand, a salute or a bow (both very formal), a handshake (a …",
+  "snippet": "There are also many other ways of saying \"hi\", for example, a wave of the hand, a salute or a bow (both very formal), a handshake (a …",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Say-Hello-world-using-scratch.png?utm_source=simple.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+  "favicon": "https://www.google.com/s2/favicons?domain=simple.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "simple-wikipedia-org-4965c4bd9f1f.json",
+  "source": "bing",
+  "keywords": [
+    "hi",
+    "greeting",
+    "simple",
+    "english",
+    "wikipedia",
+    "the",
+    "free",
+    "encyclopedia",
+    "there",
+    "are",
+    "also",
+    "many",
+    "other",
+    "ways",
+    "of"
+  ],
+  "crawledAt": "2027-01-01T12:21:05.590Z",
+  "host": "simple.wikipedia.org"
+}

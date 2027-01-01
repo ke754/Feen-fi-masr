@@ -1,0 +1,34 @@
+{
+  "id": "bing_a106aa66c9de361c",
+  "title": "HI | meaning - Cambridge Learner's Dictionary",
+  "url": "https://dictionary.cambridge.org/dictionary/learner-english/hi",
+  "description": "HI definition: hello: . Learn more.",
+  "snippet": "(Definition of hi from the Cambridge Learner's Dictionary © Cambridge University Press)",
+  "image": "https://dictionary.cambridge.org/external/images/og-image.png",
+  "favicon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "dictionary-cambridge-org-a106aa66c9de.json",
+  "source": "bing",
+  "keywords": [
+    "hi",
+    "meaning",
+    "cambridge",
+    "learner",
+    "dictionary",
+    "definition",
+    "of",
+    "from",
+    "the",
+    "university",
+    "press",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T12:21:05.590Z",
+  "host": "dictionary.cambridge.org"
+}
