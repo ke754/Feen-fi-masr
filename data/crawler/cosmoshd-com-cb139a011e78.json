@@ -1,0 +1,26 @@
+{
+  "id": "crawl_cff911536b4e2fa6",
+  "title": "Cosmos HD",
+  "url": "https://cosmoshd.com/fa/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cosmoshd.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cosmoshd.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=cosmoshd.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=cosmoshd.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "cosmoshd-com-cb139a011e78.json",
+  "source": "crawler",
+  "keywords": [
+    "cosmos",
+    "hd",
+    "cosmoshd",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:23.809Z",
+  "host": "cosmoshd.com"
+}

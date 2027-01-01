@@ -1,0 +1,26 @@
+{
+  "id": "crawl_8e416d6d88d63c43",
+  "title": "Wearable",
+  "url": "https://consumer.huawei.com/en/wearables/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "consumer-huawei-com-8c12d0fbfb69.json",
+  "source": "crawler",
+  "keywords": [
+    "wearable",
+    "consumer",
+    "huawei",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:19.798Z",
+  "host": "consumer.huawei.com"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "crawl_5c210262ef520e17",
+  "title": "Find out more",
+  "url": "https://consumer.huawei.com/en/legal/cookie-policy/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "consumer-huawei-com-41ab0e29d429.json",
+  "source": "crawler",
+  "keywords": [
+    "find",
+    "out",
+    "more",
+    "consumer",
+    "huawei",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:19.798Z",
+  "host": "consumer.huawei.com"
+}

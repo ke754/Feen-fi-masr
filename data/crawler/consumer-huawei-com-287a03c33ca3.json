@@ -2,9 +2,9 @@
   "id": "bing_fab3ac12db19d3f4",
   "title": "AppGallery | HUAWEI Support Global",
   "url": "https://consumer.huawei.com/en/support/mobile-services/appgallery/",
-  "description": "Obtain the detailed procedures for logging in/logging out/switching the HUAWEI AppGallery account. Learn about the scenarios and setting methods of HUAWEI AppGallery icon badges. Discover the distinctions between HUAWEI AppGallery's offerings in different service areas.",
-  "snippet": "Obtain the detailed procedures for logging in/logging out/switching the HUAWEI AppGallery account. Learn about the scenarios and setting methods of HUAWEI AppGallery icon badges. Discover the distinctions between HUAWEI AppGallery's offerings in different serv",
-  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "description": "Learn how to install AppGallery, how to resolve AppGallery login/app download/installation issues. Get more support about HUAWEI AppGallery here. <br/>",
+  "snippet": "Obtain the detailed procedures for logging in/logging out/switching the HUAWEI AppGallery account. Learn about the scenarios and …",
+  "image": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/huawei-logo.png",
   "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "account",
     "learn"
   ],
-  "crawledAt": "2027-01-01T11:51:18.039Z",
+  "crawledAt": "2027-01-01T12:46:05.595Z",
   "host": "consumer.huawei.com"
 }

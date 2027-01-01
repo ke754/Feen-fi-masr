@@ -1,0 +1,27 @@
+{
+  "id": "crawl_7862264f090920cf",
+  "title": "{{cartList.itemName}}",
+  "url": "https://consumer.huawei.com/uk/support/mobile-services/appgallery/%7B%7BcartList.sbom.pdpLink%7D%7D",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "consumer-huawei-com-f9ccdd4eb163.json",
+  "source": "crawler",
+  "keywords": [
+    "cartlist",
+    "itemname",
+    "consumer",
+    "huawei",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:23.365Z",
+  "host": "consumer.huawei.com"
+}

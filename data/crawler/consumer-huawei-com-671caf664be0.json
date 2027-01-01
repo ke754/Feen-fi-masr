@@ -1,0 +1,30 @@
+{
+  "id": "crawl_c8ee6f49c1105c76",
+  "title": "\" role=\"button\" title=\"{{navItem.text}}\">{{navItem.text}}",
+  "url": "https://consumer.huawei.com/uk/support/mobile-services/appgallery/%7B%7BnavItem.url%7D%7D",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "consumer-huawei-com-671caf664be0.json",
+  "source": "crawler",
+  "keywords": [
+    "role",
+    "button",
+    "title",
+    "navitem",
+    "text",
+    "consumer",
+    "huawei",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:23.365Z",
+  "host": "consumer.huawei.com"
+}

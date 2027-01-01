@@ -1,0 +1,31 @@
+{
+  "id": "crawl_02bf9cebacddcde2",
+  "title": "Corporate About Huawei, Press&Event, and More",
+  "url": "https://www.huawei.com/en/?ic_medium=hwdc&ic_source=cbg_header_corp",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "huawei-com-02bf9cebacdd.json",
+  "source": "crawler",
+  "keywords": [
+    "corporate",
+    "about",
+    "huawei",
+    "press",
+    "event",
+    "and",
+    "more",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:19.798Z",
+  "host": "www.huawei.com"
+}

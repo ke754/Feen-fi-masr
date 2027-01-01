@@ -1,0 +1,28 @@
+{
+  "id": "crawl_ec167c0509b155f9",
+  "title": "read this page",
+  "url": "http://www.rtalabel.org/index.php?content=parents",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cosmoshd.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"cosmoshd.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.rtalabel.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.rtalabel.org&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "rtalabel-org-ec167c0509b1.json",
+  "source": "crawler",
+  "keywords": [
+    "read",
+    "this",
+    "page",
+    "www",
+    "rtalabel",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T12:46:23.811Z",
+  "host": "www.rtalabel.org"
+}

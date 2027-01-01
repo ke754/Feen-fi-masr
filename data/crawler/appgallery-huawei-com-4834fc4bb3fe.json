@@ -4,7 +4,7 @@
   "url": "https://appgallery.huawei.com/",
   "description": "AppGallery adalah platform resmi untuk mencari, mengunduh, dan berbagi aplikasi untuk perangkat Huawei.",
   "snippet": "AppGallery adalah platform resmi untuk mencari, mengunduh, dan berbagi aplikasi untuk perangkat Huawei.",
-  "image": "https://www.google.com/s2/favicons?domain=appgallery.huawei.com&sz=128",
+  "image": "https://appgallery.huawei.com/static/agweb/img/ic_navigation_appmarket.png",
   "favicon": "https://www.google.com/s2/favicons?domain=appgallery.huawei.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -30,6 +30,6 @@
     "huawei",
     "com"
   ],
-  "crawledAt": "2027-01-01T11:51:18.039Z",
+  "crawledAt": "2027-01-01T12:46:05.594Z",
   "host": "appgallery.huawei.com"
 }

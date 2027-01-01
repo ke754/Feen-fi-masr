@@ -1,0 +1,27 @@
+{
+  "id": "crawl_0da74eb3ba0de93f",
+  "title": "Join Us",
+  "url": "https://career.huawei.com/recruitment/?language=en",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=career.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=career.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "career-huawei-com-0da74eb3ba0d.json",
+  "source": "crawler",
+  "keywords": [
+    "join",
+    "us",
+    "career",
+    "huawei",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:23.366Z",
+  "host": "career.huawei.com"
+}

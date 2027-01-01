@@ -2,9 +2,9 @@
   "id": "bing_6b5980f8c6919df1",
   "title": "HUAWEI AppGallery - HUAWEI Global",
   "url": "https://consumer.huawei.com/en/mobileservices/appgallery/",
-  "description": "HUAWEI AppGallery is the official app distribution platform for HUAWEI devices, boasting a collection of 18 app categories featuring premium content curated globally.",
-  "snippet": "HUAWEI AppGallery is the official app distribution platform for HUAWEI devices, boasting a collection of 18 app categories featuring premium content curated globally.",
-  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "description": "HUAWEI AppGallery is HUAWEI official Android Application store. Quadruple detection to ensure applications’ security; assemble professional editors around the world, and expose your application with a variety of ways.",
+  "snippet": "HUAWEI AppGallery is the official app distribution platform for HUAWEI devices, boasting a collection of 18 app categories featuring …",
+  "image": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/huawei-logo.png",
   "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "of",
     "18"
   ],
-  "crawledAt": "2027-01-01T11:51:18.039Z",
+  "crawledAt": "2027-01-01T12:46:05.594Z",
   "host": "consumer.huawei.com"
 }

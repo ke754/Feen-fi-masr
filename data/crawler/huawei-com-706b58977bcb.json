@@ -1,0 +1,26 @@
+{
+  "id": "crawl_e37fbf1d7b3ee524",
+  "title": "Huawei Group",
+  "url": "https://www.huawei.com/uk/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "huawei-com-706b58977bcb.json",
+  "source": "crawler",
+  "keywords": [
+    "huawei",
+    "group",
+    "www",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:23.366Z",
+  "host": "www.huawei.com"
+}

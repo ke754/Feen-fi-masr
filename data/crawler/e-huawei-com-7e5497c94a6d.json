@@ -1,0 +1,30 @@
+{
+  "id": "crawl_7e5497c94a6dd405",
+  "title": "Enterprise Products, Solutions and Services for Enterprise",
+  "url": "https://e.huawei.com/en/?ic_medium=hwdc&ic_source=cbg_header_ent",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"consumer.huawei.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=e.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=e.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "e-huawei-com-7e5497c94a6d.json",
+  "source": "crawler",
+  "keywords": [
+    "enterprise",
+    "products",
+    "solutions",
+    "and",
+    "services",
+    "for",
+    "huawei",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:46:19.798Z",
+  "host": "e.huawei.com"
+}

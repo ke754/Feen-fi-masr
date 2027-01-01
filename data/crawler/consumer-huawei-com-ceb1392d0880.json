@@ -2,9 +2,9 @@
   "id": "bing_18ca75467bb6808d",
   "title": "Download HUAWEI AppGallery | HUAWEI Support UK",
   "url": "https://consumer.huawei.com/uk/support/mobile-services/appgallery/",
-  "description": "Learn how to install AppGallery if it is not pre-installed on your device. Learn what to do if the network is unstable or your device is unable to connect to the server during AppGallery login. Learn what to do if an app can't be downloaded or installed from AppGallery, or the installation progress is stuck at 0%.",
-  "snippet": "Learn how to install AppGallery if it is not pre-installed on your device. Learn what to do if the network is unstable or your device is unable to connect to the server during AppGallery login. Learn what to do if an app can't be downloaded or installed from A",
-  "image": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
+  "description": "HUAWEI AppGallery is an official app distribution platform for HUAWEI devices. It allows users to search for, download, manage, and share apps. <br/>",
+  "snippet": "Learn how to install AppGallery if it is not pre-installed on your device. Learn what to do if the network is unstable or your device is …",
+  "image": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/huawei-logo.png",
   "favicon": "https://www.google.com/s2/favicons?domain=consumer.huawei.com&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "pre",
     "installed"
   ],
-  "crawledAt": "2027-01-01T11:51:18.040Z",
+  "crawledAt": "2027-01-01T12:46:05.595Z",
   "host": "consumer.huawei.com"
 }
