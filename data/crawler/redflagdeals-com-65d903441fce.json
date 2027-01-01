@@ -1,0 +1,27 @@
+{
+  "id": "crawl_d63e7e71cc4bdcd6",
+  "title": "Log Out",
+  "url": "https://www.redflagdeals.com/user/logout/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "redflagdeals-com-65d903441fce.json",
+  "source": "crawler",
+  "keywords": [
+    "log",
+    "out",
+    "www",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.435Z",
+  "host": "www.redflagdeals.com"
+}

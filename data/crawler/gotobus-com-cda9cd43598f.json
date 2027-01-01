@@ -1,0 +1,31 @@
+{
+  "id": "crawl_cda9cd43598f8a7a",
+  "title": "http://www.gotobus.com/cgi-bin/tour.cgi ... rds=canyon",
+  "url": "http://www.gotobus.com/cgi-bin/tour.cgi?depart=los+angeles&days=3-3&keywords=canyon",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.gotobus.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.gotobus.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "gotobus-com-cda9cd43598f.json",
+  "source": "crawler",
+  "keywords": [
+    "http",
+    "www",
+    "gotobus",
+    "com",
+    "cgi",
+    "bin",
+    "tour",
+    "rds",
+    "canyon"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.462Z",
+  "host": "www.gotobus.com"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_031cb66d6af4ee2a",
+  "title": "Contact us",
+  "url": "https://www.redflagdeals.com/info/contact/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "redflagdeals-com-6d85ec4b9e67.json",
+  "source": "crawler",
+  "keywords": [
+    "contact",
+    "us",
+    "www",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.462Z",
+  "host": "www.redflagdeals.com"
+}

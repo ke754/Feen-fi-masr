@@ -1,0 +1,27 @@
+{
+  "id": "crawl_22503746932b0cd2",
+  "title": "Mortgage Calculator",
+  "url": "https://www.redflagdeals.com/financial/mortgage-calculator/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "redflagdeals-com-4bba51f187a4.json",
+  "source": "crawler",
+  "keywords": [
+    "mortgage",
+    "calculator",
+    "www",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.461Z",
+  "host": "www.redflagdeals.com"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "crawl_167acbc8069aed2c",
+  "title": "Play Guess the Price",
+  "url": "https://guesstheprice.redflagdeals.com/?utm_source=navbar&utm_medium=wesite&utm_campaign=brandhunter",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=guesstheprice.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=guesstheprice.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "guesstheprice-redflagdeals-com-167acbc8069a.json",
+  "source": "crawler",
+  "keywords": [
+    "play",
+    "guess",
+    "the",
+    "price",
+    "guesstheprice",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.461Z",
+  "host": "guesstheprice.redflagdeals.com"
+}

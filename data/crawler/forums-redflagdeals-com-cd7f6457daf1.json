@@ -1,0 +1,27 @@
+{
+  "id": "crawl_cd7f6457daf19ed6",
+  "title": "Post Deal",
+  "url": "https://forums.redflagdeals.com/posting.php?f=9&mode=post",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=forums.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=forums.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "forums-redflagdeals-com-cd7f6457daf1.json",
+  "source": "crawler",
+  "keywords": [
+    "post",
+    "deal",
+    "forums",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.434Z",
+  "host": "forums.redflagdeals.com"
+}

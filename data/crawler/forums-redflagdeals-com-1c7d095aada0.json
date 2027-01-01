@@ -1,0 +1,26 @@
+{
+  "id": "crawl_1c7d095aada0b9b8",
+  "title": "Notifications",
+  "url": "https://forums.redflagdeals.com/ucp.php?i=ucp_notifications&mode=notification_list",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=forums.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=forums.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "forums-redflagdeals-com-1c7d095aada0.json",
+  "source": "crawler",
+  "keywords": [
+    "notifications",
+    "forums",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.435Z",
+  "host": "forums.redflagdeals.com"
+}

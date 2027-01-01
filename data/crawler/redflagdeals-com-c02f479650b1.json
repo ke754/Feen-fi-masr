@@ -1,0 +1,28 @@
+{
+  "id": "crawl_20ed72be04b27d8d",
+  "title": "Download Mobile App",
+  "url": "https://www.redflagdeals.com/info/mobile/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "redflagdeals-com-c02f479650b1.json",
+  "source": "crawler",
+  "keywords": [
+    "download",
+    "mobile",
+    "app",
+    "www",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.461Z",
+  "host": "www.redflagdeals.com"
+}

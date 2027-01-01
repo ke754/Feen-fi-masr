@@ -1,0 +1,29 @@
+{
+  "id": "crawl_e6eb48ea4c302eb2",
+  "title": "Sign Up / Log In",
+  "url": "https://www.redflagdeals.com/user/signup/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"forums.redflagdeals.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.redflagdeals.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "redflagdeals-com-f13908db2f60.json",
+  "source": "crawler",
+  "keywords": [
+    "sign",
+    "up",
+    "log",
+    "in",
+    "www",
+    "redflagdeals",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:36:27.435Z",
+  "host": "www.redflagdeals.com"
+}
