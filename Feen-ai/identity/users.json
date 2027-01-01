@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "domain": "ffm.feen",
+  "updated_at": "2027-01-01T11:34:33.095Z",
+  "accounts": [
+    {
+      "id": "3d4575fc-a86e-4a3d-bb52-6892eb93c981",
+      "username": "test.user.1177",
+      "email_handle": "test.user.1177@ffm.feen",
+      "password_hash": "scrypt$16384$8$1$675e92d59505a9c7ed4d92555e042b72$0bb197f51d8015cabc7e25137254e482c46eb544ccf586c781013be4b22f6f895570a849409438fb2329c384a818b8dba5e7b52bda05cde8851e00dee111b632",
+      "display_name": "اختبار نظام الهوية",
+      "recovery_contact_enc": "v1:52adede20ae6cfec9747e3ce:3a0bcac821b5a372ec2f6bf3fddb7031:72a4f5a8a922b3b0a47db5",
+      "trust_badge": false,
+      "connected_services": [
+        "feen-directory"
+      ],
+      "status": "active",
+      "token_version": 1,
+      "created_at": "2027-01-01T11:34:32.822Z",
+      "updated_at": "2027-01-01T11:34:32.822Z"
+    }
+  ]
+}
