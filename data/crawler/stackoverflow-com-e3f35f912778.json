@@ -1,0 +1,37 @@
+{
+  "id": "bing_e3f35f912778a0f2",
+  "title": "utf 8 - How to decode a (percent encoding URL) that contains Arabic ...",
+  "url": "https://stackoverflow.com/questions/59250653/how-to-decode-a-percent-encoding-url-that-contains-arabic-characters",
+  "description": "I want to convert percent-encoding URLs in all languages but vb6 only supports English. I have tested the following code. but it can only convert English characters: Private Sub Form_Load()",
+  "snippet": "I want to convert percent-encoding URLs in all languages but vb6 only supports English. I have tested the following code. but it can only convert English characters: Private Sub Form_Load()",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-e3f35f912778.json",
+  "source": "bing",
+  "keywords": [
+    "utf",
+    "how",
+    "to",
+    "decode",
+    "percent",
+    "encoding",
+    "url",
+    "that",
+    "contains",
+    "arabic",
+    "want",
+    "convert",
+    "urls",
+    "in",
+    "all"
+  ],
+  "crawledAt": "2027-01-01T11:05:55.336Z",
+  "host": "stackoverflow.com"
+}

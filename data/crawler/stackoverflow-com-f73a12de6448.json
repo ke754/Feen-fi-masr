@@ -1,0 +1,37 @@
+{
+  "id": "bing_f73a12de6448e3ef",
+  "title": "php - Sending arabic characters in URL - Stack Overflow",
+  "url": "https://stackoverflow.com/questions/8591781/sending-arabic-characters-in-url",
+  "description": "If the file is encoded in UTF-8 then the encoding part is done correctly. However, you need to convert the encoding of the incoming string to UTF-8 when you read the parameter. Use iconv or mb_convert_encoding for this. Also, rawurlencode should be used \"by default\" instead of urlencode unless there is specific reason",
+  "snippet": "If the file is encoded in UTF-8 then the encoding part is done correctly. However, you need to convert the encoding of the incoming string to UTF-8 when you read the parameter. Use iconv or mb_convert_encoding for this. Also, rawurlencode should be used \"by de",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-f73a12de6448.json",
+  "source": "bing",
+  "keywords": [
+    "php",
+    "sending",
+    "arabic",
+    "characters",
+    "in",
+    "url",
+    "stack",
+    "overflow",
+    "if",
+    "the",
+    "file",
+    "is",
+    "encoded",
+    "utf",
+    "then"
+  ],
+  "crawledAt": "2027-01-01T11:05:55.336Z",
+  "host": "stackoverflow.com"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bing_438afb4fb458b8b4",
+  "title": "browser - How do we download a blob url video - Stack Overflow",
+  "url": "https://stackoverflow.com/questions/42901942/how-do-we-download-a-blob-url-video",
+  "description": "Explanation of command line options: -f mp4 = Output format mp4 --all-subs = Download all subtitles -o \"file-name-to-save-as.mp4\" = Name of the file to save the video as. \"https://link-from-Google_Chrome-HLS_Downloader_extension\" = This is the link to the playlist you copied from the HLS Downloader extension. If you us",
+  "snippet": "Explanation of command line options: -f mp4 = Output format mp4 --all-subs = Download all subtitles -o \"file-name-to-save-as.mp4\" = Name of the file to save the video as. \"https://link-from-Google_Chrome-HLS_Downloader_extension\" = This is the link to the play",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-438afb4fb458.json",
+  "source": "bing",
+  "keywords": [
+    "browser",
+    "how",
+    "do",
+    "we",
+    "download",
+    "blob",
+    "url",
+    "video",
+    "stack",
+    "overflow",
+    "explanation",
+    "of",
+    "command",
+    "line",
+    "options"
+  ],
+  "crawledAt": "2027-01-01T11:05:55.336Z",
+  "host": "stackoverflow.com"
+}

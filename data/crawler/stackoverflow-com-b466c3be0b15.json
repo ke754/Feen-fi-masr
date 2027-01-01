@@ -1,0 +1,37 @@
+{
+  "id": "bing_b466c3be0b15c279",
+  "title": "sqlite - How to open file:///private/var/mobile/Containers/Shared ...",
+  "url": "https://stackoverflow.com/questions/45179968/how-to-open-file-private-var-mobile-containers-shared-appgroup-folder-on-mac",
+  "description": "I'm trying to use fileProvider in iOS 11 and have a database at file:///private/var/mobile/Containers/Shared/AppGroup/xxxx/xxx.db. I would like to open this folder to ...",
+  "snippet": "I'm trying to use fileProvider in iOS 11 and have a database at file:///private/var/mobile/Containers/Shared/AppGroup/xxxx/xxx.db. I would like to open this folder to ...",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-b466c3be0b15.json",
+  "source": "bing",
+  "keywords": [
+    "sqlite",
+    "how",
+    "to",
+    "open",
+    "file",
+    "private",
+    "var",
+    "mobile",
+    "containers",
+    "shared",
+    "trying",
+    "use",
+    "fileprovider",
+    "in",
+    "ios"
+  ],
+  "crawledAt": "2027-01-01T11:05:55.336Z",
+  "host": "stackoverflow.com"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bing_e6ec947ed4b9c992",
+  "title": "Using async/await with a forEach loop - Stack Overflow",
+  "url": "https://stackoverflow.com/questions/37576685/using-async-await-with-a-foreach-loop",
+  "description": "Are there any issues with using async / await in a forEach loop? I'm trying to loop through an array of files and await on the contents of each file.",
+  "snippet": "Are there any issues with using async / await in a forEach loop? I'm trying to loop through an array of files and await on the contents of each file.",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-e6ec947ed4b9.json",
+  "source": "bing",
+  "keywords": [
+    "using",
+    "async",
+    "await",
+    "with",
+    "foreach",
+    "loop",
+    "stack",
+    "overflow",
+    "are",
+    "there",
+    "any",
+    "issues",
+    "in",
+    "trying",
+    "to"
+  ],
+  "crawledAt": "2027-01-01T11:05:55.335Z",
+  "host": "stackoverflow.com"
+}

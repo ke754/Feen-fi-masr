@@ -1,0 +1,37 @@
+{
+  "id": "bing_91ce5bc674514c62",
+  "title": "How to import a Python class that is in a directory above?",
+  "url": "https://stackoverflow.com/questions/1054271/how-to-import-a-python-class-that-is-in-a-directory-above",
+  "description": "I want to inherit from a class in a file that lies in a directory above the current one. Is it possible to relatively import that file?",
+  "snippet": "I want to inherit from a class in a file that lies in a directory above the current one. Is it possible to relatively import that file?",
+  "image": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "stackoverflow-com-91ce5bc67451.json",
+  "source": "bing",
+  "keywords": [
+    "how",
+    "to",
+    "import",
+    "python",
+    "class",
+    "that",
+    "is",
+    "in",
+    "directory",
+    "above",
+    "want",
+    "inherit",
+    "from",
+    "file",
+    "lies"
+  ],
+  "crawledAt": "2027-01-01T11:05:55.334Z",
+  "host": "stackoverflow.com"
+}
