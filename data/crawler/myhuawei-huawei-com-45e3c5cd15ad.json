@@ -1,0 +1,37 @@
+{
+  "id": "bing_45e3c5cd15ad873f",
+  "title": "My Huawei",
+  "url": "https://myhuawei.huawei.com/?lang=en",
+  "description": "We're sorry but com.huawei.hac.module.pkg doesn't work properly without JavaScript enabled. Please enable it to continue.",
+  "snippet": "We're sorry but com.huawei.hac.module.pkg doesn't work properly without JavaScript enabled. Please enable it to continue.",
+  "image": "https://www.google.com/s2/favicons?domain=myhuawei.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=myhuawei.huawei.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "myhuawei-huawei-com-45e3c5cd15ad.json",
+  "source": "bing",
+  "keywords": [
+    "my",
+    "huawei",
+    "we",
+    "re",
+    "sorry",
+    "but",
+    "com",
+    "hac",
+    "module",
+    "pkg",
+    "doesn",
+    "work",
+    "properly",
+    "without",
+    "javascript"
+  ],
+  "crawledAt": "2027-01-01T11:51:18.040Z",
+  "host": "myhuawei.huawei.com"
+}

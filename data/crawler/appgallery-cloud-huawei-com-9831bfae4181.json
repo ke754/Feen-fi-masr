@@ -1,0 +1,37 @@
+{
+  "id": "bing_4065d39c0060d5bf",
+  "title": "Huawei",
+  "url": "http://appgallery.cloud.huawei.com/",
+  "description": "Explore Huawei AppGallery, the official platform for discovering, downloading, and sharing apps for Huawei devices.",
+  "snippet": "Explore Huawei AppGallery, the official platform for discovering, downloading, and sharing apps for Huawei devices.",
+  "image": "https://www.google.com/s2/favicons?domain=appgallery.cloud.huawei.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=appgallery.cloud.huawei.com&sz=128",
+  "isSafe": false,
+  "safetyStatus": "caution",
+  "safetyScore": 40,
+  "safetyReasons": [
+    "اتصال غير مشفر (HTTP)"
+  ],
+  "usesHttps": false,
+  "fileName": "appgallery-cloud-huawei-com-9831bfae4181.json",
+  "source": "bing",
+  "keywords": [
+    "huawei",
+    "explore",
+    "appgallery",
+    "the",
+    "official",
+    "platform",
+    "for",
+    "discovering",
+    "downloading",
+    "and",
+    "sharing",
+    "apps",
+    "devices",
+    "cloud",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T11:51:18.039Z",
+  "host": "appgallery.cloud.huawei.com"
+}
