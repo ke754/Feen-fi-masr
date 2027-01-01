@@ -2,9 +2,9 @@
   "id": "crawl_0298b217afbf8fa1",
   "title": "Français",
   "url": "https://fr.wikipedia.org/wiki/Artificial",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "image": "https://fr.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=fr.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2027-01-01T12:51:14.025Z",
+  "crawledAt": "2027-01-01T12:56:29.554Z",
   "host": "fr.wikipedia.org"
 }

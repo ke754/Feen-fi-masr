@@ -2,9 +2,9 @@
   "id": "crawl_1e34381f50ff2fe4",
   "title": "فارسی",
   "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C_(%D9%81%DB%8C%D9%84%D9%85_%DB%B2%DB%B0%DB%B2%DB%B6)",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=fa.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "image": "https://upload.wikimedia.org/wikipedia/fa/3/39/Artificial_poster.jpg?utm_source=fa.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "favicon": "https://www.google.com/s2/favicons?domain=fa.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2027-01-01T12:51:14.025Z",
+  "crawledAt": "2027-01-01T12:56:29.554Z",
   "host": "fa.wikipedia.org"
 }

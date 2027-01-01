@@ -2,9 +2,9 @@
   "id": "crawl_568c338387a2c689",
   "title": "Čeština",
   "url": "https://cs.wikipedia.org/wiki/Artificial_(film,_2026)",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"en.wikipedia.org\".",
-  "image": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "image": "https://cs.wikipedia.org/static/apple-touch/wikipedia.png",
   "favicon": "https://www.google.com/s2/favicons?domain=cs.wikipedia.org&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2027-01-01T12:51:14.024Z",
+  "crawledAt": "2027-01-01T12:56:29.554Z",
   "host": "cs.wikipedia.org"
 }

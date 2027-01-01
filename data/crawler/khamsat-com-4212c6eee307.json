@@ -1,0 +1,27 @@
+{
+  "id": "crawl_4212c6eee307066a",
+  "title": "خدمات ووردبريس احترافية",
+  "url": "https://khamsat.com/programming/wordpress?r=657",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.ar-wp.com\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"www.ar-wp.com\".",
+  "image": "https://www.google.com/s2/favicons?domain=khamsat.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=khamsat.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "khamsat-com-4212c6eee307.json",
+  "source": "crawler",
+  "keywords": [
+    "خدمات",
+    "ووردبريس",
+    "احترافية",
+    "khamsat",
+    "com"
+  ],
+  "crawledAt": "2027-01-01T12:56:28.700Z",
+  "host": "khamsat.com"
+}

@@ -2,7 +2,7 @@
   "id": "bing_2962598271febd2f",
   "title": "استخدام حساب Google لتسجيل الدخول إلى YouTube",
   "url": "https://support.google.com/youtube/answer/69961?hl=ar",
-  "description": "عندما تسجّل الدخول إلى YouTube باستخدام حساب Google ، ستتمكّن من الاستفادة من ميزات كثيرة في YouTube، منها: إبداء الإعجاب بالفيديوهات حفظ مقاطع الفيديو المفضلة الاشتراك في …",
+  "description": "يجب أن يكون لديك حساب على Google لتسجيل الدخول إلى YouTube. ويمكن استخدام حساب Google في كل منتجات Google (مثل Gmail وBlogger و",
   "snippet": "عندما تسجّل الدخول إلى YouTube باستخدام حساب Google ، ستتمكّن من الاستفادة من ميزات كثيرة في YouTube، منها: إبداء الإعجاب بالفيديوهات حفظ مقاطع الفيديو المفضلة الاشتراك في …",
   "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=support.google.com&sz=128",
@@ -33,6 +33,6 @@
     "ميزات",
     "كثيرة"
   ],
-  "crawledAt": "2027-01-01T11:20:43.461Z",
+  "crawledAt": "2027-01-01T12:56:05.601Z",
   "host": "support.google.com"
 }

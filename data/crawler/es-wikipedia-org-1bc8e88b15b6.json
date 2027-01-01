@@ -1,0 +1,27 @@
+{
+  "id": "crawl_8d2b0ea19d20b73f",
+  "title": "Portada",
+  "url": "https://es.wikipedia.org/wiki/Wikipedia:Portada",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=es.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=es.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "es-wikipedia-org-1bc8e88b15b6.json",
+  "source": "crawler",
+  "keywords": [
+    "portada",
+    "es",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T12:56:29.553Z",
+  "host": "es.wikipedia.org"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a0ce4b21e9e86e28",
+  "title": "Actualidad",
+  "url": "https://es.wikipedia.org/wiki/Portal:Actualidad",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"es.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=es.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=es.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "es-wikipedia-org-6d740558b259.json",
+  "source": "crawler",
+  "keywords": [
+    "actualidad",
+    "es",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T12:56:29.553Z",
+  "host": "es.wikipedia.org"
+}

@@ -2,8 +2,8 @@
   "id": "crawl_ad945bc37517cd18",
   "title": "עברית",
   "url": "https://he.wikipedia.org/wiki/Artificial",
-  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
-  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"ar.wikipedia.org\".",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"de.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"de.wikipedia.org\".",
   "image": "https://www.google.com/s2/favicons?domain=he.wikipedia.org&sz=128",
   "favicon": "https://www.google.com/s2/favicons?domain=he.wikipedia.org&sz=128",
   "isSafe": true,
@@ -22,6 +22,6 @@
     "wikipedia",
     "org"
   ],
-  "crawledAt": "2026-12-30T10:30:38.066Z",
+  "crawledAt": "2027-01-01T12:56:29.632Z",
   "host": "he.wikipedia.org"
 }

@@ -1,0 +1,27 @@
+{
+  "id": "crawl_a9bb98dfccec419f",
+  "title": "Italiano",
+  "url": "https://it.wikipedia.org/wiki/Artificial_(film)",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"de.wikipedia.org\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"de.wikipedia.org\".",
+  "image": "https://www.google.com/s2/favicons?domain=it.wikipedia.org&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=it.wikipedia.org&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 100,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)",
+    "نطاق رسمي أو موثوق"
+  ],
+  "usesHttps": true,
+  "fileName": "it-wikipedia-org-4044889462af.json",
+  "source": "crawler",
+  "keywords": [
+    "italiano",
+    "it",
+    "wikipedia",
+    "org"
+  ],
+  "crawledAt": "2027-01-01T12:56:29.632Z",
+  "host": "it.wikipedia.org"
+}
