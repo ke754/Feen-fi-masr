@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "domain": "ffm.feen",
-  "updated_at": "2027-01-01T11:34:34.639Z",
+  "updated_at": "2027-01-01T11:34:35.910Z",
   "accounts": [
     {
       "id": "3d4575fc-a86e-4a3d-bb52-6892eb93c981",
       "username": "test.user.1177",
       "email_handle": "test.user.1177@ffm.feen",
-      "password_hash": "scrypt$16384$8$1$675e92d59505a9c7ed4d92555e042b72$0bb197f51d8015cabc7e25137254e482c46eb544ccf586c781013be4b22f6f895570a849409438fb2329c384a818b8dba5e7b52bda05cde8851e00dee111b632",
+      "password_hash": "scrypt$16384$8$1$01372d28d1e3536a5565a825db9be899$7d55eb89940c644d459a1967cdc5c8e9b7c36be44a42b6e5d91d8edbaac1b9e6772df29bdbfbb33c6292ec236991346688fad111ce12892a5b1f6cccd14ffca8",
       "display_name": "اختبار نظام الهوية",
       "recovery_contact_enc": "v1:52adede20ae6cfec9747e3ce:3a0bcac821b5a372ec2f6bf3fddb7031:72a4f5a8a922b3b0a47db5",
       "trust_badge": false,
@@ -16,9 +16,9 @@
         "feen-chat"
       ],
       "status": "active",
-      "token_version": 1,
+      "token_version": 2,
       "created_at": "2027-01-01T11:34:32.822Z",
-      "updated_at": "2027-01-01T11:34:34.441Z"
+      "updated_at": "2027-01-01T11:34:35.721Z"
     }
   ]
 }
