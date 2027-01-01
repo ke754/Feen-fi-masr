@@ -1,0 +1,25 @@
+{
+  "id": "crawl_fecccae199978e3a",
+  "title": "Impressum",
+  "url": "https://nasenexperten.de/impressum/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "image": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "nasenexperten-de-b307c2375eb3.json",
+  "source": "crawler",
+  "keywords": [
+    "impressum",
+    "nasenexperten",
+    "de"
+  ],
+  "crawledAt": "2027-01-01T11:15:45.457Z",
+  "host": "nasenexperten.de"
+}

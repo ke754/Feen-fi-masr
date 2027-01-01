@@ -1,10 +1,10 @@
 {
   "id": "bing_e1817dca547c162a",
-  "title": "Datenschutz - nasenexperten.de",
+  "title": "Datenschutz",
   "url": "https://nasenexperten.de/datenschutz/",
-  "description": "Allgemeine Hinweise Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten …",
-  "snippet": "Allgemeine Hinweise Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten …",
-  "image": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "image": "https://nasenexperten.de/wp-content/uploads/fbrfg/apple-touch-icon.png",
   "favicon": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
   "isSafe": true,
   "safetyStatus": "safe",
@@ -32,6 +32,6 @@
     "mit",
     "ihren"
   ],
-  "crawledAt": "2027-01-01T11:10:45.946Z",
+  "crawledAt": "2027-01-01T11:15:45.458Z",
   "host": "nasenexperten.de"
 }

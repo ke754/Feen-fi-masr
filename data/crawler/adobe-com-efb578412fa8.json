@@ -1,0 +1,30 @@
+{
+  "id": "crawl_efb578412fa831be",
+  "title": "https://www.adobe.com/de/privacy/eudatatransfers.html",
+  "url": "https://www.adobe.com/de/privacy/eudatatransfers.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.adobe.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.adobe.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "adobe-com-efb578412fa8.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "www",
+    "adobe",
+    "com",
+    "de",
+    "privacy",
+    "eudatatransfers",
+    "html"
+  ],
+  "crawledAt": "2027-01-01T11:15:45.490Z",
+  "host": "www.adobe.com"
+}

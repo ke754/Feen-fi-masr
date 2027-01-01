@@ -1,0 +1,26 @@
+{
+  "id": "crawl_fa904108e1c0e0e9",
+  "title": "Frage stellen",
+  "url": "https://nasenexperten.de/fragen-seite/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "image": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=nasenexperten.de&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "nasenexperten-de-3ad3c051c42a.json",
+  "source": "crawler",
+  "keywords": [
+    "frage",
+    "stellen",
+    "nasenexperten",
+    "de"
+  ],
+  "crawledAt": "2027-01-01T11:15:45.490Z",
+  "host": "nasenexperten.de"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "crawl_ca8a0dcd2d1c469f",
+  "title": "https://hosting.1und1.de/terms-gtc/terms-privacy/",
+  "url": "https://hosting.1und1.de/terms-gtc/terms-privacy/",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "image": "https://www.google.com/s2/favicons?domain=hosting.1und1.de&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=hosting.1und1.de&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "hosting-1und1-de-f2fe51194926.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "hosting",
+    "1und1",
+    "de",
+    "terms",
+    "gtc",
+    "privacy"
+  ],
+  "crawledAt": "2027-01-01T11:15:45.490Z",
+  "host": "hosting.1und1.de"
+}

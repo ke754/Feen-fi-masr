@@ -1,0 +1,31 @@
+{
+  "id": "crawl_41d10b5a5c4891d6",
+  "title": "https://www.adobe.com/de/privacy/policies/typekit.html",
+  "url": "https://www.adobe.com/de/privacy/policies/typekit.html",
+  "description": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "snippet": "رابط مكتشف أثناء تجول الزواحف في صفحة \"nasenexperten.de\".",
+  "image": "https://www.google.com/s2/favicons?domain=www.adobe.com&sz=128",
+  "favicon": "https://www.google.com/s2/favicons?domain=www.adobe.com&sz=128",
+  "isSafe": true,
+  "safetyStatus": "safe",
+  "safetyScore": 90,
+  "safetyReasons": [
+    "اتصال مشفّر وآمن (HTTPS)"
+  ],
+  "usesHttps": true,
+  "fileName": "adobe-com-41d10b5a5c48.json",
+  "source": "crawler",
+  "keywords": [
+    "https",
+    "www",
+    "adobe",
+    "com",
+    "de",
+    "privacy",
+    "policies",
+    "typekit",
+    "html"
+  ],
+  "crawledAt": "2027-01-01T11:15:45.490Z",
+  "host": "www.adobe.com"
+}
